@@ -1,0 +1,200 @@
+"""Weekly catalogue collector. Public listing pages only; no access bypass."""
+import json, re, time, argparse, hashlib, sys
+from datetime import datetime
+from zoneinfo import ZoneInfo
+from pathlib import Path
+from urllib.parse import urlsplit, urlunsplit, urljoin
+from urllib.robotparser import RobotFileParser
+from urllib.request import Request, urlopen
+ROOT=Path(__file__).resolve().parent
+DATA=ROOT/'data.json'
+BOT='https://www.botteroski.com'; NEN='https://www.nencinisport.it'
+SOURCES=[('Bottero Ski','Sci','Alpino',BOT+'/it/s/243/sci'),('Bottero Ski','Scarponi','Alpino',BOT+'/it/163-sci/196-scarponi-sci'),('Bottero Ski','Sci','Alpinismo',BOT+'/it/444-alpinismo/465-sci-alpinismo'),('Bottero Ski','Scarponi','Alpinismo',BOT+'/it/444-alpinismo/377-scarponi-sci-alpinismo'),('Bottero Ski','Sci','Usato',BOT+'/it/620-usato/624-sci'),('Bottero Ski','Sci','Luxury',BOT+'/it/815-luxury/816-sci-di-lusso'),('Nencini Sport','Sci','Alpino',NEN+'/it/sport/sci/sci/'),('Nencini Sport','Scarponi','Alpino',NEN+'/it/sport/sci/scarponi/'),('Nencini Sport','Sci','Alpinismo',NEN+'/it/sport/sci-alpinismo-e-freeride/sci/'),('Nencini Sport','Scarponi','Alpinismo',NEN+'/it/sport/sci-alpinismo-e-freeride/scarponi/'),('Nencini Sport','Sci','Kit alpinismo',NEN+'/it/sport/sci-alpinismo-e-freeride/kit-sci-e-attacchi/')]
+AGENT='SkiRadar/3.0 (personal weekly price monitor)'
+MONEY=r'(?:\d{1,3}(?:\.\d{3})+|\d+),\d{2}'
+BRANDS='VAN DEER|BLACK CROWS|ROSSIGNOL|DALBELLO|ATOMIC|BLIZZARD|DYNASTAR|FISCHER|SALOMON|NORDICA|TECNICA|VÖLKL|VOLKL|ARMADA|HEAD|LANGE|ELAN|SCARPA|DYNAFIT|MOVEMENT|K2|STÖCKLI|STOCKLI|BOTTERO SKI|LA SPORTIVA|KÄSTLE|KASTLE|MCKINLEY|MAJESTY|FACTION|SCOTT|LINE|KNEISSL|OGASAKA|FELISAZ'
+EXCLUDE=re.compile(r'\b(bastoncini|bastoni|sacca|sacche|casco|caschi|guanti|calze|calzini|sciolina|pelli di foca|doposci|ricambio|ricambi|solette|scarpette|scarpetta|zaino|zaini|maschera|maschere|borsa|borse|protezione|protezione|attacchi sci|attacco sci)\b',re.I)
+# Match Nordic discipline, not the manufacturer Nordica or generic ski base.
+NORDIC=re.compile(r'\b(?:sci[- _]+(?:di[- _]+|da[- _]+)?fondo|scarpon[ei][- _]+(?:da[- _]+|di[- _]+)?(?:sci[- _]+(?:di[- _]+)?)?fondo|cross[- _]?country|nordic[- _]+ski(?:ing)?|sci[- _]+nordic[io]|sci[- _]+skating|skating|skiroll|roller[- _]?ski|nnn|prolink|turnamic|sns|(?:sci|scarponi|scarpe)[- _]+classico)\b',re.I)
+def is_nordic(name, url='', segment=''):
+    return segment.lower() in ('fondo','sci di fondo','nordico') or bool(NORDIC.search(name+' '+urlsplit(url).path.replace('/', ' ')))
+
+IMAGE_TYPES={'image/jpeg':'.jpg','image/png':'.png','image/webp':'.webp','image/avif':'.avif','image/gif':'.gif'}
+MAX_IMAGE=5*1024*1024
+
+def download_image(url, product_id, policies):
+    """Save one public product image. Do not retry denied URLs or follow redirects unchecked."""
+    from urllib.request import build_opener, HTTPRedirectHandler
+    class NoRedirect(HTTPRedirectHandler):
+        def redirect_request(self,*args,**kwargs): return None
+    opener=build_opener(NoRedirect())
+    try:
+        u=urlsplit(url)
+        if u.scheme!='https' or not u.hostname or u.username or u.password: return None
+        base=f'https://{u.netloc}'
+        if base not in policies: policies[base]=robots(base)
+        if not policies[base].can_fetch(AGENT,url): return None
+        with opener.open(Request(url,headers={'User-Agent':AGENT,'Accept':'image/*'}),timeout=15) as response:
+            ext=IMAGE_TYPES.get(response.headers.get_content_type())
+            if not ext: return None
+            raw=response.read(MAX_IMAGE+1)
+            if not raw or len(raw)>MAX_IMAGE: return None
+        folder=ROOT/'images';folder.mkdir(exist_ok=True)
+        target=folder/(product_id+ext);temp=target.with_suffix('.tmp');temp.write_bytes(raw);temp.replace(target)
+        return target.relative_to(ROOT).as_posix()
+    except Exception:
+        return None
+
+def eur(s): return float(s.replace('.','').replace(',','.'))
+def parse_price(text,store):
+    if store=='Bottero Ski':
+        a=re.search(r'Prezzo base\s*('+MONEY+r')\s*€',text,re.I)
+        b=re.search(r'Prezzo\s*('+MONEY+r')\s*€',text,re.I)
+        if b:
+            price=eur(b.group(1)); reference=eur(a.group(1)) if a else None
+            return price,reference if reference is not None and reference>=price and reference>0 else None
+    vals=[eur(x) for x in re.findall(r'€\s*('+MONEY+r')',text)] if store=='Nencini Sport' else [eur(x) for x in re.findall(r'('+MONEY+r')\s*€',text)]
+    if not vals: return None,None
+    return vals[0],vals[1] if len(vals)>1 and vals[1]>=vals[0] else None
+
+def canonical(u):
+    p=urlsplit(u); return urlunsplit((p.scheme,p.netloc,p.path,'',''))
+def key(store,u): return hashlib.sha256((store+'|'+canonical(u)).encode()).hexdigest()[:20]
+def item(store,kind,segment,url,name,price,list_price,day):
+    brand=re.search(r'\b('+BRANDS+r')\b',name,re.I)
+    return dict(id=key(store,url),store=store,kind=kind,segment=segment,url=canonical(url),name=name,brand=brand.group(0).upper() if brand else 'Non classificato',history=[dict(date=day,price=price,list_price=list_price)],last_seen=day,status='observed')
+
+def robots(base):
+    rp=RobotFileParser(); rp.set_url(base+'/robots.txt')
+    try:
+        with urlopen(Request(rp.url,headers={'User-Agent':AGENT}),timeout=25) as r: rp.parse(r.read().decode('utf-8','replace').splitlines())
+    except Exception as e: raise RuntimeError('robots.txt non verificabile: '+str(e))
+    return rp
+
+# Select title anchors with actual product URLs and the smallest card ancestor with a price.
+EXTRACT=r'''() => { const out=[]; for(const a of document.querySelectorAll('a[href]')) { let u; try {u=new URL(a.href)}catch{continue} if(u.host!==location.host || !/(?:\d+[^/]*|[^/]*\d+)\.html$/.test(u.pathname))continue; let name=(a.innerText||a.getAttribute('title')||'').trim(); if(!name||name.length<4||name.length>220)continue; let p=a; for(let i=0;i<7&&p;i++,p=p.parentElement){let t=p.innerText||'';if(t.length>950)break; if(/(?:€\s*[\d.]+,\d{2}|[\d.]+,\d{2}\s*€)/.test(t)){let links=[...p.querySelectorAll('a[href]')].map(x=>x.href.split(/[?#]/)[0]).filter(x=>/\d[^/]*\.html$/.test(x)||/\d\.html$/.test(x));if(new Set(links).size>1)break;let image=''; let card=p;for(let j=0;j<3&&card;j++,card=card.parentElement){let pl=[...card.querySelectorAll('a[href]')].map(x=>x.href.split(/[?#]/)[0]).filter(x=>/\d[^/]*\.html$/.test(x));if(new Set(pl).size>1)break;let imgs=[...card.querySelectorAll('img')];let im=imgs.find(x=>x.closest('a')?.href?.split(/[?#]/)[0]===u.href.split(/[?#]/)[0])||imgs.find(x=>x.alt&&name.toLowerCase().includes(x.alt.toLowerCase())&&x.alt.length>4)||imgs.find(x=>!/(logo|icon|flag|placeholder|spinner)/i.test((x.alt||'')+' '+(x.getAttribute('src')||'')));if(im){let raw=im.getAttribute('data-src')||im.getAttribute('data-original')||im.getAttribute('data-lazy-src')||im.currentSrc||im.getAttribute('src');try{if(!raw)throw 0;let v=new URL(raw,location.href);if(v.protocol==='https:'&&!/placeholder|spinner|no-image/i.test(v.href))image=v.href}catch{}if(image)break;}}out.push({url:u.href,name,text:t,image});break;}} } return out; }'''
+
+def scan(page,source,rp,day):
+    store,kind,segment,url=source; rows={}; expected=None; warnings=[]; finished=False
+    if not rp.can_fetch(AGENT,url): raise RuntimeError('Percorso non consentito da robots.txt')
+    def goto(u):
+        if not rp.can_fetch(AGENT,u): raise RuntimeError('Pagina non consentita da robots.txt')
+        response=page.goto(u,wait_until='domcontentloaded',timeout=65000)
+        if not response or response.status>=400: raise RuntimeError('HTTP '+str(response.status if response else '?'))
+        page.wait_for_timeout(2400)
+    goto(url)
+    # Do not use access challenges or authentication. Dismiss optional consent only when a reject button exists.
+    for label in ['Rifiuta tutti','Rifiuta','Solo necessari','Continua senza accettare']:
+        loc=page.get_by_role('button',name=label,exact=True)
+        if loc.count() and loc.first.is_visible():
+            try: loc.first.click(timeout=1200); break
+            except Exception: pass
+    if store=='Nencini Sport':
+        # Check displayed destination. Do not silently mix other-country VAT with Italy.
+        body=page.locator('body').inner_text()
+        if not re.search(r'Spedisci a:\s*Italia\b',body,re.I): warnings.append('Destinazione Italia non confermata; verificare prezzi/IVA.')
+    visited=set()
+    for step in range(150):
+        body=page.locator('body').inner_text()
+        m=re.search(r'Ci sono\s+([\d.]+)\s+prodotti',body,re.I) or re.search(r'Mostra i risultati\s*\(([\d.]+)\)',body,re.I)
+        if m: expected=int(m.group(1).replace('.',''))
+        before=len(rows)
+        for r in page.evaluate(EXTRACT):
+            if EXCLUDE.search(r['name']) or is_nordic(r['name'],r['url'],segment): continue
+            # Avoid marketing links and duplicate product variants from card links.
+            price,lp=parse_price(r['text'],store)
+            if price is None or price<=0: continue
+            u=canonical(r['url']); name=' '.join(r['name'].split()); k=key(store,u)
+            if k not in rows or len(name)>len(rows[k]['name']):
+                prev_image=rows.get(k,{}).get('image_url')
+                rows[k]=item(store,kind,segment,u,name,price,lp,day)
+                if r.get('image') or prev_image: rows[k]['image_url']=r.get('image') or prev_image
+            elif r.get('image') and not rows[k].get('image_url'): rows[k]['image_url']=r['image']
+        if expected is not None and len(rows)>=expected: finished=True; break
+        if store=='Bottero Ski':
+            nxt=page.get_by_role('link',name=re.compile(r'^Prossimo$',re.I))
+            if not nxt.count(): nxt=page.locator('a[rel=next]')
+            if not nxt.count(): finished=True; break
+            href=nxt.first.get_attribute('href')
+            if not href: warnings.append('Link pagina successiva assente');break
+            from urllib.parse import urljoin
+            u=urljoin(page.url,href)
+            if u in visited or u==page.url: warnings.append('Paginazione ripetuta');break
+            visited.add(u);time.sleep(2);goto(u)
+        else:
+            nxt=page.get_by_role('button',name=re.compile('Mostra più risultati',re.I))
+            if not nxt.count() or not nxt.first.is_visible(): finished=True;break
+            if step and len(rows)==before: warnings.append('Caricamento senza nuovi articoli');break
+            try: nxt.first.click(timeout=12000);page.wait_for_timeout(2800)
+            except Exception as e: warnings.append('Paginazione: '+str(e)[:120]);break
+    if not finished: warnings.append('Scansione interrotta prima della fine')
+    if expected is None: warnings.append('Totale dichiarato non rilevato')
+    elif len(rows)<expected: warnings.append(f'Copertura {len(rows)}/{expected}; possibili esclusioni o schede non lette')
+    if not rows and expected!=0: warnings.append('Nessun prezzo estratto')
+    if store=='Nencini Sport' and any('Destinazione' in w for w in warnings):
+        # Keep observed rows separate from comparable Italy prices.
+        for row in rows.values(): row['history'][0]['market']='non confermato'
+    return rows,dict(store=store,kind=kind,segment=segment,url=url,found=len(rows),expected=expected,status='partial' if warnings else 'ok',warnings=warnings)
+
+def merge(db,found,reports,day):
+    old={x['id']:x for x in db.get('products',[]) if not is_nordic(x['name'],x.get('url',''),x.get('segment',''))}
+    for k,p in found.items():
+        if is_nordic(p['name'],p.get('url',''),p.get('segment','')): continue
+        if k in old:
+            hist=old[k]['history'] if old[k].get('status')!='sample' else []; obs=p['history'][0]; p['history']=[h for h in hist if h['date']!=day]+[obs]
+            if not p.get('image') and old[k].get('image'): p['image']=old[k]['image']
+            if not p.get('image_url') and old[k].get('image_url'): p['image_url']=old[k]['image_url']
+        old[k]=p
+    for k,p in old.items():
+        if k not in found and p.get('status')!='sample': p['status']='not_seen' # never claim out of stock from missing listing
+    db.update(products=list(old.values()),last_run=day,reports=reports,initial_sample=False)
+    return db
+
+def save(db):
+    raw=json.dumps(db,ensure_ascii=False,indent=2); tmp=DATA.with_suffix('.tmp');tmp.write_text(raw,encoding='utf-8');tmp.replace(DATA)
+    # Inline data for file:// viewing; JSON script is separate, no fetching needed.
+    (ROOT/'data.js').write_text('window.SKI_DATA = '+raw+';\n',encoding='utf-8')
+
+def collect_images(found, db, policies):
+    old={x['id']:x for x in db.get('products',[])}
+    count=0
+    for p in found.values():
+        prior=old.get(p['id'],{})
+        cached=prior.get('image')
+        if cached and (ROOT/cached).is_file() and (not p.get('image_url') or p.get('image_url')==prior.get('image_url')):
+            p['image']=cached;p.setdefault('image_url',prior.get('image_url'));count+=1;continue
+        if p.get('image_url'):
+            image=download_image(p['image_url'],p['id'],policies)
+            if image: p['image']=image;count+=1
+            elif cached and (ROOT/cached).is_file(): p['image']=cached;count+=1
+            time.sleep(.35)
+    print(f'Foto locali disponibili: {count}/{len(found)}',flush=True)
+
+
+def main():
+    from playwright.sync_api import sync_playwright
+    parser=argparse.ArgumentParser();parser.add_argument('--store',choices=['bottero','nencini']);parser.add_argument('--headful',action='store_true');args=parser.parse_args()
+    day=datetime.now(ZoneInfo('Europe/Rome')).date().isoformat(); db=json.loads(DATA.read_text(encoding='utf-8')) if DATA.exists() else {'products':[]}; reports=[];found={}; policies={}
+    with sync_playwright() as pw:
+        browser=pw.chromium.launch(headless=not args.headful)
+        ctx=browser.new_context(locale='it-IT',timezone_id='Europe/Rome',user_agent=AGENT)
+        page=ctx.new_page()
+        for src in SOURCES:
+            store,kind,segment,url=src
+            if args.store and not store.lower().startswith(args.store): continue
+            base=BOT if store=='Bottero Ski' else NEN
+            try:
+                if base not in policies: policies[base]=robots(base)
+                rows,rep=scan(page,src,policies[base],day);found.update(rows);reports.append(rep)
+            except Exception as e: reports.append(dict(store=store,kind=kind,segment=segment,url=url,found=0,expected=None,status='error',warnings=[str(e)[:300]]))
+            print(reports[-1],flush=True);time.sleep(3)
+        browser.close()
+    if args.store:
+        for x in db.get('products',[]):
+            if not x['store'].lower().startswith(args.store): found[x['id']]=x # preserve other store; avoid fake observation below
+        # Store-specific test mode does not write the persistent catalogue.
+        print('Test parziale: nessun salvataggio.');return
+    collect_images(found,db,policies)
+    save(merge(db,found,reports,day)); print(f'{len(found)} prodotti osservati; risultati salvati.')
+    if any(r['status']!='ok' for r in reports): print('Copertura non completa: consultare il report.')
+if __name__=='__main__': main()
