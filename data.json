@@ -65,18 +65,20 @@
       "kind": "Scarponi",
       "segment": "Alpino",
       "url": "https://www.nencinisport.it/it/rossignol-comp-j1-black-4519172.html",
-      "name": "Rossignol Comp J1 Black",
+      "name": "ROSSIGNOL COMP J1 - BLACK",
       "brand": "ROSSIGNOL",
       "history": [
         {
-          "date": "2026-11-25",
-          "price": 70,
-          "list_price": 100,
+          "date": "2026-12-02",
+          "price": 65.57,
+          "list_price": 81.97,
           "market": "non confermato"
         }
       ],
-      "last_seen": "2026-11-25",
-      "status": "sample"
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/background-def/end/articoli/rossignol_comp_j1_black_4519172_thumb_03_20261124162017.png",
+      "image": "images/94d047c317ee3a94da1c.png"
     },
     {
       "id": "f456010bc0eccc431bc9",
@@ -6684,8 +6686,8 @@
       "kind": "Scarponi",
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/466534-scarponi-sci-lange-wc-rs-zj.html",
-      "name": "Scarponi sci Lange WC RS ZJ+",
-      "brand": "LANGE",
+      "name": "Scarponi sci WORLD CUP RS ZJ+ - Inverno 2022 | 2023",
+      "brand": "Non classificato",
       "history": [
         {
           "date": "2026-12-02",
@@ -6804,8 +6806,8 @@
       "kind": "Scarponi",
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/451787-scarponi-sci-head-raptor-wcr-3.html",
-      "name": "Scarponi sci Head RAPTOR WCR 3",
-      "brand": "HEAD",
+      "name": "Scarponi sci RAPTOR WCR 3 - Inverno 2022 | 2023",
+      "brand": "Non classificato",
       "history": [
         {
           "date": "2026-12-02",
@@ -6844,8 +6846,8 @@
       "kind": "Scarponi",
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/469450-scarponi-sci-lange-wc-rs-za.html",
-      "name": "Scarponi sci Lange WC RS ZA+",
-      "brand": "LANGE",
+      "name": "Scarponi Sci WORLD CUP RS ZA+ - Inverno 2022 | 2023",
+      "brand": "Non classificato",
       "history": [
         {
           "date": "2026-12-02",
@@ -16614,7 +16616,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/background-def/end/articoli/rossignol_soul_kid_pre_drilled_team_4_gw_b76_black_4517378_thumb_03_20261119142902.png",
       "image": "images/4359968f1789197f4564.png"
     },
@@ -16634,7 +16636,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/background-def/end/articoli/rossignol_soul_jr_kid_x_kid_4_gw_b76_black_4517322_thumb_03_20261119142858.png",
       "image": "images/f0fae76a94f02fb30f9f.png"
     },
@@ -16654,7 +16656,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_sender_jr_kid_x_kid_4_gw_b76_black_4517312_thumb_03_20261119142858.png",
       "image": "images/320e4352b5668bfc51a5.png"
     },
@@ -16674,7 +16676,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_soul_w_92_open_4517278_thumb_03_20261119140718.png",
       "image": "images/51cd5238f1de667a1985.png"
     },
@@ -16694,7 +16696,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_soul_w_102_open_nx_12_konect_gw_rts_b110_bk_4517273_thumb_03_20261119142858.png",
       "image": "images/b808e4bf0c77af544429.png"
     },
@@ -16714,7 +16716,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_soul_w_102_open_4517262_thumb_03_20261119142858.png",
       "image": "images/7588b16e071df692ce1a.png"
     },
@@ -16734,7 +16736,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_arcade_w_80_xpress_xpress_w_10_gw_b83_shiny_blk_4517250_thumb_03_20261119142858.png",
       "image": "images/6b66ebe7d41469d0f2ca.png"
     },
@@ -16754,7 +16756,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_arcade_w_84_open_4517232_thumb_03_20261124161057.png",
       "image": "images/11c3b08b8b5dbafa1bdf.png"
     },
@@ -16774,7 +16776,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_arcade_w_88_konect_nx_12_konect_gw_b90_coral_blac_4517226_thumb_03_20261119142849.png",
       "image": "images/4cd739b462c54907a0f0.png"
     },
@@ -16794,7 +16796,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_arcade_w_88_open_4517214_thumb_03_20261119140719.png",
       "image": "images/0ca82ad3d099df52e24d.png"
     },
@@ -16814,7 +16816,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_arcade_w_94_open_spx_12_metrix_gw_b100_black_4517209_thumb_03_20261119142849.png",
       "image": "images/a2618e90fdc7fe141953.png"
     },
@@ -16834,7 +16836,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_arcade_w_94_open_pivot_20_11_gw_b95_black_meta_4517204_thumb_03_20261119142848.png",
       "image": "images/85c8b95cb56d0b360f52.png"
     },
@@ -16854,7 +16856,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_arcade_w_94_open_4517199_thumb_03_20261124161055.png",
       "image": "images/23c50557f65238e9577e.png"
     },
@@ -16874,7 +16876,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_nova_14_konect_nx_12_konect_gw_b80_tonic_sun_4517195_thumb_03_20261119140718.png",
       "image": "images/694b05dfa859fd6eab1f.png"
     },
@@ -16894,7 +16896,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_escaper_88_nano_open_ridge_12_d88_black_gold_4517190_thumb_03_20261119142849.png",
       "image": "images/b88a5c1a8a2cdb4dca3f.png"
     },
@@ -16914,7 +16916,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_escaper_88_nano_open_4517180_thumb_03_20261124162102.png",
       "image": "images/dfb4fba6d995fb422e9a.png"
     },
@@ -16934,7 +16936,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_escaper_105_nano_open_4517134_thumb_03_20261119142849.png",
       "image": "images/959f9d16941211845a88.png"
     },
@@ -16954,7 +16956,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_soul_92_open_4517113_thumb_03_20261119140559.png",
       "image": "images/b4f4df364b3a6572ca8e.png"
     },
@@ -16974,7 +16976,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_sender_100_open_4517065_thumb_03_20261119142843.png",
       "image": "images/81303bfeadf921d16f67.png"
     },
@@ -16994,7 +16996,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_sender_110_open_4517050_thumb_03_20261124161055.png",
       "image": "images/703a150476abfd13f19c.png"
     },
@@ -17014,7 +17016,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_sender_118_open_pivot_20_15_gw_b130_bluesteel_4517047_thumb_03_20261119142845.png",
       "image": "images/7e7523f9bab517196cc8.png"
     },
@@ -17034,7 +17036,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_sender_118_open_4517044_thumb_03_20261119142843.png",
       "image": "images/748cd705ca860f1455b5.png"
     },
@@ -17054,7 +17056,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_arcade_80_xpress_xpress_10_gw_b83_black_chrome_4517037_thumb_03_20261119142844.png",
       "image": "images/7a0144ef0aacfe305174.png"
     },
@@ -17074,7 +17076,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_arcade_84_konect_nx_12_konect_gw_b90_blk_yellow_4517031_thumb_03_20261119142843.png",
       "image": "images/7d6c318acb4ff1d686d1.png"
     },
@@ -17094,7 +17096,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_arcade_84_open_spx_13_gw_b90_black_4517019_thumb_03_20261124162102.png",
       "image": "images/abd3e68480ec8ec4ce4d.png"
     },
@@ -17114,7 +17116,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_arcade_88_konect_nx_12_konect_gw_b90_black_blue_4517007_thumb_03_20261119142845.png",
       "image": "images/9cf7c3e953deff611e9b.png"
     },
@@ -17134,7 +17136,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_arcade_88_konect_spx_12_konect_gw_b90_blue_stee_4517001_thumb_03_20261119142844.png",
       "image": "images/de3c6f6276f89648a2a9.png"
     },
@@ -17154,7 +17156,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_arcade_88_open_spx_13_gw_b90_black_4516989_thumb_03_20261119142843.png",
       "image": "images/8ac7856d8af8f10eaaa7.png"
     },
@@ -17174,7 +17176,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_arcade_88_open_4516983_thumb_03_20261124161055.png",
       "image": "images/96a7230043ea79bea064.png"
     },
@@ -17194,7 +17196,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_arcade_94_open_pivot_20_15_gw_b95_purp_gold_4516971_thumb_03_20261119142832.png",
       "image": "images/7e5dc696d22e2a35d3fe.png"
     },
@@ -17214,7 +17216,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_arcade_94_open_spx_12_metrix_gw_b100_black_4516965_thumb_03_20261119142832.png",
       "image": "images/3c720778e0d1a092d676.png"
     },
@@ -17234,7 +17236,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_arcade_94_open_spx_13_gw_b100_black_4516959_thumb_03_20261119142832.png",
       "image": "images/7db9050508a0a1dbfc0c.png"
     },
@@ -17254,7 +17256,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_arcade_94_open_4516953_thumb_03_20261119140558.png",
       "image": "images/ec2172d182f14612e9df.png"
     },
@@ -17274,7 +17276,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_forza_20_fg_xpress_xpress_10_gw_b83_black_4516947_thumb_03_20261119142832.png",
       "image": "images/6a0ba9b293aaba9e4564.png"
     },
@@ -17294,7 +17296,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_forza_30_ca_xpress_xpress_10_gw_b83_black_chrome_4516941_thumb_03_20261119142832.png",
       "image": "images/ac902871a95528ff20d0.png"
     },
@@ -17314,7 +17316,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_forza_60_ti_konect_spx_12_konect_gw_b80_bk_hot_rd_4516936_thumb_03_20261119142832.png",
       "image": "images/6f2aff57748892bb4153.png"
     },
@@ -17334,7 +17336,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_hero_mt_ca_konect_nx_12_konect_gw_b80_silver_red_4516922_thumb_03_20261119142832.png",
       "image": "images/2f5edeb727f849343f89.png"
     },
@@ -17354,7 +17356,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/head_super_shape_magnum_limited_20_year_4509591_thumb_03_20261104095517.png",
       "image": "images/6bdd1165d94ff1e40c52.png"
     },
@@ -17374,7 +17376,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_cloud_c14_revoshock_s_mi_12_gw_4468129_thumb_03_20261016100726.png",
       "image": "images/270545efd675bfd65255.png"
     },
@@ -17394,7 +17396,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_bent_ch_mini_133_143_l_6_gw_4468115_thumb_03_20261016100716.png",
       "image": "images/9c5d421b72bb6656f8d7.png"
     },
@@ -17414,7 +17416,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_maverick_84_m_10_gw_4468062_thumb_03_20261016100704.png",
       "image": "images/fde481602fe22e3d9157.png"
     },
@@ -17434,7 +17436,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_maverick_86_c_str_12_gw_4468055_thumb_03_20261016100705.png",
       "image": "images/23af8e5c4668c1073bb8.png"
     },
@@ -17454,7 +17456,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_maverick_j_100_120_c_5_gw_4468023_thumb_03_20261016100701.png",
       "image": "images/57419c77078bc47e290a.png"
     },
@@ -17474,7 +17476,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_maverick_j_70_90_c_5_gw_4468019_thumb_03_20261016100701.png",
       "image": "images/40c73eb9cab4669775a7.png"
     },
@@ -17494,7 +17496,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_maven_jr_140_150_l_6_gw_4468009_thumb_03_20261016100701.png",
       "image": "images/a237aa236ff4365e278f.png"
     },
@@ -17514,7 +17516,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_maven_jr_110_130_c_5_gw_4468005_thumb_03_20261016100701.png",
       "image": "images/70f64d2a6152317cdca0.png"
     },
@@ -17534,7 +17536,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_maven_j_130_150_l_6_gw_4468001_thumb_03_20261016100701.png",
       "image": "images/305058d8d1c2baced476.png"
     },
@@ -17554,7 +17556,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_maven_j_130_150_c_5_gw_4467997_thumb_03_20261016100701.png",
       "image": "images/9e1bb56a7b666ada2e2c.png"
     },
@@ -17574,7 +17576,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_maven_j_100_120_c_5_gw_4467993_thumb_03_20261016100701.png",
       "image": "images/5f70ffc4550d53d038b1.png"
     },
@@ -17594,7 +17596,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_maven_j_70_90_c_5_gw_4467989_thumb_03_20261016100701.png",
       "image": "images/e6a961b351a4822235b9.png"
     },
@@ -17614,7 +17616,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_maven_94_cti_str_12_gw_4467973_thumb_03_20261016100652.png",
       "image": "images/e5029d3f8d02b2c0ff14.png"
     },
@@ -17634,7 +17636,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_maven_103_cti_str_12_gw_4467968_thumb_03_20261016100652.png",
       "image": "images/ca63f11597502b71bb24.png"
     },
@@ -17654,7 +17656,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_cloud_c7_white_m_10_gw_4467962_thumb_03_20261016100653.png",
       "image": "images/4dafc2e2d356a97c101b.png"
     },
@@ -17674,7 +17676,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_cloud_c7_black_m_10_gw_4467956_thumb_03_20261016100652.png",
       "image": "images/867ac0f04e64d318ea80.png"
     },
@@ -17694,7 +17696,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_cloud_q14_revoshock_s_mi_12_gw_4467932_thumb_03_20261016100613.png",
       "image": "images/42aa4c13fb60c78737ae.png"
     },
@@ -17714,7 +17716,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_redster_q4_m_10_gw_4467926_thumb_03_20261016100613.png",
       "image": "images/523fe86111a438bcad22.png"
     },
@@ -17734,7 +17736,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_redster_q5_m_10_gw_4467920_thumb_03_20261016100614.png",
       "image": "images/e6d30a2492c0a746849b.png"
     },
@@ -17754,7 +17756,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_redster_q78_revoshock_c_mi_12_gw_4467915_thumb_03_20261016100604.png",
       "image": "images/ddf5528dbc290a120e82.png"
     },
@@ -17774,7 +17776,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_redster_q98_revoshock_s_i_12_gw_4467910_thumb_03_20261016100605.png",
       "image": "images/0708fc925e9cf4c1488c.png"
     },
@@ -17794,7 +17796,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_redster_x2_70_90_c_5_gw_4467906_thumb_03_20261130102344.png",
       "image": "images/bc6c7fd3839f6ba32093.png"
     },
@@ -17814,7 +17816,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_redster_x2_100_120_c_5_gw_4467902_thumb_03_20261130102345.png",
       "image": "images/4acf835cb808261df0d6.png"
     },
@@ -17834,7 +17836,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_redster_x5_grey_m_10_gw_4467892_thumb_03_20261016100604.png",
       "image": "images/a9403105d7667afaf9ff.png"
     },
@@ -17854,7 +17856,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_redster_x5_teal_m_10_gw_4467886_thumb_03_20261016100605.png",
       "image": "images/903845b39e4e1465dd49.png"
     },
@@ -17874,7 +17876,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_bent_chetler_mini_153_163_4467871_thumb_03_20261016100604.png",
       "image": "images/9c527229a4a37b94f260.png"
     },
@@ -17894,7 +17896,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_redster_s8_revoshock_c_i_12_gw_4467835_thumb_03_20261016100551.png",
       "image": "images/6f302928c3eea2a75a3e.png"
     },
@@ -17914,7 +17916,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_redster_g8_revoshock_c_i_12_gw_4467830_thumb_03_20261016100550.png",
       "image": "images/d0a0e047fe5d6f50b905.png"
     },
@@ -17934,7 +17936,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_cloud_c8_m_10_gw_4467793_thumb_03_20261016100248.png",
       "image": "images/a0b84697bc92b43eac77.png"
     },
@@ -17954,7 +17956,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/volkl_racetiger_sc_whitevmotion_12_gw_4459944_thumb_03_20261009122538.png",
       "image": "images/94048c3c188616d3559f.png"
     },
@@ -17974,7 +17976,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/volkl_racetiger_pro70_vmotion_jr_4459940_thumb_03_20261009122538.png",
       "image": "images/d57230a5d8f10cc728ca.png"
     },
@@ -17994,7 +17996,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/volkl_peregrin_72_master_comp_16_gw_4459936_thumb_03_20261106091350.png",
       "image": "images/9f175c9e9a32fec74061.png"
     },
@@ -18014,7 +18016,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/volkl_racetiger_srx_vmotion_11_gw_4459930_thumb_03_20261106091350.png",
       "image": "images/85eaf543c583aaa530ce.png"
     },
@@ -18034,7 +18036,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/volkl_racetiger_sc_blackvmotion_12_gw_4459924_thumb_03_20261009122538.png",
       "image": "images/08249a38cb4bb9351536.png"
     },
@@ -18054,7 +18056,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/volkl_racetiger_slrmotion_12_gw_4459919_thumb_03_20261009173245.png",
       "image": "images/1f047be69cc3deb4884b.png"
     },
@@ -18074,7 +18076,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/volkl_racetiger_sl_mastercomp_16_gw_4459917_thumb_03_20261009173245.png",
       "image": "images/8291fbd122872b4e21b8.png"
     },
@@ -18094,7 +18096,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_hero_st_tinx12_gw_silver_red_4459181_thumb_03_20261009122538.png",
       "image": "images/c46293cec0b22b441d53.png"
     },
@@ -18114,7 +18116,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/stockli_laser_sl_srt_speed_d20_srt_12_blue_blk_4448022_thumb_03_20261106114543.png",
       "image": "images/435905e24ca106bfa177.png"
     },
@@ -18134,7 +18136,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/stockli_laser_wrt_srt_speed_d20_srt_12_red_4448018_thumb_03_20261106112839.png",
       "image": "images/5d7c0dd8743afb6a9850.png"
     },
@@ -18154,7 +18156,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/stockli_laser_wrt_pro_srt_speed_d20_srt12_black_4448014_thumb_03_20261106112838.png",
       "image": "images/69d98b87fa6c9bc59d33.png"
     },
@@ -18174,7 +18176,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/stockli_laser_wrt_pro_ita_edt_wrt_carb_d20_srt_12_4448011_thumb_03_20261106121458.png",
       "image": "images/1c94d722dd41a3b8b818.png"
     },
@@ -18194,7 +18196,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/stockli_stormrider_88_4448008_thumb_03_20261106114544.png",
       "image": "images/7a6cc2515e161e0ab0eb.png"
     },
@@ -18214,7 +18216,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/stockli_montero_ax_strive_13_d_yellow_4448005_thumb_03_20261106114543.png",
       "image": "images/6ae9e4cf2cecb7329a1e.png"
     },
@@ -18234,7 +18236,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/stockli_laser_mp_stoe_ff29_mc_12_blk_4448002_thumb_03_20261106120044.png",
       "image": "images/b124d364f76dab10a62d.png"
     },
@@ -18254,7 +18256,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/stockli_laser_sc_stoe_ff29_mc_12_blk_4447997_thumb_03_20261106112839.png",
       "image": "images/e0413d161bb02b02a82e.png"
     },
@@ -18274,7 +18276,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/van_deer_gs_pro_rs_piston_comp_16_rd_grey_black_4445993_thumb_03_20261013141313.png",
       "image": "images/2d7936ae5427a638e222.png"
     },
@@ -18294,7 +18296,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/van_deer_freeride_98_4445982_thumb_03_20261013101313.png",
       "image": "images/ebd06fd7efdcad34aead.png"
     },
@@ -18314,7 +18316,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/van_deer_gs_pro_rs_piston_comp_16_rd_grey_black_4445980_thumb_03_20261106091351.png",
       "image": "images/d7feee9cd63f494b8494.png"
     },
@@ -18334,7 +18336,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/van_deer_pro_series_piston_comp_12_gw_khaki_4445977_thumb_03_20261013141311.png",
       "image": "images/707b8d75a021fed895cb.png"
     },
@@ -18354,7 +18356,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/van_deer_h_power_89_fdt_race_pcomp_13fdt_gw_ocher_4445973_thumb_03_20261013101254.png",
       "image": "images/d8b185ff825e7838ae8c.png"
     },
@@ -18374,7 +18376,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/van_deer_h_power_78_fdt_race_pcomp_13fdt_gw_khaki_4445969_thumb_03_20261013101254.png",
       "image": "images/5b20adcf44ab9da53d23.png"
     },
@@ -18394,7 +18396,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/van_deer_h_power_68_fdt_race_pcomp_13fdt_gw_blk_4445964_thumb_03_20261013101254.png",
       "image": "images/f2f3feb082508311ee26.png"
     },
@@ -18414,7 +18416,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_nova_10xpress_11_gw_sunset_4441549_thumb_03_20260923172521.png",
       "image": "images/e623b7fac2628dc7b207.png"
     },
@@ -18434,7 +18436,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_savagepistemnx12_konect_savage_4441545_thumb_03_20260923172521.png",
       "image": "images/49ce0e91de5e7e0848d3.png"
     },
@@ -18454,7 +18456,7 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_react_rtxxpress_10_gw_blk_4441538_thumb_03_20261023122655.png",
       "image": "images/4a6a750119977c5825ce.png"
     },
@@ -18474,9 +18476,2020 @@
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_react_rtinx_12_gw_4441532_thumb_03_20261023121716.png",
       "image": "images/96e3e8af7a8d84f15c80.png"
+    },
+    {
+      "id": "c55cda891111cc024c02",
+      "store": "Bottero Ski",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/494575-scarponi-sci-lange-shadow-115-w-lv-gw.html",
+      "name": "Scarponi sci SHADOW 115 W LV GW - Donna",
+      "brand": "Non classificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 479.0,
+          "list_price": 600.0
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/58721-home_default/494575-scarponi-sci-lange-shadow-115-w-lv-gw.jpg",
+      "image": "images/c55cda891111cc024c02.webp"
+    },
+    {
+      "id": "8de759b2d5299749e4a2",
+      "store": "Bottero Ski",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/155-Allround/494576-scarponi-sci-lange-shadow-95-w-lv-gw.html",
+      "name": "Scarponi sci All RoundSHADOW 95 W LV GW",
+      "brand": "Non classificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 399.0,
+          "list_price": 500.0
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/58722-home_default/494576-scarponi-sci-lange-shadow-95-w-lv-gw.jpg",
+      "image": "images/8de759b2d5299749e4a2.webp"
+    },
+    {
+      "id": "358fc07c1bbce7ef2265",
+      "store": "Bottero Ski",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/494577-scarponi-sci-lange-shadow-85-w-mv-gw.html",
+      "name": "Scarponi sci SHADOW 85 W MV GW",
+      "brand": "Non classificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 359.0,
+          "list_price": 450.0
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/58723-home_default/494577-scarponi-sci-lange-shadow-85-w-mv-gw.jpg",
+      "image": "images/358fc07c1bbce7ef2265.webp"
+    },
+    {
+      "id": "c79cb0af62c0a781ff57",
+      "store": "Bottero Ski",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/494580-scarponi-sci-lange-concept-10-5-w-gw-boa.html",
+      "name": "Scarponi sci CONCEPT 10.5 W GW BOA",
+      "brand": "Non classificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 459.0,
+          "list_price": 575.0
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/58725-home_default/494580-scarponi-sci-lange-concept-10-5-w-gw-boa.jpg",
+      "image": "images/c79cb0af62c0a781ff57.webp"
+    },
+    {
+      "id": "bf0be45464c5d4a5024b",
+      "store": "Bottero Ski",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/494775-scarponi-sci-rossignol-alltrack-80-w-boa-gw.html",
+      "name": "Scarponi sci ALLTRACK 80 W BOA GW Donna - BEIGE/T",
+      "brand": "Non classificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 399.0,
+          "list_price": 500.0
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/58223-home_default/494775-scarponi-sci-rossignol-alltrack-80-w-boa-gw.jpg",
+      "image": "images/bf0be45464c5d4a5024b.jpg"
+    },
+    {
+      "id": "b381fed9f53414caba84",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-hero-j3-power-grey.html",
+      "name": "ROSSIGNOL HERO J3 - POWER GREY",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 98.36,
+          "list_price": 122.95,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/background-def/end/articoli/rossignol_hero_j3_power_grey_4519154_thumb_03_20261119142646.png",
+      "image": "images/b381fed9f53414caba84.png"
+    },
+    {
+      "id": "dd911ce3324ad094a91f",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-comp-j4-black.html",
+      "name": "ROSSIGNOL COMP J4 - BLACK",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 104.92,
+          "list_price": 131.15,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/background-def/end/articoli/rossignol_comp_j4_black_4519142_thumb_03_20261124162018.png",
+      "image": "images/dd911ce3324ad094a91f.png"
+    },
+    {
+      "id": "462e51f56caeb6a4a325",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-hero-j4-power-grey.html",
+      "name": "ROSSIGNOL HERO J4 - POWER GREY",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 104.92,
+          "list_price": 131.15,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/background-def/end/articoli/rossignol_hero_j4_power_grey_4519136_thumb_03_20261124162018.png",
+      "image": "images/462e51f56caeb6a4a325.png"
+    },
+    {
+      "id": "821fc932467c2a98a950",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-alltrack-jr-80-black-violet.html",
+      "name": "ROSSIGNOL ALLTRACK JR 80 - BLACK VIOLET",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 183.25,
+          "list_price": 270.49,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_alltrack_jr_80_black_violet_4519129_thumb_03_20261119142646.png",
+      "image": "images/821fc932467c2a98a950.png"
+    },
+    {
+      "id": "879c55a7131c76528c18",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-vizion-4b-90-elite-90-w-gw-w.html",
+      "name": "ROSSIGNOL VIZION 4B 90 ELITE 90 W GW - W",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 377.05,
+          "list_price": 471.31,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_vizion_4b_90_elite_90_w_gw_w_4519122_thumb_03_20261119142646.png",
+      "image": "images/879c55a7131c76528c18.png"
+    },
+    {
+      "id": "27201d0bde204c96c1a9",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-alltrack-70-w-beige-violet-b.html",
+      "name": "ROSSIGNOL ALLTRACK 70 W - BEIGE/VIOLET B",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 219.67,
+          "list_price": 274.59,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_alltrack_70_w_beigeviolet_b_4519115_thumb_03_20261124162017.png",
+      "image": "images/27201d0bde204c96c1a9.png"
+    },
+    {
+      "id": "a47eb8c78775339bced5",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-alltrack-80-w-gw-red-beige-m.html",
+      "name": "ROSSIGNOL ALLTRACK 80 W GW - RED BEIGE/M",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 233.52,
+          "list_price": 348.36,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_alltrack_80_w_gw_red_beigem_4519108_thumb_03_20261119142647.png",
+      "image": "images/a47eb8c78775339bced5.png"
+    },
+    {
+      "id": "257c8225892e9df3cb1f",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-alltrack-90-w-boa-gw-khaki-p.html",
+      "name": "ROSSIGNOL ALLTRACK 90 W BOA GW - KHAKI/P",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 316.58,
+          "list_price": 471.31,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_alltrack_90_w_boa_gw_khakip_4519101_thumb_03_20261119142645.png",
+      "image": "images/257c8225892e9df3cb1f.png"
+    },
+    {
+      "id": "6429a7c2925ac2aa5d3b",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-alltrack-90-pro-boa-w.html",
+      "name": "ROSSIGNOL ALLTRACK 90 PRO BOA W",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 316.31,
+          "list_price": 471.31,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_alltrack_90_pro_boa_w_4519087_thumb_03_20261126194805.png",
+      "image": "images/6429a7c2925ac2aa5d3b.png"
+    },
+    {
+      "id": "0b91c32634a1b27c0997",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-vizion-4b-80-w-gw-white.html",
+      "name": "ROSSIGNOL VIZION 4B 80 W GW- WHITE",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 311.48,
+          "list_price": 389.34,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_vizion_4b_80_w_gw_white_4519073_thumb_03_20261124162017.png",
+      "image": "images/0b91c32634a1b27c0997.png"
+    },
+    {
+      "id": "a53b7f28e85b1d9692ea",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-vizion-4b-80-pro-w-gw-black.html",
+      "name": "ROSSIGNOL VIZION 4B 80 PRO W GW BLACK",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 311.48,
+          "list_price": 389.34,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_vizion_4b_80_pro_w_gw_black_4519066_thumb_03_20261119142645.png",
+      "image": "images/a53b7f28e85b1d9692ea.png"
+    },
+    {
+      "id": "984b6480bd68fe4fb2c1",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-vizion-4b-80-pro-w-gw-white.html",
+      "name": "ROSSIGNOL VIZION 4B 80 PRO W GW- WHITE",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 311.48,
+          "list_price": 389.34,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_vizion_4b_80_pro_w_gw_white_4519059_thumb_03_20261124161955.png",
+      "image": "images/984b6480bd68fe4fb2c1.png"
+    },
+    {
+      "id": "538a1e11d7480c566c9c",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-vizion-4b-90-pro-90-w-gw-sab.html",
+      "name": "ROSSIGNOL VIZION 4B 90 PRO 90 W GW - SAB",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 377.05,
+          "list_price": 471.31,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_vizion_4b_90_pro_90_w_gw_sab_4519052_thumb_03_20261119142646.png",
+      "image": "images/538a1e11d7480c566c9c.png"
+    },
+    {
+      "id": "7febbcfc97baf224a22d",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-vizion-4b-100-pro-w-gw-whit.html",
+      "name": "ROSSIGNOL VIZION 4B 100 PRO W GW- WHIT",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 442.62,
+          "list_price": 553.28,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_vizion_4b_100_pro_w_gw_whit_4519045_thumb_03_20261124161955.png",
+      "image": "images/7febbcfc97baf224a22d.png"
+    },
+    {
+      "id": "c50329ed4efd0a98296b",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-kelia-50-black-white.html",
+      "name": "ROSSIGNOL KELIA 50 - BLACK/WHITE",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 143.44,
+          "list_price": 213.11,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_kelia_50_blackwhite_4519038_thumb_03_20261119142644.png",
+      "image": "images/c50329ed4efd0a98296b.png"
+    },
+    {
+      "id": "6cbba79f447a8ed096e7",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-pure-comfort-60-black.html",
+      "name": "ROSSIGNOL PURE COMFORT 60 - BLACK",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 177.05,
+          "list_price": 221.31,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_pure_comfort_60_black_4519031_thumb_03_20261124161954.png",
+      "image": "images/6cbba79f447a8ed096e7.png"
+    },
+    {
+      "id": "6e87ee88f4d69f79a306",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-pure-comfort-60-white-grey-4519024.html",
+      "name": "ROSSIGNOL PURE COMFORT 60 - WHITE GREY",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 177.05,
+          "list_price": 221.31,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_pure_comfort_60_white_grey_4519024_thumb_03_20261124161954.png",
+      "image": "images/6e87ee88f4d69f79a306.png"
+    },
+    {
+      "id": "4656de3fea48fc1125d6",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-pure-75-dark-grey-metal.html",
+      "name": "ROSSIGNOL PURE 75- DARK GREY METAL",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 189.34,
+          "list_price": 274.59,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_pure_75_dark_grey_metal_4519017_thumb_03_20261119142625.png",
+      "image": "images/4656de3fea48fc1125d6.png"
+    },
+    {
+      "id": "f73aec80ec70b5d221f2",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-pure-85-boa-gw-dark-grey.html",
+      "name": "ROSSIGNOL PURE 85 BOA GW- DARK GREY",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 287.42,
+          "list_price": 430.33,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_pure_85_boa_gw_dark_grey_4519010_thumb_03_20261124161954.png",
+      "image": "images/f73aec80ec70b5d221f2.png"
+    },
+    {
+      "id": "3b22308d6720ad2e595b",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-pure-85-pro-boa-gw-black.html",
+      "name": "ROSSIGNOL PURE 85 PRO BOA GW - BLACK",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 344.26,
+          "list_price": 430.33,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_pure_85_pro_boa_gw_black_4519003_thumb_03_20261119142623.png",
+      "image": "images/3b22308d6720ad2e595b.png"
+    },
+    {
+      "id": "18f2723f85e854723143",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-pure-85-pro-gw-black.html",
+      "name": "ROSSIGNOL PURE 85 PRO GW- BLACK",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 233.25,
+          "list_price": 348.36,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_pure_85_pro_gw_black_4518996_thumb_03_20261119142625.png",
+      "image": "images/18f2723f85e854723143.png"
+    },
+    {
+      "id": "4be654aece2ec5412213",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-pure-95-pro-boa-gw-white.html",
+      "name": "ROSSIGNOL PURE 95 PRO BOA GW - WHITE",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 315.55,
+          "list_price": 471.31,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_pure_95_pro_boa_gw_white_4518989_thumb_03_20261119142625.png",
+      "image": "images/4be654aece2ec5412213.png"
+    },
+    {
+      "id": "a10cef6444139c256cf6",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-pure-95-pro-gw-sporty.html",
+      "name": "ROSSIGNOL PURE 95 PRO GW- SPORTY",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 311.48,
+          "list_price": 389.34,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_pure_95_pro_gw_sporty_4518982_thumb_03_20261124161954.png",
+      "image": "images/a10cef6444139c256cf6.png"
+    },
+    {
+      "id": "3c0d3dc202861c56fe73",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-pure-105-pro-gw-black.html",
+      "name": "ROSSIGNOL PURE 105 PRO GW- BLACK",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 327.87,
+          "list_price": 409.84,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_pure_105_pro_gw_black_4518975_thumb_03_20261124161956.png",
+      "image": "images/3c0d3dc202861c56fe73.png"
+    },
+    {
+      "id": "dc0793e6aa86af79d48e",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-pure-75-elite-gw-dar.html",
+      "name": "ROSSIGNOL PURE 75 ELITE GW-DAR",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 262.3,
+          "list_price": 327.87,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_pure_75_elite_gw_dar_4518968_thumb_03_20261124161954.png",
+      "image": "images/dc0793e6aa86af79d48e.png"
+    },
+    {
+      "id": "d5d55f9647bb11681442",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-pure-125-elite-gw-tonic-sun.html",
+      "name": "ROSSIGNOL PURE 125 ELITE GW- TONIC SUN",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 377.05,
+          "list_price": 471.31,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_pure_125_elite_gw_tonic_sun_4518961_thumb_03_20261119142624.png",
+      "image": "images/d5d55f9647bb11681442.png"
+    },
+    {
+      "id": "36b5b7b76f8915c6c6b7",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-track-90-hv-steel-grey-blac.html",
+      "name": "ROSSIGNOL TRACK 90 HV+ - STEEL GREY/BLAC",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 186.07,
+          "list_price": 274.59,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_track_90_hv_steel_greyblac_4518950_thumb_03_20261119142624.png",
+      "image": "images/36b5b7b76f8915c6c6b7.png"
+    },
+    {
+      "id": "0f31f29f6c2df2b1a26a",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-track-110-hv-gw-dark-grey-i.html",
+      "name": "ROSSIGNOL TRACK 110 HV+ GW - DARK GREY/I",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 235.98,
+          "list_price": 348.36,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_track_110_hv_gw_dark_greyi_4518941_thumb_03_20261119142623.png",
+      "image": "images/0f31f29f6c2df2b1a26a.png"
+    },
+    {
+      "id": "2f79c093ba72bd210678",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-track-130-hv-gw-steel-grey.html",
+      "name": "ROSSIGNOL TRACK 130 HV+ GW - STEEL GREY/",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 344.26,
+          "list_price": 430.33,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_track_130_hv_gw_steel_grey_4518932_thumb_03_20261119142625.png",
+      "image": "images/2f79c093ba72bd210678.png"
+    },
+    {
+      "id": "e776f1a77fd59d8907aa",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-alltrack-90-hv-boa-gw-steel.html",
+      "name": "ROSSIGNOL ALLTRACK 90 HV BOA GW - STEEL",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 327.87,
+          "list_price": 409.84,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_alltrack_90_hv_boa_gw_steel_4518923_thumb_03_20261119142626.png",
+      "image": "images/e776f1a77fd59d8907aa.png"
+    },
+    {
+      "id": "771e78bab5a59c9bc888",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-alltrack-130-hv-boa-gw-steel.html",
+      "name": "ROSSIGNOL ALLTRACK 130 HV BOA GW - STEEL",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 383.25,
+          "list_price": 553.28,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_alltrack_130_hv_boa_gw_steel_4518905_thumb_03_20261119142624.png",
+      "image": "images/771e78bab5a59c9bc888.png"
+    },
+    {
+      "id": "2f6a71fb4d84cfb4083c",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-alltrack-90-pro-mv-boa-gw-bro.html",
+      "name": "ROSSIGNOL ALLTRACK 90 PRO MV BOA GW- BRO",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 327.87,
+          "list_price": 409.84,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_alltrack_90_pro_mv_boa_gw_bro_4518898_thumb_03_20261119141736.png",
+      "image": "images/2f6a71fb4d84cfb4083c.png"
+    },
+    {
+      "id": "52591dc72f55973aba5b",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-alltrack-110-pro-mv-gw-dark.html",
+      "name": "ROSSIGNOL ALLTRACK 110 PRO MV GW - DARK",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 268.85,
+          "list_price": 389.34,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_alltrack_110_pro_mv_gw_dark_4518889_thumb_03_20261119141738.png",
+      "image": "images/52591dc72f55973aba5b.png"
+    },
+    {
+      "id": "a397e7f175864b55602f",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-alltrack-110-pro-mv-boa-gw-b.html",
+      "name": "ROSSIGNOL ALLTRACK 110 PRO MV BOA GW- B",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 316.92,
+          "list_price": 471.31,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_alltrack_110_pro_mv_boa_gw_b_4518882_thumb_03_20261119141736.png",
+      "image": "images/a397e7f175864b55602f.png"
+    },
+    {
+      "id": "2abe3cf50b134088d4fe",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-vizion-4b-100-hv-gw-silver-g.html",
+      "name": "ROSSIGNOL VIZION 4B 100 HV GW - SILVER G",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 311.48,
+          "list_price": 389.34,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_vizion_4b_100_hv_gw_silver_g_4518859_thumb_03_20261119141737.png",
+      "image": "images/2abe3cf50b134088d4fe.png"
+    },
+    {
+      "id": "db6a61e8f82c9e5ddcd3",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-vizion-4b-100-pro-mv-gw-silv.html",
+      "name": "ROSSIGNOL VIZION 4B 100 PRO MV GW - SILV",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 311.48,
+          "list_price": 389.34,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_vizion_4b_100_pro_mv_gw_silv_4518850_thumb_03_20261119141737.png",
+      "image": "images/db6a61e8f82c9e5ddcd3.png"
+    },
+    {
+      "id": "a7c6ca4cdc9e10991664",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-vizion-4b-120-hv-gw-blu.html",
+      "name": "ROSSIGNOL VIZION 4B 120 HV GW - BLU",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 377.05,
+          "list_price": 471.31,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_vizion_4b_120_hv_gw_blu_4518841_thumb_03_20261124161954.png",
+      "image": "images/a7c6ca4cdc9e10991664.png"
+    },
+    {
+      "id": "8f44185264acda77728a",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-vizion-4b-120-pro-mv-gw-blue.html",
+      "name": "ROSSIGNOL VIZION 4B 120 PRO MV GW - BLUE",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 377.05,
+          "list_price": 471.31,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_vizion_4b_120_pro_mv_gw_blue_4518832_thumb_03_20261124161955.png",
+      "image": "images/8f44185264acda77728a.png"
+    },
+    {
+      "id": "cbb10edb327b34d67728",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-vizion-4b-130-elite-lv-gw-g.html",
+      "name": "ROSSIGNOL VIZION 4B 130 ELITE LV GW- G",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 442.62,
+          "list_price": 553.28,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_vizion_4b_130_elite_lv_gw_g_4518823_thumb_03_20261119141736.png",
+      "image": "images/cbb10edb327b34d67728.png"
+    },
+    {
+      "id": "ef4d091eb348abfce6bc",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-evo-70-hv-red-black.html",
+      "name": "ROSSIGNOL EVO 70 HV+ RED/BLACK",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 170.49,
+          "list_price": 213.11,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_evo_70_hv_redblack_4518812_thumb_03_20261124161927.png",
+      "image": "images/ef4d091eb348abfce6bc.png"
+    },
+    {
+      "id": "8a8ca0fccdd864712c5c",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-speed-80-hv-black-4518801.html",
+      "name": "ROSSIGNOL SPEED 80 HV+ - BLACK",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 190.16,
+          "list_price": 237.7,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_speed_80_hv_black_4518801_thumb_03_20261124161926.png",
+      "image": "images/8a8ca0fccdd864712c5c.png"
+    },
+    {
+      "id": "33f23a79b74991385832",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-speed-100-hv-black-4518792.html",
+      "name": "ROSSIGNOL SPEED 100 HV+ - BLACK",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 219.67,
+          "list_price": 274.59,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_speed_100_hv_black_4518792_thumb_03_20261119141735.png",
+      "image": "images/33f23a79b74991385832.png"
+    },
+    {
+      "id": "e8ac20107cccb97e5cab",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-speed-120-hv-gw-black-4518782.html",
+      "name": "ROSSIGNOL SPEED 120 HV+ GW- BLACK",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 278.69,
+          "list_price": 348.36,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_speed_120_hv_gw_black_4518782_thumb_03_20261124161926.png",
+      "image": "images/e8ac20107cccb97e5cab.png"
+    },
+    {
+      "id": "447e9a6c02a411021f47",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-hi-speed-100-hv-boa-gw-storm.html",
+      "name": "ROSSIGNOL HI-SPEED 100 HV BOA GW - STORM",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 327.87,
+          "list_price": 409.84,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_hi_speed_100_hv_boa_gw_storm_4518773_thumb_03_20261124161926.png",
+      "image": "images/447e9a6c02a411021f47.png"
+    },
+    {
+      "id": "077721252535d79a6a77",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-hi-speed-120-hv-boa-gw-st.html",
+      "name": "ROSSIGNOL HI-SPEED 120 HV BOA GW - ST",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 409.84,
+          "list_price": 512.3,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_hi_speed_120_hv_boa_gw_st_4518764_thumb_03_20261119141738.png",
+      "image": "images/077721252535d79a6a77.png"
+    },
+    {
+      "id": "3156af1f2ffc0c3eb4b0",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-hi-speed-120-hv-gw-storm-gre.html",
+      "name": "ROSSIGNOL HI-SPEED 120 HV GW - STORM GRE",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 344.26,
+          "list_price": 430.33,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_hi_speed_120_hv_gw_storm_gre_4518755_thumb_03_20261124161926.png",
+      "image": "images/3156af1f2ffc0c3eb4b0.png"
+    },
+    {
+      "id": "aa7b85166e36d15a2c78",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-hi-speed-pro-100-mv-black.html",
+      "name": "ROSSIGNOL HI-SPEED PRO 100 MV - BLACK",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 262.3,
+          "list_price": 327.87,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_hi_speed_pro_100_mv_black_4518738_thumb_03_20261124161927.png",
+      "image": "images/aa7b85166e36d15a2c78.png"
+    },
+    {
+      "id": "3518231298757c03afee",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-hi-speed-100-pro-mv-boa-gw-s.html",
+      "name": "ROSSIGNOL HI-SPEED 100 PRO MV BOA GW - S",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 327.87,
+          "list_price": 409.84,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_hi_speed_100_pro_mv_boa_gw_s_4518729_thumb_03_20261124161927.png",
+      "image": "images/3518231298757c03afee.png"
+    },
+    {
+      "id": "81fc1cac4cb546b3b1e9",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-hi-speed-120-pro-mv-gw-g.html",
+      "name": "ROSSIGNOL HI-SPEED 120 PRO MV GW - G",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 311.43,
+          "list_price": 450.82,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_hi_speed_120_pro_mv_gw_g_4518720_thumb_03_20261119141710.png",
+      "image": "images/81fc1cac4cb546b3b1e9.png"
+    },
+    {
+      "id": "c33491d76b62d20773e1",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-hi-speed-140-elite-lv-g.html",
+      "name": "ROSSIGNOL HI-SPEED 140 ELITE LV G",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 459.02,
+          "list_price": 573.77,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_hi_speed_140_elite_lv_g_4518702_thumb_03_20261119141710.png",
+      "image": "images/c33491d76b62d20773e1.png"
+    },
+    {
+      "id": "4d6b90db8a54247a1f17",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/rossignol-hero-world-cup-120-lv-power.html",
+      "name": "ROSSIGNOL HERO WORLD CUP 120 LV - POWER",
+      "brand": "ROSSIGNOL",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 340.16,
+          "list_price": 491.8,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_hero_world_cup_120_lv_power_4518695_thumb_03_20261124161926.png",
+      "image": "images/4d6b90db8a54247a1f17.png"
+    },
+    {
+      "id": "b1ef0099f364977c160d",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/nordica-pro-machine-3-130-gw-l-98.html",
+      "name": "NORDICA PRO MACHINE 3 130 GW L 98",
+      "brand": "NORDICA",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 434.34,
+          "list_price": 549.18,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/nordica_pro_machine_3_130_gw_l_98_4486835_thumb_03_20261016144613.png",
+      "image": "images/b1ef0099f364977c160d.png"
+    },
+    {
+      "id": "f0e6eea93b16805a9cbf",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-magna-90x.html",
+      "name": "ATOMIC HAWX MAGNA 90X",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 216.35,
+          "list_price": 270.48,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_90x_4469407_thumb_03_20261123180230.png",
+      "image": "images/f0e6eea93b16805a9cbf.png"
+    },
+    {
+      "id": "c9e106de1cd6259a0329",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-prime-95x-w-4469401.html",
+      "name": "ATOMIC HAWX PRIME 95X W",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 277.79,
+          "list_price": 352.45,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_95x_w_4469401_thumb_03_20261123180232.png",
+      "image": "images/c9e106de1cd6259a0329.png"
+    },
+    {
+      "id": "3d08751e64783fe65253",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-prime-100x-4469393.html",
+      "name": "ATOMIC HAWX PRIME 100X",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 281.93,
+          "list_price": 352.45,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_100x_4469393_thumb_03_20261123180236.png",
+      "image": "images/3d08751e64783fe65253.png"
+    },
+    {
+      "id": "009ce60b39bf40b2b7a1",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-prime-110-boa.html",
+      "name": "ATOMIC HAWX PRIME 110 BOA",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 274.95,
+          "list_price": 409.83,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_110_boa_4469386_thumb_03_20261016101614.png",
+      "image": "images/009ce60b39bf40b2b7a1.png"
+    },
+    {
+      "id": "82c57c1e63acc0280389",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-ultra-115-s-w-4469379.html",
+      "name": "ATOMIC HAWX ULTRA 115 S W",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 367.17,
+          "list_price": 459.01,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_ultra_115_s_w_4469379_thumb_03_20261016101601.png",
+      "image": "images/82c57c1e63acc0280389.png"
+    },
+    {
+      "id": "c247b8a0c0c67b288674",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-ultra-130-s-4469371.html",
+      "name": "ATOMIC HAWX ULTRA 130 S",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 393.4,
+          "list_price": 491.8,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_ultra_130_s_4469371_thumb_03_20261016101601.png",
+      "image": "images/c247b8a0c0c67b288674.png"
+    },
+    {
+      "id": "a81074077066b171bdcc",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-remedy-90-lc.html",
+      "name": "ATOMIC REMEDY 90 LC",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 245.08,
+          "list_price": 327.86,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_remedy_90_lc_4469364_thumb_03_20261016101601.png",
+      "image": "images/a81074077066b171bdcc.png"
+    },
+    {
+      "id": "ed34f16e5f02739d1f30",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-magna-95x-boa-w.html",
+      "name": "ATOMIC HAWX MAGNA 95X BOA W",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 281.93,
+          "list_price": 352.45,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_95x_boa_w_4469358_thumb_03_20261123180231.png",
+      "image": "images/ed34f16e5f02739d1f30.png"
+    },
+    {
+      "id": "160b78a77526f98b11e1",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-magna-100x-boa.html",
+      "name": "ATOMIC HAWX MAGNA 100X BOA",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 281.93,
+          "list_price": 352.45,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_100x_boa_4469350_thumb_03_20261123180231.png",
+      "image": "images/160b78a77526f98b11e1.png"
+    },
+    {
+      "id": "a0335f26d970b475c46d",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-nexus-95-w.html",
+      "name": "ATOMIC NEXUS 95 W",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 300.82,
+          "list_price": 409.83,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_nexus_95_w_4469315_thumb_03_20261016101601.png",
+      "image": "images/a0335f26d970b475c46d.png"
+    },
+    {
+      "id": "7ada99bed888724c355e",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-nexus-105-boa-w.html",
+      "name": "ATOMIC NEXUS 105 BOA W",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 413.07,
+          "list_price": 516.39,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_nexus_105_boa_w_4469301_thumb_03_20261016101601.png",
+      "image": "images/7ada99bed888724c355e.png"
+    },
+    {
+      "id": "649b1126ac65159a5bb4",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-nexus-110.html",
+      "name": "ATOMIC NEXUS 110",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 308.25,
+          "list_price": 409.83,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_nexus_110_4469293_thumb_03_20261016101602.png",
+      "image": "images/649b1126ac65159a5bb4.png"
+    },
+    {
+      "id": "b52bae89fb02dfe813fe",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-nexus-120-boa.html",
+      "name": "ATOMIC NEXUS 120 BOA",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 413.07,
+          "list_price": 516.39,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_nexus_120_boa_4469275_thumb_03_20261016101602.png",
+      "image": "images/b52bae89fb02dfe813fe.png"
+    },
+    {
+      "id": "571e73d85376dc1ddf2e",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-nexus-130-boa.html",
+      "name": "ATOMIC NEXUS 130 BOA",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 445.86,
+          "list_price": 557.37,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_nexus_130_boa_4469266_thumb_03_20261016101601.png",
+      "image": "images/571e73d85376dc1ddf2e.png"
+    },
+    {
+      "id": "667dd8de19e6add91f56",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-magna-75-w-4469171.html",
+      "name": "ATOMIC HAWX MAGNA 75 W",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 196.68,
+          "list_price": 245.89,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_75_w_4469171_thumb_03_20261016101535.png",
+      "image": "images/667dd8de19e6add91f56.png"
+    },
+    {
+      "id": "a05bd4773f3e18a4ff47",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-magna-75-w-4469165.html",
+      "name": "ATOMIC HAWX MAGNA 75 W",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 196.68,
+          "list_price": 245.89,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_75_w_4469165_thumb_03_20261016101535.png",
+      "image": "images/a05bd4773f3e18a4ff47.png"
+    },
+    {
+      "id": "8d874c893aad2127aa6f",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-magna-85-w.html",
+      "name": "ATOMIC HAWX MAGNA 85 W",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 236.02,
+          "list_price": 295.07,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_85_w_4469159_thumb_03_20261016101535.png",
+      "image": "images/8d874c893aad2127aa6f.png"
+    },
+    {
+      "id": "355ceb5245e75c1b4449",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-magna-85-boa-w.html",
+      "name": "ATOMIC HAWX MAGNA 85 BOA W",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 301.6,
+          "list_price": 377.04,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_85_boa_w_4469153_thumb_03_20261016101536.png",
+      "image": "images/355ceb5245e75c1b4449.png"
+    },
+    {
+      "id": "f494ab4297fd1d4cd5f2",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-magna-95-boa-w.html",
+      "name": "ATOMIC HAWX MAGNA 95 BOA W",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 327.83,
+          "list_price": 409.83,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_95_boa_w_4469146_thumb_03_20261016101536.png",
+      "image": "images/f494ab4297fd1d4cd5f2.png"
+    },
+    {
+      "id": "d40037fc41d73355713c",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-magna-105-s-boa-w.html",
+      "name": "ATOMIC HAWX MAGNA 105 S BOA W",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 367.17,
+          "list_price": 459.01,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_105_s_boa_w_4469139_thumb_03_20261016101535.png",
+      "image": "images/d40037fc41d73355713c.png"
+    },
+    {
+      "id": "6bce3fc6b68a4d6f1535",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-magna-90.html",
+      "name": "ATOMIC HAWX MAGNA 90",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 196.68,
+          "list_price": 245.89,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_90_4469130_thumb_03_20261016101536.png",
+      "image": "images/6bce3fc6b68a4d6f1535.png"
+    },
+    {
+      "id": "ef6d1fe451679b75b3d2",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-magna-100-4469121.html",
+      "name": "ATOMIC HAWX MAGNA 100",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 236.02,
+          "list_price": 295.07,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_100_4469121_thumb_03_20261016101535.png",
+      "image": "images/ef6d1fe451679b75b3d2.png"
+    },
+    {
+      "id": "201690b603e15f921eb0",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-magna-110.html",
+      "name": "ATOMIC HAWX MAGNA 110",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 301.6,
+          "list_price": 377.04,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_110_4469114_thumb_03_20261016101429.png",
+      "image": "images/201690b603e15f921eb0.png"
+    },
+    {
+      "id": "4feb4ecb5e08fd9d7c8c",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-magna-110-s-4469105.html",
+      "name": "ATOMIC HAWX MAGNA 110 S",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 327.83,
+          "list_price": 409.83,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_110_s_4469105_thumb_03_20261016101428.png",
+      "image": "images/4feb4ecb5e08fd9d7c8c.png"
+    },
+    {
+      "id": "69b3d8c11f13a8250a82",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-magna-130-s.html",
+      "name": "ATOMIC HAWX MAGNA 130 S",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 393.36,
+          "list_price": 491.8,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_130_s_4469097_thumb_03_20261016101428.png",
+      "image": "images/69b3d8c11f13a8250a82.png"
+    },
+    {
+      "id": "ad6e9d5421a6d2a8f22f",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-magna-110-s-boa.html",
+      "name": "ATOMIC HAWX MAGNA 110 S BOA",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 367.17,
+          "list_price": 459.01,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_110_s_boa_4469088_thumb_03_20261016101428.png",
+      "image": "images/ad6e9d5421a6d2a8f22f.png"
+    },
+    {
+      "id": "fcb514f7aab08fe35e64",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-magna-130-s-boa.html",
+      "name": "ATOMIC HAWX MAGNA 130 S BOA",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 432.75,
+          "list_price": 540.98,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_130_s_boa_4469079_thumb_03_20261016101415.png",
+      "image": "images/fcb514f7aab08fe35e64.png"
+    },
+    {
+      "id": "05a34e315d28db1afee0",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-magna-120-s-dual-boa.html",
+      "name": "ATOMIC HAWX MAGNA 120 S DUAL BOA",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 416.58,
+          "list_price": 540.98,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_120_s_dual_boa_4469072_thumb_03_20261016101414.png",
+      "image": "images/05a34e315d28db1afee0.png"
+    },
+    {
+      "id": "f096fe7b376dee9f2e2b",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-prime-95-w.html",
+      "name": "ATOMIC HAWX PRIME 95 W",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 301.6,
+          "list_price": 377.04,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_95_w_4469059_thumb_03_20261016101414.png",
+      "image": "images/f096fe7b376dee9f2e2b.png"
+    },
+    {
+      "id": "a413870c3e46678501b6",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-prime-105-s-w.html",
+      "name": "ATOMIC HAWX PRIME 105 S W",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 327.83,
+          "list_price": 409.83,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_105_s_w_4469052_thumb_03_20261016101414.png",
+      "image": "images/a413870c3e46678501b6.png"
+    },
+    {
+      "id": "27009a881d231fded90a",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-prime-85-boa-w.html",
+      "name": "ATOMIC HAWX PRIME 85 BOA W",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 301.6,
+          "list_price": 377.04,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_85_boa_w_4469045_thumb_03_20261016101414.png",
+      "image": "images/27009a881d231fded90a.png"
+    },
+    {
+      "id": "aaa7ba3800d50bc5b6f0",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-prime-95-boa-w.html",
+      "name": "ATOMIC HAWX PRIME 95 BOA W",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 319.67,
+          "list_price": 409.83,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_95_boa_w_4469038_thumb_03_20261016101414.png",
+      "image": "images/aaa7ba3800d50bc5b6f0.png"
+    },
+    {
+      "id": "7def1ec64373f1de09d0",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-prime-105-s-boa-w.html",
+      "name": "ATOMIC HAWX PRIME 105 S BOA W",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 367.17,
+          "list_price": 459.01,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_105_s_boa_w_4469031_thumb_03_20261016101414.png",
+      "image": "images/7def1ec64373f1de09d0.png"
+    },
+    {
+      "id": "b25f71ea2c030055dbd3",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-prime-115-s-boa-w.html",
+      "name": "ATOMIC HAWX PRIME 115 S BOA W",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 393.4,
+          "list_price": 491.8,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_115_s_boa_w_4469024_thumb_03_20261016101414.png",
+      "image": "images/b25f71ea2c030055dbd3.png"
+    },
+    {
+      "id": "6fcd766ee244e63d0e40",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-prime-105-dual-boa-w.html",
+      "name": "ATOMIC HAWX PRIME 105 DUAL BOA W",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 393.4,
+          "list_price": 491.8,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_105_dual_boa_w_4469017_thumb_03_20261016101413.png",
+      "image": "images/6fcd766ee244e63d0e40.png"
+    },
+    {
+      "id": "3f32cbe13b3e4b0769a0",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-prime-115-s-dual-boa-w.html",
+      "name": "ATOMIC HAWX PRIME 115 S DUAL BOA W",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 432.75,
+          "list_price": 540.98,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_115_s_dual_boa_w_4469010_thumb_03_20261016101401.png",
+      "image": "images/3f32cbe13b3e4b0769a0.png"
+    },
+    {
+      "id": "f97606e15a31093efe00",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-prime-100-4468994.html",
+      "name": "ATOMIC HAWX PRIME 100",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 262.25,
+          "list_price": 327.86,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_100_4468994_thumb_03_20261016101400.png",
+      "image": "images/f97606e15a31093efe00.png"
+    },
+    {
+      "id": "8818f787d32013ad6c57",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-prime-110.html",
+      "name": "ATOMIC HAWX PRIME 110",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 301.6,
+          "list_price": 377.04,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_110_4468987_thumb_03_20261016101401.png",
+      "image": "images/8818f787d32013ad6c57.png"
+    },
+    {
+      "id": "52264a3115cf585a5757",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-prime-110-s.html",
+      "name": "ATOMIC HAWX PRIME 110 S",
+      "brand": "ATOMIC",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 327.83,
+          "list_price": 409.83,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_110_s_4468978_thumb_03_20261016101400.png",
+      "image": "images/52264a3115cf585a5757.png"
     }
   ],
   "last_run": "2026-12-02",
@@ -18498,12 +20511,10 @@
       "kind": "Scarponi",
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci",
-      "found": 401,
+      "found": 406,
       "expected": 406,
-      "status": "partial",
-      "warnings": [
-        "Copertura 401/406; possibili esclusioni o schede non lette"
-      ]
+      "status": "ok",
+      "warnings": []
     },
     {
       "store": "Bottero Ski",
@@ -18553,11 +20564,11 @@
       "kind": "Sci",
       "segment": "Alpino",
       "url": "https://www.nencinisport.it/it/sport/sci/sci/",
-      "found": 94,
+      "found": 0,
       "expected": null,
-      "status": "partial",
+      "status": "error",
       "warnings": [
-        "Totale dichiarato non rilevato"
+        "HTTP 403"
       ]
     },
     {
@@ -18565,11 +20576,12 @@
       "kind": "Scarponi",
       "segment": "Alpino",
       "url": "https://www.nencinisport.it/it/sport/sci/scarponi/",
-      "found": 0,
+      "found": 92,
       "expected": null,
-      "status": "error",
+      "status": "partial",
       "warnings": [
-        "HTTP 403"
+        "Destinazione Italia non confermata; verificare prezzi/IVA.",
+        "Totale dichiarato non rilevato"
       ]
     },
     {
