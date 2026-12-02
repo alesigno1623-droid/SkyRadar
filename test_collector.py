@@ -1,4 +1,7 @@
 import unittest
+import os
+from urllib.robotparser import RobotFileParser
+from collector import EXTRACT, declared_total, needs_subcategories
 from collector import parse_price, item, merge, is_nordic, SOURCES, excluded, recognize_brand, scan
 class Tests(unittest.TestCase):
  def test_bottero(self): self.assertEqual(parse_price('Prezzo base 1.200,00 € Prezzo 840,00 € -30%', 'Bottero Ski'), (840,1200))
@@ -40,4 +43,52 @@ class Tests(unittest.TestCase):
   old=item(*args,'2026-11-25',card_brand='ROSSIGNOL');old['image']='images/test.jpg'
   new=item(*args,'2026-12-02');db=merge({'products':[old]},{new['id']:new},[],'2026-12-02');p=db['products'][0]
   self.assertEqual(p['brand'],'ROSSIGNOL');self.assertEqual(p['image'],'images/test.jpg');self.assertEqual(len(p['history']),2)
+ def test_unknown_explicit_brand(self):
+  self.assertEqual(recognize_brand('Modello generico',card_brand='New Ski Co.')[0],'NEW SKI CO.')
+ def test_counts(self):
+  self.assertEqual(declared_total('Mostra i risultati (362)'),362)
+  self.assertEqual(declared_total('Ci sono 1.234 prodotti'),1234)
+ def test_recovery_only_for_readable_catalogue(self):
+  r=dict(store='Bottero Ski',segment='Alpino',status='partial',expected=307,seen=287,warnings=[])
+  self.assertTrue(needs_subcategories(r));self.assertFalse(needs_subcategories(dict(r,warnings=['Pagina successiva: HTTP 403'])))
+  self.assertFalse(needs_subcategories(dict(r,seen=307)))
+
+class BrowserTests(unittest.TestCase):
+ @classmethod
+ def setUpClass(cls):
+  from playwright.sync_api import sync_playwright
+  cls.pw=sync_playwright().start()
+  try:
+   opts={'headless':True}
+   if os.environ.get('SKIRADAR_CHROMIUM'):opts['executable_path']=os.environ['SKIRADAR_CHROMIUM']
+   cls.browser=cls.pw.chromium.launch(**opts)
+  except Exception:
+   cls.pw.stop();raise
+ @classmethod
+ def tearDownClass(cls):
+  cls.browser.close();cls.pw.stop()
+ def test_extract_and_load_more(self):
+  page=self.browser.new_page()
+  page.route('**/*',lambda route:route.abort())
+  # Synthetic product cards, not scraped prices or a live-site test.
+  html="""<body><div style='display:none'>Mostra i risultati (3)</div><p>Spedisci a: Italia</p>
+  <div id='products'><article><a href='/it/rossignol-hero-pro-multi-event-open.html'><img alt='ROSSIGNOL HERO PRO MULTI-EVENT OPEN' src='https://example.com/hero.jpg'></a><a href='/it/rossignol-hero-pro-multi-event-open.html'>ROSSIGNOL HERO PRO MULTI-EVENT OPEN</a><p>€ 100,00 € 150,00</p></article><article><a href='/it/atomic-hawx-100.html'>ATOMIC HAWX 100</a><p>€ 200,00 € 300,00</p></article></div>
+  <button onclick="document.querySelector('#products').insertAdjacentHTML('beforeend', '&lt;article&gt;&lt;a href=/it/volant-ski.html&gt;VOLANT SKI&lt;/a&gt;&lt;p&gt;€ 400,00&lt;/p&gt;&lt;/article&gt;');this.remove()">Mostra più risultati</button></body>"""
+  try:
+   page.set_content('<base href="https://www.nencinisport.it/it/sport/sci/sci/">'+html,wait_until='domcontentloaded')
+   args={'store':'Nencini Sport','base':'https://www.nencinisport.it/it/sport/sci/sci/'}
+   before=page.evaluate(EXTRACT,args)
+   self.assertEqual(len({r['url'] for r in before}),2)
+   ross=next(r for r in before if 'rossignol' in r['url']);self.assertEqual(parse_price(ross['text'],'Nencini Sport'),(100,150));self.assertEqual(ross['image'],'https://example.com/hero.jpg')
+   page.get_by_role('button',name='Mostra più risultati').click()
+   after=page.evaluate(EXTRACT,args)
+   self.assertEqual(len({r['url'] for r in after}),3)
+   self.assertEqual(declared_total(page.locator('body').text_content()),3)
+  finally:page.close()
+ def test_http403(self):
+  from unittest.mock import MagicMock
+  page=MagicMock();page.goto.return_value.status=403
+  rp=RobotFileParser();rp.parse(['User-agent: *','Allow: /'])
+  with self.assertRaisesRegex(RuntimeError,'HTTP 403'):scan(page,('Nencini Sport','Sci','Alpino','https://www.nencinisport.it/it/sport/sci/sci/'),rp,'2026-12-03')
+  page.goto.assert_called_once()
 if __name__=='__main__':unittest.main()

@@ -10,9 +10,22 @@ ROOT=Path(__file__).resolve().parent
 DATA=ROOT/'data.json'
 BOT='https://www.botteroski.com'; NEN='https://www.nencinisport.it'
 SOURCES=[('Bottero Ski','Sci','Alpino',BOT+'/it/s/243/sci'),('Bottero Ski','Scarponi','Alpino',BOT+'/it/163-sci/196-scarponi-sci'),('Bottero Ski','Sci','Alpinismo',BOT+'/it/444-alpinismo/465-sci-alpinismo'),('Bottero Ski','Scarponi','Alpinismo',BOT+'/it/444-alpinismo/377-scarponi-sci-alpinismo'),('Bottero Ski','Sci','Usato',BOT+'/it/620-usato/624-sci'),('Bottero Ski','Sci','Luxury',BOT+'/it/815-luxury/816-sci-di-lusso'),('Nencini Sport','Sci','Alpino',NEN+'/it/sport/sci/sci/'),('Nencini Sport','Scarponi','Alpino',NEN+'/it/sport/sci/scarponi/'),('Nencini Sport','Sci','Alpinismo',NEN+'/it/sport/sci-alpinismo-e-freeride/sci/'),('Nencini Sport','Scarponi','Alpinismo',NEN+'/it/sport/sci-alpinismo-e-freeride/scarponi/'),('Nencini Sport','Sci','Kit alpinismo',NEN+'/it/sport/sci-alpinismo-e-freeride/kit-sci-e-attacchi/')]
-AGENT='SkiRadar/4.0 (personal weekly price monitor)'
+# Public subcategories listed in Bottero's own navigation. Only scan these when
+# a readable parent listing has incomplete coverage; never as an access-block workaround.
+BOTTERO_SUBCATEGORIES={
+ 'Sci': ['/it/163-sci/387-Race-carve-sl-gs','/it/163-sci/543-All-mountain','/it/163-sci/155-Allround','/it/163-sci/158-Freeride-freestyle','/it/163-sci/391-Coppa-del-mondo','/it/163-sci/153-easy-carving','/it/163-sci/693-telemark','/it/163-sci/160-donna','/it/163-sci/435-Sci-junior'],
+ 'Scarponi': ['/it/163-sci/196-scarponi-sci/'+part for part in ['225-allround','227-Top-racing','226-allround-top-level','228-scarponi-donna','471-Freestyle-freeride','229-scarponi-junior','224-In-evoluzione']]
+}
+
+def needs_subcategories(rep):
+    return (rep.get('store')=='Bottero Ski' and rep.get('segment')=='Alpino'
+            and rep.get('status')=='partial' and rep.get('expected') is not None
+            and (rep.get('seen',0)<rep['expected'] or rep.get('unpriced',0)>0)
+            and not any(re.search(r'HTTP (?:401|403|429)|robots\.txt|captcha|access denied',w,re.I) for w in rep.get('warnings',[])))
+
+AGENT='SkiRadar/5.0 (personal weekly price monitor)'
 MONEY=r'(?:\d{1,3}(?:\.\d{3})+|\d+),\d{2}'
-BRANDS='VAN DEER|BLACK CROWS|ROSSIGNOL|DALBELLO|ATOMIC|BLIZZARD|DYNASTAR|FISCHER|SALOMON|NORDICA|TECNICA|VÖLKL|VOLKL|ARMADA|HEAD|LANGE|ELAN|SCARPA|DYNAFIT|MOVEMENT|K2|STÖCKLI|STOCKLI|BOTTERO SKI|LA SPORTIVA|KÄSTLE|KASTLE|MCKINLEY|MAJESTY|FACTION|SCOTT|LINE|KNEISSL|OGASAKA|FELISAZ'
+BRANDS='VAN DEER|BLACK CROWS|ROSSIGNOL|DALBELLO|ATOMIC|BLIZZARD|DYNASTAR|FISCHER|SALOMON|NORDICA|TECNICA|VÖLKL|VOLKL|ARMADA|HEAD|LANGE|ELAN|SCARPA|DYNAFIT|MOVEMENT|K2|STÖCKLI|STOCKLI|BOTTERO SKI|LA SPORTIVA|KÄSTLE|KASTLE|MCKINLEY|MAJESTY|FACTION|SCOTT|LINE|KNEISSL|OGASAKA|FELISAZ|VOLANT|BLACK DIAMOND|DPS|ZAG|KOMPERDELL|ICELANTIC|AMPLID|VIST|HAGAN|ELAN|K2'
 # Title-only accessory terms; ski bundles with bindings are legitimate products.
 EXCLUDE=re.compile(r'\b(?:bastoncini|bastoni|sacca|sacche|casco|caschi|guanti|calze|calzini|sciolina|pelli di foca|doposci|ricambi?|solette|scarpette|scarpetta|zain[oi]|mascher[ae]|bors[ae]|protezioni?|tut[ae]|giacc[ae]|pantalon[ei]|piumin[oi]|felp[ae]|magli[ae]|gilet|sottotuta|abbigliamento|paraschiena|snowboard|racchette da neve|ramponi|ski bag|boot bag|race suit|jacket|pants|socks|gloves)\b',re.I)
 NORDIC=re.compile(r'\b(?:sci[- _]+(?:di[- _]+|da[- _]+)?fondo|scarpon[ei][- _]+(?:da[- _]+|di[- _]+)?(?:sci[- _]+(?:di[- _]+)?)?fondo|cross[- _]?country|nordic[- _]+ski(?:ing)?|sci[- _]+nordic[io]|sci[- _]+skating|skating|skate|skiroll|roller[- _]?ski|nnn|prolink|turnamic|sns|(?:sci|scarponi|scarpe)[- _]+classico|speedmax|twin skin|r[- ]?skin|positrack|x[- ]?ium|aeroguide|redline classic|skintrack|s/lab carbon classic)\b',re.I)
@@ -27,6 +40,10 @@ BRAND_RE=re.compile(r'(?<![\w])('+BRANDS+r')(?![\w])',re.I)
 ALIASES={'VOLKL':'VÖLKL','STOCKLI':'STÖCKLI','KASTLE':'KÄSTLE'}
 FAMILIES=[(r'\b(?:speedmachine|promachine|pro machine|sportmachine|dobermann|hf elite|unlimited lt|enforcer|santa ana|spitfire|multigara)\b','NORDICA'),(r'\b(?:hero (?:fis|elite|master|athlete|world cup|jr|gs|sl)|alltrack|experience (?:7[0-9]|8[0-9])|forza [0-9]|sender soul)\b','ROSSIGNOL'),(r'\b(?:drs|ds ax|cabrio lv|panterra|il moro|lupo ax|quantum free)\b','DALBELLO'),(r'\b(?:mach1|mach boa|cochise|zero g tour)\b','TECNICA'),(r'\b(?:redster|hawx|backland)\b','ATOMIC'),(r'\b(?:racetiger|deacon|peregrine|mantra)\b','VÖLKL'),(r'\b(?:supershape|raptor wcr|wcr e-|kore|formula rs)\b','HEAD'),(r'\b(?:firebird|rustler|black pearl|anomaly)\b','BLIZZARD'),(r'\b(?:the curv|rc4|transalp)\b','FISCHER'),(r'\b(?:s/pro|s/max|addikt|stance|qst)\b','SALOMON')]
 def recognize_brand(name,url='',card_brand='',card_text=''):
+    # Accept a dedicated manufacturer field even if the brand is not in our known list.
+    explicit=' '.join((card_brand or '').split())
+    if explicit and len(explicit)<=60 and re.fullmatch(r"[\w &.\-’']+",explicit) and explicit.lower() not in ('brand','marca','marchio','manufacturer','produttore'):
+        b=explicit.upper(); return ALIASES.get(b,b),'scheda'
     # Prefer an exact manufacturer field, then explicit title / product slug.
     for value,source in [(card_brand,'scheda')]:
         m=BRAND_RE.search(value or '')
@@ -97,7 +114,52 @@ def robots(base):
     return rp
 
 # Select title anchors with actual product URLs and the smallest card ancestor with a price.
-EXTRACT=r'''() => { const out=[]; for(const a of document.querySelectorAll('a[href]')) { let u; try {u=new URL(a.href)}catch{continue} if(u.host!==location.host || !/(?:\d+[^/]*|[^/]*\d+)\.html$/.test(u.pathname))continue; let name=(a.innerText||a.getAttribute('title')||'').trim(); if(!name||name.length<4||name.length>220)continue; let p=a; for(let i=0;i<7&&p;i++,p=p.parentElement){let t=p.innerText||'';if(t.length>950)break; if(/(?:€\s*[\d.]+,\d{2}|[\d.]+,\d{2}\s*€)/.test(t)){let links=[...p.querySelectorAll('a[href]')].map(x=>x.href.split(/[?#]/)[0]).filter(x=>/\d[^/]*\.html$/.test(x)||/\d\.html$/.test(x));if(new Set(links).size>1)break;let image='',brand='',cardText=t; let card=p;for(let j=0;j<3&&card;j++,card=card.parentElement){let pl=[...card.querySelectorAll('a[href]')].map(x=>x.href.split(/[?#]/)[0]).filter(x=>/\d[^/]*\.html$/.test(x));if(new Set(pl).size>1)break;if((card.innerText||'').length<950){cardText=card.innerText||cardText;const bn=card.querySelector('[itemprop=brand], .product-manufacturer, .product-brand, .manufacturer-name, .brand-name');if(bn)brand=bn.getAttribute('content')||bn.innerText||brand;}let imgs=[...card.querySelectorAll('img')];let im=imgs.find(x=>x.closest('a')?.href?.split(/[?#]/)[0]===u.href.split(/[?#]/)[0])||imgs.find(x=>x.alt&&name.toLowerCase().includes(x.alt.toLowerCase())&&x.alt.length>4)||imgs.find(x=>!/(logo|icon|flag|placeholder|spinner)/i.test((x.alt||'')+' '+(x.getAttribute('src')||'')));if(im){let raw=im.getAttribute('data-src')||im.getAttribute('data-original')||im.getAttribute('data-lazy-src')||im.currentSrc||im.getAttribute('src');try{if(!raw)throw 0;let v=new URL(raw,location.href);if(v.protocol==='https:'&&!/placeholder|spinner|no-image/i.test(v.href))image=v.href}catch{}if(image)break;}}out.push({url:u.href,name,text:t,image,brand,cardText});break;}} } return out; }'''
+# Product URL shape differs by shop: Nencini uses /it/model-name.html (digits optional).
+# Only accept same-origin links with a card-level price; avoid combining neighbouring cards.
+EXTRACT=r'''({store,base}) => {
+ const out=[]; const nen=store==='Nencini Sport';
+ const origin=new URL(base).origin;
+ const productURL=(raw)=>{try {const u=new URL(raw,base);if(u.origin!==origin)return null;
+ const ok=nen?/^\/it\/[^/]+\.html$/i.test(u.pathname):/\d[^/]*\.html$/i.test(u.pathname);
+ if(!ok)return null;u.search='';u.hash='';return u.href}catch{return null}};
+ const links=e=>new Set([...e.querySelectorAll('a[href]')].map(a=>productURL(a.href)).filter(Boolean));
+ const hasPrice=t=>/(?:€\s*[\d.]+,\d{2}|[\d.]+,\d{2}\s*€)/.test(t);
+ const clean=t=>(t||'').trim();
+ for(const a of document.querySelectorAll('a[href]')) {
+  const url=productURL(a.href);if(!url)continue;
+  const name=clean(a.innerText)||clean(a.getAttribute('title'))||clean(a.querySelector('img')?.alt);
+  if(name.length<4||name.length>220||hasPrice(name))continue;
+  let p=a;
+  for(let i=0;i<9&&p;i++,p=p.parentElement){
+   const t=p.innerText||'';if(t.length>1800||links(p).size>1)break;
+   if(!hasPrice(t))continue;
+   let image='',brand='',cardText=t,card=p;
+   for(let j=0;j<4&&card;j++,card=card.parentElement){
+    const ct=card.innerText||'';if(ct.length>1800||links(card).size>1)break;
+    cardText=ct||cardText;
+    const bn=card.querySelector('[itemprop=brand], .product-manufacturer, .product-brand, .manufacturer-name, .brand-name');
+    if(bn&&!brand)brand=clean(bn.getAttribute('content')||bn.querySelector('[itemprop=name]')?.getAttribute('content')||bn.innerText);
+    if(!image){const imgs=[...card.querySelectorAll('img')];
+     const im=imgs.find(x=>productURL(x.closest('a')?.href)===url)||imgs.find(x=>x.alt&&name.toLowerCase().includes(x.alt.toLowerCase())&&x.alt.length>4)||imgs.find(x=>!/(logo|icon|flag|placeholder|spinner)/i.test((x.alt||'')+' '+(x.getAttribute('src')||'')));
+     if(im){for(const raw of [im.getAttribute('data-src'),im.getAttribute('data-original'),im.getAttribute('data-lazy-src'),im.currentSrc,im.getAttribute('src')]){try{if(!raw)continue;const v=new URL(raw,base);if(v.protocol==='https:'&&!/placeholder|spinner|no-image/i.test(v.href)){image=v.href;break}}catch{}}}
+    }
+   }
+   out.push({url,name,text:t,image,brand,cardText});break;
+  }
+ }
+ return out;
+}'''
+
+def declared_total(text):
+    m=re.search(r'Ci sono\s+([\d.]+)\s+prodotti',text,re.I) or re.search(r'Mostra i risultati\s*\(([\d.]+)\)',text,re.I)
+    return int(m.group(1).replace('.','')) if m else None
+
+def first_visible(locator):
+    for i in range(locator.count()):
+        candidate=locator.nth(i)
+        if candidate.is_visible(): return candidate
+    return None
+
 
 def scan(page,source,rp,day):
     store,kind,segment,url=source; rows={}; expected=None; warnings=[]; finished=False
@@ -121,10 +183,13 @@ def scan(page,source,rp,day):
     visited={page.url}; raw_seen=set(); excluded_ids=set(); no_price=set(); pages=0; stagnant=0
     for step in range(150):
         body=page.locator('body').inner_text()
-        m=re.search(r'Ci sono\s+([\d.]+)\s+prodotti',body,re.I) or re.search(r'Mostra i risultati\s*\(([\d.]+)\)',body,re.I)
-        if m: expected=max(expected or 0,int(m.group(1).replace('.','')))
+        total=declared_total(body)
+        if total is None:
+            # On Nencini the count can be in a collapsed filter panel.
+            total=declared_total(page.locator('body').text_content() or '')
+        if total is not None: expected=max(expected or 0,total)
         pages+=1; before=len(raw_seen)
-        for r in page.evaluate(EXTRACT):
+        for r in page.evaluate(EXTRACT,{'store':store,'base':page.url}):
             u=canonical(r['url']); k=key(store,u); raw_seen.add(k)
             if excluded(r['name'],u,segment):
                 excluded_ids.add(k); continue
@@ -135,15 +200,16 @@ def scan(page,source,rp,day):
             no_price.discard(k); name=' '.join(r['name'].split())
             if k not in rows or len(name)>len(rows[k]['name']):
                 prev_image=rows.get(k,{}).get('image_url')
-                rows[k]=item(store,kind,segment,u,name,price,lp,day,r.get('brand',''),r.get('cardText',''))
+                rows[k]=item(store,kind,segment.split(' / ',1)[0],u,name,price,lp,day,r.get('brand',''),r.get('cardText',''))
                 if r.get('image') or prev_image: rows[k]['image_url']=r.get('image') or prev_image
             elif r.get('image') and not rows[k].get('image_url'): rows[k]['image_url']=r['image']
         # Always follow the actual next-page control; declared totals may count variants or exclusions.
         if store=='Bottero Ski':
             nxt=page.get_by_role('link',name=re.compile(r'^Prossimo$',re.I))
             if not nxt.count(): nxt=page.locator('a[rel=next], .pagination a.next, a.next.js-search-link')
-            if not nxt.count(): finished=True; break
-            href=nxt.first.get_attribute('href')
+            nxt=first_visible(nxt)
+            if nxt is None: finished=True; break
+            href=nxt.get_attribute('href')
             if not href: warnings.append('Link pagina successiva assente');break
             from urllib.parse import urljoin
             u=urljoin(page.url,href)
@@ -154,11 +220,29 @@ def scan(page,source,rp,day):
         else:
             nxt=page.get_by_role('button',name=re.compile('Mostra (?:più|altri) (?:risultati|prodotti)|Carica altri',re.I))
             if not nxt.count(): nxt=page.get_by_role('link',name=re.compile('Mostra (?:più|altri) (?:risultati|prodotti)|Carica altri',re.I))
-            if not nxt.count() or not nxt.first.is_visible(): finished=True;break
-            stagnant=stagnant+1 if step and len(raw_seen)==before else 0
-            if stagnant>=2: warnings.append('Caricamento senza nuove schede');break
+            nxt=first_visible(nxt)
+            if nxt is None: finished=True;break
+            if step and len(raw_seen)==before: warnings.append('Caricamento senza nuove schede');break
             try:
-                nxt.first.click(timeout=12000);page.wait_for_timeout(4000)
+                previous={r['url'] for r in page.evaluate(EXTRACT,{'store':store,'base':page.url})}
+                denied=[]
+                def on_response(response):
+                    if urlsplit(response.url).hostname==urlsplit(url).hostname and response.status in (401,403,429) and response.request.resource_type in ('xhr','fetch','document'):
+                        denied.append(response.status)
+                page.on('response',on_response)
+                try:
+                    nxt.click(timeout=12000)
+                    # Wait for genuinely new product URLs, not a fixed 4-second delay.
+                    for _ in range(24):
+                        page.wait_for_timeout(1000)
+                        if denied: break
+                        if {r['url'] for r in page.evaluate(EXTRACT,{'store':store,'base':page.url})}-previous: break
+                    else:
+                        warnings.append('Nessuna nuova scheda dopo il caricamento');break
+                    if denied:
+                        warnings.append('Caricamento rifiutato: HTTP '+str(denied[0]));break
+                finally:
+                    page.remove_listener('response',on_response)
             except Exception as e: warnings.append('Paginazione: '+str(e)[:120]);break
     if not finished: warnings.append('Scansione interrotta prima della fine')
     if expected is None: warnings.append('Totale dichiarato non rilevato')
@@ -227,7 +311,8 @@ def main():
         browser=pw.chromium.launch(headless=not args.headful)
         ctx=browser.new_context(locale='it-IT',timezone_id='Europe/Rome',user_agent=AGENT)
         page=ctx.new_page()
-        for src in SOURCES:
+        queue=list(SOURCES)
+        for src in queue:
             store,kind,segment,url=src
             if args.store and not store.lower().startswith(args.store): continue
             base=BOT if store=='Bottero Ski' else NEN
@@ -244,6 +329,9 @@ def main():
                         p['segment']=prior['segment'];p['kind']=prior['kind']
                     found[k]=p
                 reports.append(rep)
+                if needs_subcategories(rep):
+                    queue.extend((store,kind,'Alpino / '+path.rsplit('/',1)[-1].split('-',1)[-1],BOT+path) for path in BOTTERO_SUBCATEGORIES[kind])
+                    print('Copertura incompleta: aggiunte sottocategorie pubbliche per '+kind,flush=True)
             except Exception as e: reports.append(dict(store=store,kind=kind,segment=segment,url=url,found=0,expected=None,status='error',warnings=[str(e)[:300]]))
             print(reports[-1],flush=True);time.sleep(3)
         browser.close()
