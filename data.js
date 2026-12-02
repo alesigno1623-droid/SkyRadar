@@ -8,6 +8,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/466284-scarponi-sci-nordica-speedmachine-3-110-gw.html",
       "name": "Scarponi sci SPEEDMACHINE 3 110 (GW) - Inverno 2024 | 2025",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -28,6 +29,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/491664-scarponi-sci-dalbello-drs-130.html",
       "name": "Scarponi DRS 130 DEEP",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -39,25 +41,6 @@ window.SKI_DATA = {
       "status": "observed",
       "image_url": "https://www.botteroski.com/57116-home_default/491664-scarponi-sci-dalbello-drs-130.jpg",
       "image": "images/5918567dd489a80b8a28.webp"
-    },
-    {
-      "id": "a98250dc5ca57e29857a",
-      "store": "Nencini Sport",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.nencinisport.it/it/head-supershape-jrs-jrs-75-gw-4566651.html",
-      "name": "Head Supershape JRS + JRS 7.5 GW",
-      "brand": "HEAD",
-      "history": [
-        {
-          "date": "2026-11-25",
-          "price": 210,
-          "list_price": 300,
-          "market": "non confermato"
-        }
-      ],
-      "last_seen": "2026-11-25",
-      "status": "sample"
     },
     {
       "id": "94d047c317ee3a94da1c",
@@ -76,7 +59,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/background-def/end/articoli/rossignol_comp_j1_black_4519172_thumb_03_20261124162017.png",
       "image": "images/94d047c317ee3a94da1c.png"
     },
@@ -87,7 +70,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/391-Coppa-del-mondo/505715-hero-fis-sl-fac-165-r22-px-18-wc-rockerace.html",
       "name": "Sci HERO FIS SL FAC 165 R22 + Attacchi PX 18 WC ROCKERACE Racing Slalom | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -107,7 +91,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/391-Coppa-del-mondo/505717-hero-fis-gs-fac-193-r22-px-18-wc-rockerace.html",
       "name": "Sci HERO FIS GS FAC 193 R22 + Attacchi PX 18 WC ROCKERACE Gara GS | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -121,53 +106,14 @@ window.SKI_DATA = {
       "image": "images/79749c40a5aadb3fdab2.webp"
     },
     {
-      "id": "115107fd724e7e6da397",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/188-abbigliamento-sci/192-tute-gara-e-shorts/568291-tuta-discesa-intera-da-gara.html",
-      "name": "TUTA DISCESA INTERA DA GARA Sci Alpino",
-      "brand": "Non classificato",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 285.0,
-          "list_price": 356.5
-        }
-      ],
-      "last_seen": "2026-12-02",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/63761-home_default/568291-tuta-discesa-intera-da-gara.jpg",
-      "image": "images/115107fd724e7e6da397.webp"
-    },
-    {
-      "id": "0da1e1bd133a0e3c7f8b",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/188-abbigliamento-sci/192-tute-gara-e-shorts/568292-tuta-discesa-intera-da-gara.html",
-      "name": "TUTA DISCESA INTERA DA GARA Sci Alpino",
-      "brand": "Non classificato",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 285.0,
-          "list_price": 356.5
-        }
-      ],
-      "last_seen": "2026-12-02",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/63765-home_default/568292-tuta-discesa-intera-da-gara.jpg",
-      "image": "images/0da1e1bd133a0e3c7f8b.webp"
-    },
-    {
       "id": "cb10212d0b7456491ca3",
       "store": "Bottero Ski",
       "kind": "Sci",
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/568770-supershape-team-easy-jrs-jrs-45-gw-ca.html",
       "name": "Sci SUPERSHAPE TEAM EASY JRS + Attacchi JRS 4.5 GW CA | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -188,6 +134,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/497039-sci-atomic-nyi-redter-g9.html",
       "name": "Sci NYI REDSTER G9 FIS + Attacchi COLT 7 C GS Junior | 2027",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -208,6 +155,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/492492-sci-fischer-rc4-race-jr-70-90-jrs-con-attacchi-fs-4-gw-ca.html",
       "name": "Sci RC4 RACE JR 70-90 JRS + Attacchi FS 4 GW CA JRS Kids | 2027",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -227,7 +175,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/505725-hero-gs-pro-126-171-r21-pro-nx-7-gw-b73.html",
       "name": "Sci HERO GS PRO 126-171 R21 PRO + Attacchi NX 7 GW B73 Race Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -241,53 +190,14 @@ window.SKI_DATA = {
       "image": "images/32a293b8ca8591069cb5.jpg"
     },
     {
-      "id": "9f5baafd664dd93057ee",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/644-sci/531020-bc-80-positrack-bc-auto.html",
-      "name": "BC 80 POSITRACK - BC AUTO",
-      "brand": "Non classificato",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 299.0,
-          "list_price": 430.0
-        }
-      ],
-      "last_seen": "2026-12-02",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/62854-home_default/531020-bc-80-positrack-bc-auto.jpg",
-      "image": "images/9f5baafd664dd93057ee.webp"
-    },
-    {
-      "id": "243eb29ca09482590880",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/644-sci/548323-delta-sport-r-skin-stiff-flat.html",
-      "name": "DELTA SPORT R-SKIN STIFF",
-      "brand": "Non classificato",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 196.0,
-          "list_price": 280.0
-        }
-      ],
-      "last_seen": "2026-12-02",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/62839-home_default/548323-delta-sport-r-skin-stiff-flat.jpg",
-      "image": "images/243eb29ca09482590880.webp"
-    },
-    {
       "id": "e3fa9b8423f6b5533f10",
       "store": "Bottero Ski",
       "kind": "Sci",
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/568780-easy-joy-r-slr-pro-r-joy-9-gw-slr.html",
       "name": "Sci EASY JOY R + Piastra SLR PRO R + Attacchi JOY 9 GW SLR All Round Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -307,7 +217,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/507516-firebird-jr-100-140fdtjr45.html",
       "name": "Sci FIREBIRD JR (100-140) + Attacchi FDT JR 4.5 Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -327,7 +238,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/507511-firebird-70-rsti-xcell12-demo.html",
       "name": "Sci FIREBIRD 70 RS TI + Attacchi COMP 12 DEMO All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -347,7 +259,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/568755-porsche-8-series-sw-bb-pr-protector-evo-pr-13-gw.html",
       "name": "Sci PORSCHE 8 SERIES + Attacchi PROTECTOR EVO PR 13 GW All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -364,10 +277,11 @@ window.SKI_DATA = {
       "id": "1920028b87700dc07fb9",
       "store": "Bottero Ski",
       "kind": "Sci",
-      "segment": "Luxury",
+      "segment": "Alpino",
       "url": "https://www.botteroski.com/it/815-luxury/816-sci-di-lusso/495919-sci-van-deer-pro-rs-con-attacchi-comp-16.html",
       "name": "Sci Van Deer PRO RS con attacchi Comp 16",
       "brand": "VAN DEER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -388,6 +302,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/496698-sci-salomon-e-stance-84-r-con.html",
       "name": "Sci STANCE 84 R + Attacchi MI12 GW All Mountain | 2027",
       "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -407,7 +322,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/507510-firebird-comp-jr-fdt-jr-7.html",
       "name": "Sci FIREBIRD COMP. JR + Attacchi FDT JR 7 Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -427,7 +343,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/568776-shape-vx-r-lyt-pr-r-pr-11-gw.html",
       "name": "Sci SHAPE VX R + Piastra LYT-PR R + Attacchi PR 11 GW All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -447,7 +364,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/644-sci/507501-phoenix-72-ca-tpc11-demo-w.html",
       "name": "Sci PHOENIX 72 CA + TPC11 DEMO W Donna",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -467,7 +385,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/507513-firebird-jr-70-90-fdtjr45.html",
       "name": "Sci FIREBIRD JR (70-90) + Attacchi FDT JR 4.5 Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -487,7 +406,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/568774-shape-sx-r-sw-lyt-pr-r-pr-11-gw.html",
       "name": "Sci SHAPE SX R + Piastra LYT-PR R + Attacchi PR 11 GW | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -507,7 +427,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/568856-the-curv-ti-rs-10-pr.html",
       "name": "Sci THE CURV TI + Attacchi RS 10 PR All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -528,6 +449,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/391-Coppa-del-mondo/490687-sci-head-wcr-e-sl-rebel-fis-sw-rp-wcr14-rp-con-attacchi-freeflex-st-16x.html",
       "name": "Sci Head WCR e-SL Rebel FIS SW RP WCR14 RP con attacchi Freeflex ST 16X",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -547,7 +469,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/391-Coppa-del-mondo/505718-hero-a-fis-gs-fac-188-r22-spx-15-rockerace.html",
       "name": "Sci HERO A FIS GS FAC 188 R22 + Attacchi SPX 15 ROCKERACE Gara GS | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -567,7 +490,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/391-Coppa-del-mondo/506523-speed-omg-fis-sl-fac-157-r22-spx-15-rockerace.html",
       "name": "Sci SPEED OMG FIS SL FAC 157 R22 + Attacchi SPX 15 ROCKERACE Racing Slalom | 2027",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -587,7 +511,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/507488-anomaly-88-flat.html",
       "name": "Sci ANOMALY 88 FLAT All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -607,7 +532,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/507512-firebird-comp-jr-fdt-jr-45.html",
       "name": "Sci FIREBIRD COMP. JR + Attacchi FDT JR 4.5 Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -627,7 +553,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/644-sci/507476-anomaly-94-flat.html",
       "name": "Sci ANOMALY 94 (FLAT)",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -647,7 +574,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/644-sci/507478-stormbird-72-ca-tpc11-demo.html",
       "name": "Sci STORMBIRD 72 CA + TPC11 DEMO All Montain",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -664,10 +592,11 @@ window.SKI_DATA = {
       "id": "6f936f79d5d66daf6c99",
       "store": "Bottero Ski",
       "kind": "Sci",
-      "segment": "Luxury",
+      "segment": "Alpino",
       "url": "https://www.botteroski.com/it/815-luxury/816-sci-di-lusso/495921-sci-van-deer-sl-con-attacchi-comp-13-fdt-gw.html",
       "name": "Sci Van Deer SL con attacchi Comp 13 FDT GW",
       "brand": "VAN DEER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -687,7 +616,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/569160-sci-discovery-74-pro-piastra-am-bb-pr-attacchi-pr-11-gw-all-mountain-2027.html",
       "name": "Sci DISCOVERY 74 PRO + Piastra AM BB-PR + Attacchi PR 11 GW All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -704,10 +634,11 @@ window.SKI_DATA = {
       "id": "1d32b14d0438f0cdfc3c",
       "store": "Bottero Ski",
       "kind": "Sci",
-      "segment": "Luxury",
+      "segment": "Alpino",
       "url": "https://www.botteroski.com/it/815-luxury/816-sci-di-lusso/495264-sci-stockli-laser-wrt-pro-odermatt-wrtd20-con-attacchi-wrt12.html",
       "name": "Sci Stockli Laser WRT PRO Odermatt WRTD20 con attacchi WRT12",
-      "brand": "STOCKLI",
+      "brand": "STÖCKLI",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -728,6 +659,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/496803-sci-atomic-redster-s7-rvsk-l.html",
       "name": "Sci REDSTER S7 REVOSHOCK L + Attacchi MI 12 GW Race Carve | 2027",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -747,7 +679,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/497047-sco-ski-sea-108.html",
       "name": "Sci SEA 108 Freeride e All Mountain | 2026",
-      "brand": "Non classificato",
+      "brand": "SCOTT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -767,7 +700,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/568855-rc4-lt-rc4-z11-pr.html",
       "name": "Sci RC4 LT + Attacchi RC4 Z11 PR All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -787,7 +721,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/569398-sci-multipista-dc-74ti-attacchi-tpx-12-fdt-all-round-2027.html",
       "name": "Sci MULTIPISTA DC 74TI + Attacchi TPX 12 FDT All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -808,6 +743,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/496601-sci-nordica-doberman-multigara.html",
       "name": "Sci MULTIGARA DC 68TI + COMP 12 FDT All Round | 2027",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -828,6 +764,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/491325-sci-head-supershape-team-easy-jrs-con-attacchi-jrs-7-5-gw-ca-br-78.html",
       "name": "Sci Head Supershape Team Easy JRS con attacchi JRS 7.5 GW CA BR 78",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -848,6 +785,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/492490-sci-fischer-rc4-pro-jrs-con-attacchi-fs-7-ca-jrs.html",
       "name": "Sci RC4 PRO JRS + Attacchi FS 7 GW CA JRS Racing Kids | 2027",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -867,7 +805,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/505720-hero-athlete-gs-170-182-r22-spx-15-rockerace.html",
       "name": "Sci HERO ATHLETE GS 170-182 R22 + Attacchi SPX 15 ROCKERACE Racing Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -887,7 +826,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/505721-hero-athlete-gs-170-182-r22-spx-12-rockerace-gw.html",
       "name": "Sci HERO ATHLETE GS 170-182 R22 + Attacchi SPX 12 ROCKERACE GW Racing Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -904,10 +844,11 @@ window.SKI_DATA = {
       "id": "8fa1ad8b73769878c34d",
       "store": "Bottero Ski",
       "kind": "Sci",
-      "segment": "Luxury",
+      "segment": "Alpino",
       "url": "https://www.botteroski.com/it/815-luxury/816-sci-di-lusso/478214-sci-bottero-ski-myski-carbon.html",
       "name": "Sci Bottero Ski Myski Carbon",
       "brand": "BOTTERO SKI",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -928,6 +869,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/496600-sci-nordica-doberman-multigara.html",
       "name": "DOBERMANN MULTIGARA DC + COMP 13 FDT All Round | 2027",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -948,6 +890,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/496870-sci-head-wc-rebels-e-speed-rp.html",
       "name": "Sci WC REBELS E-SPEED + Attacchi PROT. FF 14 GW Race Carve | 2027",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -968,6 +911,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/496871-sci-head-wc-rebels-e-race-rp.html",
       "name": "Sci WC REBELS E-RACE + Attacchi PROT. FF 14 GW All Round | 2027",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -987,7 +931,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/568849-rc4-noize-lt-prorc4-z13-gw-ff.html",
       "name": "Sci RC4 NOIZE LT PRO + Attacchi RC4 Z13 GW FF Race Carve GS | 2027",
-      "brand": "Non classificato",
+      "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1007,7 +952,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/568852-rc4-noize-st-prorc4-z13gw-ff.html",
       "name": "Sci RC4 NOIZE ST PRO + Attacchi RC4 Z13 GW FF Race Carve Slalom | 2027",
-      "brand": "Non classificato",
+      "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1027,7 +973,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/569397-sci-dobmultigara-dc-attacchi-comp13-fdt-top-all-round-2027.html",
       "name": "Sci DOB.MULTIGARA DC + Attacchi COMP13 FDT Top All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1048,6 +995,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/496904-sci-rossignol-hero-st-ti-konec.html",
       "name": "Sci HERO ST TI KONECT + Attacchi SPX 14 KONECT GW B80 Top All Round | 2027",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1064,10 +1012,11 @@ window.SKI_DATA = {
       "id": "d7396e259efd72c18f78",
       "store": "Bottero Ski",
       "kind": "Sci",
-      "segment": "Luxury",
+      "segment": "Alpino",
       "url": "https://www.botteroski.com/it/815-luxury/816-sci-di-lusso/478216-sci-bottero-ski-myski-pro.html",
       "name": "Sci Bottero Ski Myski Pro",
       "brand": "BOTTERO SKI",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1087,7 +1036,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/568775-shape-nx-r-lyt-pr-r-pr-11-gw.html",
       "name": "Sci SHAPE NX R + Piastra LYT-PR R + Attacchi PR 11 GW All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1107,7 +1057,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/568777-shape-cx-r-lyt-pr-r-pr-11-gw.html",
       "name": "Sci SHAPE CX R + Piastra LYT-PR R + Attacchi PR 11 GW | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1127,7 +1078,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/568779-epure-joy-r-slr-pro-r-joy-9-gw-slr.html",
       "name": "Sci PURE JOY R + Piastra SLR PRO R + Attacchi JOY 9 GW SLR Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1148,6 +1100,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/484318-sci-head-supershape-team-easy-con-attacchi-jrs-4-5.html",
       "name": "Sci Head Supershape Team Easy con attacchi Jrs. 4.5",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1167,7 +1120,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/568853-rc4-noize-rc4-z13-gw-ff.html",
       "name": "Sci RC4 NOIZE + Attacchi RC4 Z13 GW FF Race Carve | 2027",
-      "brand": "Non classificato",
+      "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1188,6 +1142,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/492714-sci-k2-blur-xt-con-attacchi-mxc-12-tcx-light-quickclick.html",
       "name": "Sci K2 Blur XT con attacchi MXC 12 TCX Light Quickclick",
       "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1207,7 +1162,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/569952-sci-wc-erace-team-jrs-attacchi-jrs-75-gw-ca-race-carve-junior-2027.html",
       "name": "Sci WC E.RACE TEAM JRS + Attacchi JRS 7.5 GW CA Race Carve Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1228,6 +1184,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/496903-sci-rossignol-hero-master-lt.html",
       "name": "Sci HERO MASTER LT R22 + Attacchi SPX 15 RR GW MASTER Race Carve | 2027",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1247,7 +1204,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/507480-phoenix-77-tpc10-demo-w.html",
       "name": "Sci PHOENIX 7.7 + TPC 10 DEMO W All Round Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1268,6 +1226,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/496783-sci-head-wc-rebels-e-speed-pro.html",
       "name": "Sci WC REBELS E-SPEED PRO + Attacchi PROT. FF ST 16 GW Race Carve | 2027",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1288,6 +1247,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/496784-sci-head-wc-rebels-e-sl-pro.html",
       "name": "Sci WC REBELS E-SL PRO + Attacchi PROT. FF ST 16 GW Race Carve | 2027",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1307,7 +1267,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/569826-sci-firebird-76-rsti-attacchi-comp-12-demo-all-round-2027.html",
       "name": "Sci FIREBIRD 76 RSTI + Attacchi COMP 12 DEMO All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1324,10 +1285,11 @@ window.SKI_DATA = {
       "id": "b66a002fec6da9af0d3a",
       "store": "Bottero Ski",
       "kind": "Sci",
-      "segment": "Luxury",
+      "segment": "Alpino",
       "url": "https://www.botteroski.com/it/815-luxury/816-sci-di-lusso/533010-11-h-power-r22-wc-spx-1.html",
       "name": "11 H-POWER R22 WC + SPX 1",
-      "brand": "Non classificato",
+      "brand": "VAN DEER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1347,7 +1309,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/559300-firebird-race-type-lt-flatpl.html",
       "name": "Sci FIREBIRD RACE TYPE LT FLAT + PIASTRA | 2027",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1367,7 +1330,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/507412-firebird-ti-tp11-light-demo.html",
       "name": "Sci FIREBIRD TI + Attacchi TP11 LIGHT DEMO All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1387,7 +1351,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/507490-phoenix-r14-pro-tpx12-w-demo.html",
       "name": "Sci PHOENIX R14 PRO + Attacchi TPX12 W DEMO Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1408,6 +1373,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/160-donna/472270-sci-head-easy-joy-con-attacchi-joy-9.html",
       "name": "Sci Head easy Joy con attacchi Joy 9",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1427,7 +1393,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/569161-sci-super-joy-attacchi-slr-11-gw-all-round-donna-2027.html",
       "name": "Sci SUPER JOY + Attacchi SLR 11 GW All Round Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1447,7 +1414,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/507411-firebird-racetype-mtflatplt.html",
       "name": "Sci FIREBIRD RACETYPE MT FLAT + PIASTRA | 2027",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1467,7 +1435,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/559301-firebird-race-type-lt-flat.html",
       "name": "Sci FIREBIRD RACE TYPE LT FLAT Race Carve | 2027",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1487,7 +1456,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/569159-sci-wc-rebels-e-sl-attacchi-prot-ff-14-gw-slalom-2027.html",
       "name": "Sci WC REBELS E-SL + Attacchi PROT. FF 14 GW Slalom | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1508,6 +1478,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/477199-sci-nordica-dobermann-slj-plate-con-attacchi-comp-10.html",
       "name": "Sci Nordica Dobermann SLJ Plate con attacchi Comp 10",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1528,6 +1499,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/391-Coppa-del-mondo/494553-sci-dynastar-speed-course-wc-fis-gs-factory-193-r22-con-attacchi-px-18-wc-rockerace.html",
       "name": "Sci Dynastar Speed Course WC FIS GS Factory 193 R22 con attacchi PX 18 WC Rockerace",
       "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1547,7 +1519,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/473676-sci-volkl-racetiger-gs-r-jr-flat.html",
       "name": "Sci Volkl Racetiger GS R Jr Flat",
-      "brand": "VOLKL",
+      "brand": "VÖLKL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1568,6 +1541,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/391-Coppa-del-mondo/483502-sci-fischer-rc4-wc-gs-woman-plate-con-attacchi-rc4-z.html",
       "name": "Sci Fischer RC4 WC GS Woman Plate plate con attacchi RC4 Z17 ST",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1587,7 +1561,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/566792-speed-race-konect-nx-12-kone.html",
       "name": "SPEED RACE KONECT / NX 12 KONE",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1608,6 +1583,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/457290-sci-nordica-dobermann-gsj-plate-con-attacchi-race-10.html",
       "name": "Sci Nordica Dobermann GSJ Plate con attacchi Race 10",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1628,6 +1604,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/457421-sci-atomic-redster-g9-fis-revo-s-j-con-attacchi-x12-gw.html",
       "name": "Sci Atomic Redster G9 Fis Revo S J con attacchi X12 GW",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1648,6 +1625,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/391-Coppa-del-mondo/469268-sci-fischer-rc4-wc-sl-con-attacchi-rc4-z17-st.html",
       "name": "Sci Fischer RC4 WC SL con attacchi RC4 Z17 ST",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1664,10 +1642,11 @@ window.SKI_DATA = {
       "id": "0f707670f1b7a2adb306",
       "store": "Bottero Ski",
       "kind": "Sci",
-      "segment": "Luxury",
+      "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/443420-sci-bottero-ski-prestige-piastra-vist-x-step-vist-vsp412.html",
       "name": "Sci Bottero Ski Prestige + piastra Vist X-Step + Vist VSP412",
       "brand": "BOTTERO SKI",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1684,10 +1663,11 @@ window.SKI_DATA = {
       "id": "f046593b88ded6a0ccb1",
       "store": "Bottero Ski",
       "kind": "Sci",
-      "segment": "Luxury",
+      "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/439922-sci-bottero-ski-swarovski-x-step-plate-vm412.html",
       "name": "Sci Bottero Ski Swarovski + X-Step plate + VM412",
       "brand": "BOTTERO SKI",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1708,6 +1688,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/461838-sci-rossignol-hero-athlete-gs-fis-r22-coppa-del-mondo-inverno-2023.html",
       "name": "Sci Rossignol Hero Athlete GS FIS R22 con attacchi Spx 12 Hot Race",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1724,10 +1705,11 @@ window.SKI_DATA = {
       "id": "e25c7ad65bf3dfe8adc6",
       "store": "Bottero Ski",
       "kind": "Sci",
-      "segment": "Luxury",
+      "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/454742-sci-bottero-ski-limonetto-con-v412-con-piastra-wc-race-duo-v10.html",
       "name": "Sci Bottero Ski Limonetto con attacchi V412 con piastra WC Race Duo V10",
       "brand": "BOTTERO SKI",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1748,6 +1730,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/391-Coppa-del-mondo/467383-sci-head-wc-rebels-e-race-rp-evo-14-con-attacchi-freeflex-st14.html",
       "name": "WC REBELS E-RACE RP EVO 14 + FF 14 GW - 2023",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1768,6 +1751,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/152-accessori-sci/179-bastoni/468616-bastoni-sci-leki-rider-jr.html",
       "name": "RIDER",
       "brand": "Non classificato",
+      "brand_source": "non identificato",
       "history": [
         {
           "date": "2026-12-02",
@@ -1788,6 +1772,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/475117-sci-dynastar-team-comp-con-att.html",
       "name": "Sci TEAM COMP XPRESS JR + XPRESS 7 GW B83 BLACK - Inverno 2024 | 2025",
       "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1808,6 +1793,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/475118-sci-dynastar-team-comp-con-att.html",
       "name": "Sci TEAM COMP KID-X / KID 4 GW B76 BLACK",
       "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1828,6 +1814,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/475123-sci-dynastar-team-speed-100-13.html",
       "name": "Sci TEAM SPEED 100-130 KID-X + KID 4 GW B76 BLACK - Inverno 2024 | 2025",
       "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1848,6 +1835,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/475124-sci-dynastar-team-speed-con-attacchi-xpress-7.html",
       "name": "Sci TEAM SPEED 130-150 XPRESS JR + XPRESS 7 GW B83 BLACK - Inverno 2024 | 2025",
       "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1868,6 +1856,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/477151-sci-rossignol-hero-athlete-fis-gs-factory-con-attacchis-px-15.html",
       "name": "Sci HERO A FIS GS FAC 188 R22 / SPX 15 ROCKERACE HOT RED",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1888,6 +1877,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/477172-sci-rossignol-hero-athlete-gs-pro-con-attacchi-nx-10.html",
       "name": "Sci HERO GS PRO 126-171 R21 PRO + NX 10 GW B73 BLACK HOT RED - Inverno 2024 | 2025",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1908,6 +1898,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/477173-sci-rossignol-hero-athlete-gs-pro-con-attacchi-nx-7.html",
       "name": "Sci HERO GS PRO 126-171 R21 PRO + NX 7 GW B73 BLACK HOT RED - Inverno 2024 | 2025",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1928,6 +1919,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/477197-sci-nordica-dobermann-gsj-plate-con-attacchi-comp-10.html",
       "name": "Sci Racing Junior DOBERMANN GSJ PLATE + Attacchi COMP 10",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1948,6 +1940,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/391-Coppa-del-mondo/477654-sci-head-wc-rebels-e-sl-pro-sw-con-attacch-freeflex-st-16.html",
       "name": "Sci Racing Slalom Head WC REBELS E-SL PRO SW + Attacchi FF ST 16",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1968,6 +1961,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/160-donna/481013-sci-rossignol-nova-2-con-attacchi-xpress-10.html",
       "name": "Sci NOVA 2 XPRESS + XPRESS W 10 GW B83",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -1988,6 +1982,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/483934-sci-rossignol-hero-pro-con-attacchi-team-4.html",
       "name": "Sci HERO KID PRE-DRILLED + TEAM 4 GW B76 BLACK",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2001,26 +1996,6 @@ window.SKI_DATA = {
       "image": "images/658821a62165a5f6f4b7.webp"
     },
     {
-      "id": "84bdf037e2b5807d4b47",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/152-accessori-sci/150-protezioni-sci-e-snowboard/484125-protezione-energiapura-long-back-protector-adj-genesis.html",
-      "name": "Paraschiena LONG BACK PROTECTOR",
-      "brand": "Non classificato",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 98.0,
-          "list_price": 123.5
-        }
-      ],
-      "last_seen": "2026-12-02",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/54163-home_default/484125-protezione-energiapura-long-back-protector-adj-genesis.jpg",
-      "image": "images/84bdf037e2b5807d4b47.webp"
-    },
-    {
       "id": "43d63d287e18bf64aa7d",
       "store": "Bottero Ski",
       "kind": "Sci",
@@ -2028,6 +2003,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/484980-sci-rossignol-hero-elite-mt-ti-con-attacchi-nx-12-konect-gw.html",
       "name": "HERO ELITE MT TI CAM KONECT + NX 12 KONECT GW - Inverno 2024 | 2025",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2048,6 +2024,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/485480-snowblade-head-razzle-dazzle.html",
       "name": "Sci RAZZLEDAZZLE + INKL. SP 10 GW - 2026",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2068,6 +2045,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/487228-sci-rossignol-arcade-84-konect-con-attacchi-spx12.html",
       "name": "Sci ARCADE 84 KONECT + SPX 12 KONE - 2026",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2088,6 +2066,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/487229-sci-rossignol-arcade-88-konect-con-attacchi-spx12.html",
       "name": "Sci ARCADE 88 KONECT + SPX 12 KONECT GW B90 BLUE STEE",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2108,6 +2087,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/487230-sci-rossignol-forza-70-ti-master-r22-con-attacchi-spx14-rockerace.html",
       "name": "Sci FORZA 70 TI MASTER R22 + SPX 14 - 2026",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2128,6 +2108,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/487231-sci-rossignol-forza-70-ti-konect-con-attacchi-spx14.html",
       "name": "Sci FORZA 70 TI KONECT SPX 14 KO - 2026",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2148,6 +2129,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/487232-sci-rossignol-forza-60-ti-konect-con-attacchi-spx12.html",
       "name": "Sci FORZA 60' TI KONECT / SPX 12 KONECT GW - 2026",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2168,6 +2150,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/487526-sci-dynastar-speed-omeglass-master-sl-konect-con-attacchi-spx14.html",
       "name": "Sci SPEED MASTER SL KONECT + SPX 14 KONECT GW B80 BK HOT RD",
       "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2188,6 +2171,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/391-Coppa-del-mondo/492487-sci-fischer-rc4-noize-st-yellow-con-attacchi-z12-gw-powerrail.html",
       "name": "Sci RC4 NOIZE ST YLW SUPERF + Z12 GW - 2026",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2208,6 +2192,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/492716-sci-k2-reckoner-102.html",
       "name": "Sci All Mountain K2 Flat RECKONER 102",
       "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2228,6 +2213,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/492822-sci-head-wcr-egs-rebel-team-sw-rp-wcrt-con-attacchi-evo-9-gw-ca-85.html",
       "name": "Sci WCR E.GS REBEL TEAM JUNIOR SKI + Attacchi EVO 9 GW CA | 2026",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2248,6 +2234,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/160-donna/492823-sci-head-e-super-joy-sw-slr-bb-joy-pro-con-attacchi-joy-11-gw-slr-br.html",
       "name": "Sci E-SUPER JOY SW + JOY 11 GW SLR Donna - 2025 | 2026",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2268,6 +2255,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/493028-sci-head-supershape-team-easy-jrs-con-attacchi-jrs-4-5-gw-ca-br-80.html",
       "name": "Sci SUPERSHAPE TEAM EASY JRS + Attacco JRS 4.5 GW CA",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2288,6 +2276,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/493521-sci-atomic-redster-j9-rs-con-attacchi-colt-7-c.html",
       "name": "Sci NYI REDSTER J9 RS + Attacchi COLT 7 C Race Carve | 2027",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2308,6 +2297,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/493732-sci-atomic-redster-x9rs-revoshock-s-icon-16.html",
       "name": "Sci NY REDSTER X9RS RVSK S + IRI TEA - 2025 | 2026",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2328,6 +2318,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/493736-sci-atomic-redster-j2-130-150-con-attacchi-l-6-gw.html",
       "name": "Sci REDSTER J2 130-150 + Attacchi L 6 GW Junior",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2348,6 +2339,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/493737-sci-atomic-redster-j2-100-120-con-attacchi-c-5-gw.html",
       "name": "Sci REDSTER J2 100-120 + Attacchi C 5 GW Junior",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2368,6 +2360,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/494550-sci-dynastar-team-comp-xpress-jr-con-attacchi-xpress-7.html",
       "name": "Sci TEAM COMP XPRESS JR + XPRESS 7 GW B83 BLACK",
       "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2388,6 +2381,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/494551-sci-dynastar-team-comp-kid-x-con-attacchi-kid-4-gw-b76.html",
       "name": "Sci TEAM COMP KID-X + KID 4 GW B76 BLACK",
       "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2408,6 +2402,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/160-donna/494555-sci-dynastar-elite-2-smu-italy-xpress-con-attacchi-xpress-w-10-gw-b83.html",
       "name": "Sci ELITE 2 SMU ITALY XPRESS + XPRESS W 10 GW - 2026",
       "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2427,7 +2422,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/494557-team-speed-100-130-kid-x-kid.html",
       "name": "Sci TEAM SPEED 100-130 KID-X + Attacchi KID 4 GW B76 BLACK Junior",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2448,6 +2444,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/494559-sci-dynastar-speed-550-konect-con-attacchi-nx-12-konect.html",
       "name": "Sci SPEED 550 KONECT + NX 12 KONEC - 2026",
       "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2468,6 +2465,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/494560-sci-dynastar-speed-350-xpress-con-attacchi-xpress-11-gw-b83.html",
       "name": "Sci SPEED 350 XPRESS + XPRESS 11 GW - 2026",
       "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2487,7 +2485,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/494995-ranger-96.html",
       "name": "Sci RANGER 96 All Mountain",
-      "brand": "Non classificato",
+      "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2508,6 +2507,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/495070-sci-rossignol-sender-soul-102-konect-con-attacchi-nx-12-konect-gw-b110.html",
       "name": "SENDER SOUL 102 KONECT / NX 12 KONECT GW B110 BLACK",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2528,6 +2528,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/644-sci/495072-sci-rossignol-react-rtx-xpress-rtl-con-attacchi-xpress-10-gw-b83.html",
       "name": "Sci REACT RTX XPRESS RTL + XPRESS 10 GW - 2026",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2548,6 +2549,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/495073-sci-rossignol-arcade-82-xpress-con-attacchi-xpress-11-g.html",
       "name": "Sci ARCADE 82 XPRESS + XPRESS 11 GW B83 BLACK ORANGE",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2568,6 +2570,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/495074-sci-rossignol-arcade-78-xpress-con-attacchi-xpress-10-g.html",
       "name": "Sci ARCADE 78 XPRESS + XPRESS 10 GW B83 BLACK",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2588,6 +2591,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/160-donna/495075-sci-rossignol-arcade-w-78-xpress-con-attacchi-xpress-w10-gw-b83.html",
       "name": "Sci ARCADE W 78 XPRESS + XPRESS W 10 GW - 2026",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2608,6 +2612,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/495077-sci-rossignol-forza-60-ti-konect-con-attacchi-nx-12-konect-gw-b80.html",
       "name": "Sci FORZA 60' TI KONECT + NX 12 KONECT GW - 2026",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2628,6 +2633,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/495078-sci-rossignol-forza-50-cam-konect-con-attacchi-nx-12-konect-gw-b80.html",
       "name": "Sci FORZA 50' CAM KONECT + NX 12 KONECT GW - 2026",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2648,6 +2654,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/495079-sci-rossignol-forza-40-ca-xpress-con-attacchi-xpress-11-gw-b83.html",
       "name": "Sci FORZA 40' CA XPRESS + XPRESS 11 GW B83 BLACK YELW",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2668,6 +2675,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/160-donna/495080-sci-rossignol-nova-6-xpress-con-attacchi-xpress-w-11-gw-b83.html",
       "name": "Sci NOVA 6 XPRESS + XPRESS W 11 GW B83 WHT/SPARKLE",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2687,7 +2695,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/495262-sci-stockli-laser-gs-srt-speed-con-attacchi-srt12.html",
       "name": "Sci LASER GS + Piastra SRT SPEED + Attacchi SRT 12 Race Carve",
-      "brand": "STOCKLI",
+      "brand": "STÖCKLI",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2704,10 +2713,11 @@ window.SKI_DATA = {
       "id": "ca4d1a88bb388d81c6ae",
       "store": "Bottero Ski",
       "kind": "Sci",
-      "segment": "Alpinismo",
+      "segment": "Alpino",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/495423-sci-scott-explorair-88.html",
       "name": "Sci WS EXPLORAIR 88 Flat Sci Alpinismo Donna | 2027",
       "brand": "SCOTT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2728,6 +2738,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/495479-sci-fischer-rc4-noize-gs-jr-rc4-z11-ff.html",
       "name": "Sci RC4 Noize GS JR + Attacchi RC4 Z11 FF",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2748,6 +2759,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/495481-sci-fischer-rc4-noize-gs-jr-rc4-z11-ff.html",
       "name": "Sci RC4 NOIZE GS JR + Attacco Z11 FREEFLEX",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2768,6 +2780,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/495482-sci-fischer-rc4-noize-gs-jrm.html",
       "name": "Sci Racing Junior RC4 NOIZE GS JR. (123-153) + RC4 Z9",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2788,6 +2801,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/644-sci/495483-sci-fischer-rc4-noize-sl-jr-rc4-z11-ff.html",
       "name": "Sci RC4 NOIZE SL JR + Attacco RC4 Z11 FREEFLEX",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2808,6 +2822,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/495484-sci-fischer-rc4-noize-sl-jr-rc4-z9.html",
       "name": "Sci Racing Slalom Speciale Junior RC4 NOIZE SL JR (130+135) + RC4 Z9",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2828,6 +2843,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/495485-sci-fischer-rc4-noize-sl-jrm.html",
       "name": "Sci Racing Slalom Speciale Junior RC4 NOIZE SL JR (120-125)",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2848,6 +2864,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/644-sci/496802-sci-atomic-redster-g7-rvsk-l.html",
       "name": "SCI ATOMIC REDSTER G7 RVSK LCO",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2868,6 +2885,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/496832-sci-head-wc-rebels-xr-lyt.html",
       "name": "Sci WC REBELS XR + Attacco PR 11 GW",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2888,6 +2906,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/496846-sci-head-supershape-e-magnum.html",
       "name": "Sci SUPERSHAPE E-MAGNUM + Attacco PROTECTOR EVO 13 PR GW Race Carve | 2027",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2908,6 +2927,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/153-easy-carving/496906-sci-rossignol-hero-master-st.html",
       "name": "Sci HERO MASTER ST R22 + Attacchi SPX 15 ROCKRACE GW Carving | 2027",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2928,6 +2948,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/497038-sci-atomic-nyi-redter-g9.html",
       "name": "SCI ATOMIC NYI REDTER G9FIS RV",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2947,7 +2968,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/498326-wc-rebels-e-sl-pro-rp-wcr-14.html",
       "name": "Sci WC REBELS E-SL PRO + Piastra RP WCR 14 Attacchi FREEFLEX 14 GW Race Carve | 2026",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2967,7 +2989,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/391-Coppa-del-mondo/505719-hero-athlete-gs-185-r22-spx-15-rockerace.html",
       "name": "Sci HERO ATHLETE GS 185 R22 U16 + Attacchi SPX 15 ROCKERACE Racing Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -2987,7 +3010,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/505722-hero-sl-pro-128-149-r21-pro-spx-11-gw-b73.html",
       "name": "Sci HERO SL PRO 128-149 R21 PRO + Attacchi SPX 11 GW B73 Racing Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3007,7 +3031,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/505723-hero-sl-pro-128-149-r21-pro-nx-10-gw-b73.html",
       "name": "Sci HERO SL PRO 128-149 R21 PRO + Attacchi NX 10 GW B73 Racing Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3027,7 +3052,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/505724-hero-sl-pro-128-149-r21-pro-nx-7-gw-b73.html",
       "name": "Sci HERO SL PRO 128-149 R21 PRO + Attacchi NX 7 GW B73 Racing Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3047,7 +3073,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/505726-hero-gs-pro-126-171-r21-pro-spx-11-gw-b73.html",
       "name": "Sci HERO GS PRO 126-171 R21 PRO + Attacchi SPX 11 GW B73 Racing Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3067,7 +3094,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/505727-hero-gs-pro-126-171-r21-pro-nx-10-gw-b73.html",
       "name": "Sci HERO GS PRO 126-171 R21 PRO + Attacchi NX 10 GW B73 Racing Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3088,6 +3116,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/188-abbigliamento-sci/194-guanti-sci/505778-reusch-rampage-r-tex-xt.html",
       "name": "REUSCH RAMPAGE R-TEX® XT",
       "brand": "Non classificato",
+      "brand_source": "non identificato",
       "history": [
         {
           "date": "2026-12-02",
@@ -3107,7 +3136,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/506362-wcr-egs-rebel-team-sw-rp-wcr-t-evo-9-gw-ca.html",
       "name": "Sci WCR E.SL REBEL TEAM JUNIOR + Attacchi EVO 9 GW CA | 2026",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3127,7 +3157,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/506366-speed-course-wc-gs-185-r22-spx-15-rockerace.html",
       "name": "Sci SPEED COURSE WC GS 185 R22 + Attacchi SPX 15 ROCKERACE Race Carve GS",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3147,7 +3178,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/506367-speed-course-wc-gs-170-182-r22-spx-12-rockerace-gw.html",
       "name": "Sci SPEED COURSE WC GS 170-182 R22 + Attacchi SPX 12 ROCKERACE GW Race Carve GS",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3167,7 +3199,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/506368-speed-omg-team-sl-r21-pro-nx-7-gw-b73.html",
       "name": "Sci SPEED OMG TEAM SL R21 PRO + Attacchi NX 7 GW B73 BLACK SILVER RED Race Carve Slalom Junior",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3187,7 +3220,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/506369-speed-omg-team-sl-r21-pro-nx-10-gw-b73.html",
       "name": "Sci SPEED OMG TEAM SL R21 PRO + Attacchi NX 10 GW B73 Race Carve GS Junior",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3207,7 +3241,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/506370-speed-omg-team-sl-r21-pro-spx-11-gw-b73.html",
       "name": "Sci SPEED OMG TEAM SL R21 PRO + Attacchi SPX 11 GW B73 Race Carve Slalom Junior",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3227,7 +3262,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/506371-speed-team-gs-126-171-r21-pro-nx-7-gw-b73.html",
       "name": "Sci SPEED TEAM GS 126-171 R21 PRO + Attacchi NX 7 GW B73 Race Carve GS Junior",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3247,7 +3283,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/506373-speed-team-gs-126-171-r21-pro-nx-10-gw-b73.html",
       "name": "Sci SPEED TEAM GS 126-171 R21 PRO + Attacchi NX 10 GW B73 Junior GS",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3267,7 +3304,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/506374-speed-team-gs-126-171-r21-pro-spx-11-gw-b73.html",
       "name": "Sci SPEED TEAM GS 126-171 R21 PRO + Attacchi SPX 11 GW B73 Race Carve GS Junior",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3287,7 +3325,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/391-Coppa-del-mondo/506398-hero-fis-sl-157-r22-px-18-wc-rockerace.html",
       "name": "Sci HERO FIS SL 157 R22 + Attacchi PX 18 WC ROCKERACE Racing Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3307,7 +3346,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/391-Coppa-del-mondo/506399-hero-a-fis-gs-fac-188-r22-px-18-wc-rockerace.html",
       "name": "Sci HERO A FIS GS FAC 188 R22 + Attacchi PX 18 WC ROCKERACE Racing | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3327,7 +3367,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/391-Coppa-del-mondo/506522-speed-omg-fis-sl-fac-165-r22-px-18-wc-rockerace.html",
       "name": "Sci SPEED OMG FIS SL FAC 165 R22 + Attacchi PX 18 WC ROCKERACE Racing Slalom",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3347,7 +3388,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/391-Coppa-del-mondo/506525-speed-wc-fis-gs-fac-193-r22-px-18-wc-rockerac.html",
       "name": "Sci SPEED WC FIS GS FAC 193 R22 + Attacchi PX 18 WC ROCKERACE SILVER RED Racing GS",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3367,7 +3409,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/391-Coppa-del-mondo/506526-speed-crs-fis-gs-fac-188-r22-spx-15-rockerace.html",
       "name": "Sci SPEED CRS FIS GS FAC 188 R22 + Attacchi SPX 15 ROCKERACE Racing GS",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3388,6 +3431,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/188-abbigliamento-sci/190-pantaloni-sci-uomo/507197-pantalon-de-ski.html",
       "name": "PANTALON DE SKI",
       "brand": "Non classificato",
+      "brand_source": "non identificato",
       "history": [
         {
           "date": "2026-12-02",
@@ -3407,7 +3451,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/507492-stormbird-72-tpc-10-demo.html",
       "name": "Sci STORMBIRD 7.2 + Attacchi TPC 10 DEMO All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3427,7 +3472,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/507509-firebird-jr-110-150fdt-jr-7.html",
       "name": "Sci FIREBIRD JR (110-150)+ Attacchi FDT JR 7 Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3447,7 +3493,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/547938-my-first-ski-pre-drilled-tea.html",
       "name": "Sci MY FIRST SKI PRE-DRILLED + Attacco TEAM 4 GW B76 BLACK",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3467,7 +3514,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/644-sci/548249-arcade-94-open-flat-senza-att.html",
       "name": "Sci ARCADE 94 OPEN",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3487,7 +3535,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/160-donna/548269-arcade-w-84-konect-flat-senza.html",
       "name": "Sci ARCADE W 84 (KONECT) All Mountain",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3507,7 +3556,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/549897-laser-sc-srt-speed-srt-12.html",
       "name": "Sci LASER SC + Piastra SRT SPEED + Attacco SRT 12 All Round",
-      "brand": "Non classificato",
+      "brand": "STÖCKLI",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3527,7 +3577,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/144-caschi-da-sci/232-caschi-sci-senior/550289-revent-lite.html",
       "name": "REVENT LITE+",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3547,7 +3598,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/144-caschi-da-sci/232-caschi-sci-senior/550290-revent-lite.html",
       "name": "REVENT LITE+",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3567,7 +3619,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/552539-kore-94-ti-attack-14-gw-brak.html",
       "name": "Sci KORE 94 TI + Attacchi ATTACK 14 GW All Mountain",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3587,7 +3640,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/555505-firebird-hrc-comp13-demo.html",
       "name": "Sci FIREBIRD HRC + Attacco COMP13 DEMO Race Carve | 2027",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3607,7 +3661,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/556555-supershape-t-easy-rjrs-75-gw.html",
       "name": "Sci Junior SUPERSHAPE T EASY R+ Attacchi JRS 7.5 GW",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3627,7 +3682,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/556556-supershape-t-easy-rjrs-45-gw.html",
       "name": "Sci Junior SUPERSHAPE T EASY R+ Attacchi JRS 4.5 GW",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3647,7 +3703,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/558503-power-joy-joy-12-prd.html",
       "name": "Sci POWER JOY + Attacchi JOY 12 PRD All Round Donna",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3667,7 +3724,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/568082-mantra-88-flat.html",
       "name": "Sci MANTRA 88 FLAT Freeride | 2027",
-      "brand": "Non classificato",
+      "brand": "VÖLKL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3687,7 +3745,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/568084-revolt-90-flat.html",
       "name": "Sci REVOLT 90 FLAT Park e Freestyle | 2027",
-      "brand": "Non classificato",
+      "brand": "VÖLKL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3707,7 +3766,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/568085-racetiger-gs-master-comp16-gw-red.html",
       "name": "Sci RACETIGER GS MASTER + Attacco COMP16 GW | 2027",
-      "brand": "Non classificato",
+      "brand": "VÖLKL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3727,7 +3787,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/568086-racetiger-gs-rmot-t-12-red.html",
       "name": "Sci RACETIGER GS + Attacco RMOT-T 12 RED Race Carve | 2027",
-      "brand": "Non classificato",
+      "brand": "VÖLKL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3747,7 +3808,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/568087-racetiger-sl-master-comp16-gw-red.html",
       "name": "Sci RACETIGER SL MASTER + Attacco COMP16 GW RED Slalom | 2027",
-      "brand": "Non classificato",
+      "brand": "VÖLKL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3767,7 +3829,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/568088-racetiger-sl-rmot-t-12-red.html",
       "name": "Sci RACETIGER SL + Attacco RMOT-T 12 RED Slalom | 2027",
-      "brand": "Non classificato",
+      "brand": "VÖLKL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3787,7 +3850,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/153-easy-carving/568089-racetiger-mc-black-vmot-12-blk.html",
       "name": "Sci RACETIGER MC BLACK + VMOT 12 BLK",
-      "brand": "Non classificato",
+      "brand": "VÖLKL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3807,7 +3871,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/568090-racetiger-sc-yellow-vmot-12-yel.html",
       "name": "Sci RACETIGER SC YELLOW + Attacco VMOT 12 Carve | 2027",
-      "brand": "Non classificato",
+      "brand": "VÖLKL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3827,7 +3892,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/568091-racetiger-jr-yellow-45-vmot-jr.html",
       "name": "Sci RACETIGER JR YELLOW + Attacco 4.5 VMOT JR Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "VÖLKL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3847,7 +3913,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/568092-racetiger-jr-yellow-70-vmot-jr.html",
       "name": "Sci RACETIGER JR YELLOW + Attacco 7.0 VMOT JR Racing Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "VÖLKL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3867,7 +3934,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/568093-racetiger-jr-pro-70-vmot-jr.html",
       "name": "Sci RACETIGER JR PRO + Attacco 7.0 VMOT JR Carving Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "VÖLKL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3887,7 +3955,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/568128-mantra-84-flat.html",
       "name": "Sci MANTRA 84 FLAT Freeride | 2027",
-      "brand": "Non classificato",
+      "brand": "VÖLKL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3907,7 +3976,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/568131-peregrine-xt-vmot-11-blk.html",
       "name": "Sci PEREGRINE XT + Attacco VMOT 11 BLK All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "VÖLKL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3927,7 +3997,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/568186-peregrine-72-master-comp16-gw-vio.html",
       "name": "Sci PEREGRINE 72 MASTER + Attacco COMP16 GW VIOLET All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "VÖLKL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3947,7 +4018,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/568840-supershape-e-magnum-sw-bb-pr-prd-12-gw.html",
       "name": "Sci SUPERSHAPE E-MAGNUM + Piastra SW BB-PR + Attacchi PRD 12 GW",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3967,7 +4039,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/568842-wc-rebels-eslr-lyt-pr-pr-11-gw.html",
       "name": "Sci WC REBELS E.SLR + Piastra LYT-PR + Attacchi PR 11 GW Race Carve | 2026",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -3987,7 +4060,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/568854-xtr-rc4-pro-rs10-pr.html",
       "name": "Sci XTR RC4 PRO + Attacco RS10 PR All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4008,6 +4082,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/143-occhiali-e-maschere-da-sci/242-maschere/568901-abyss-prizm-snow-sappire-iridium.html",
       "name": "ABYSS PRIZM SNOW SAPPIRE IRIDIUM",
       "brand": "Non classificato",
+      "brand_source": "non identificato",
       "history": [
         {
           "date": "2026-12-02",
@@ -4027,7 +4102,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/391-Coppa-del-mondo/568963-wcr-e-gs-rebel-fis-sw-rp-wcr-14-freeflex-st-16x.html",
       "name": "Sci WCR E-GS REBEL FIS + Attacchi FREEFLEX ST 16 X RD Slalom Gigante | 2026",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4047,7 +4123,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/568964-crux-87-pro-almonte-12-pt-br90.html",
       "name": "Sci CRUX 87 PRO + Attacchi ALMONTE 12 PT Freeride | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4067,7 +4144,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/569275-sci-supershape-e-magnum-piastra-sw-bb-pr-attacchi-prd-12-gw-all-round-2027.html",
       "name": "Sci SUPERSHAPE E-MAGNUM + Piastra SW BB-PR + Attacchi PRD 12 GW All Round",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4087,7 +4165,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/569405-sci-spitfire-ca-r-attacchi-tp2-comp10-fdt.html",
       "name": "Sci SPITFIRE CA R + Attacchi TP2 COMP10 FDT | 2027",
-      "brand": "Non classificato",
+      "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4107,7 +4186,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/569406-sci-spitfire-ti-attacchi-tp2-lt-11-fdt-all-round-2027.html",
       "name": "Sci SPITFIRE TI + Attacchi TP2 LT 11 FDT All Round",
-      "brand": "Non classificato",
+      "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4127,7 +4207,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/569408-enforcer-99-flat.html",
       "name": "Sci ENFORCER 99 (FLAT) All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4147,7 +4228,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/569517-sci-racetiger-gs-r-jr-piastra-jr-plate-attacco-comp-12-2027.html",
       "name": "Sci RACETIGER GS R JR + Piastra JR-PLATE + Attacco COMP 12 | 2027",
-      "brand": "Non classificato",
+      "brand": "VÖLKL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4167,7 +4249,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/569953-sci-supershape-team-easy-jrs-attacchi-jrs-45-gw-ca.html",
       "name": "Sci SUPERSHAPE TEAM EASY JRS + Attacchi JRS 4.5 GW CA | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4187,7 +4270,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/570553-ski-sea-98.html",
       "name": "Sci SEA 98 All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "SCOTT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4207,7 +4291,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/570638-ski-sea-85.html",
       "name": "Sci SEA 85 All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "SCOTT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4227,7 +4312,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/570639-ski-sea-108.html",
       "name": "Sci SEA 108 Freeride | 2027",
-      "brand": "Non classificato",
+      "brand": "SCOTT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4247,7 +4333,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/571360-nova-6-xpress-xpress-w-11-gw-b83-granit-whit.html",
       "name": "Sci NOVA 6 XPRESS + Attacco XPRESS W 11 GW All Round Donna",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4267,7 +4354,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/571530-skis-prodigy-1-rt-strive-11-gw.html",
       "name": "Sci PRODIGY 1 RT + Attacco STRIVE 11 GW Freestyle",
-      "brand": "Non classificato",
+      "brand": "FACTION",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4287,7 +4375,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/571532-skis-studio-1.html",
       "name": "Sci STUDIO 1 Freestyle",
-      "brand": "Non classificato",
+      "brand": "FACTION",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4307,7 +4396,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/571665-sci-discovery-70-am-attacco-pr-10-gw-promo.html",
       "name": "Sci DISCOVERY 70 AM + Attacco PR 10 GW PROMO",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4327,7 +4417,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/571666-shape-30-pr-10-gw-promo.html",
       "name": "Sci SHAPE 3.0 + Attacchi PR 10 GW PROMO",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4347,7 +4438,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/571950-sci-kore-88-ti-attacchi-attack-14-gw-freeride-2027.html",
       "name": "Sci KORE 88 TI + Attacchi ATTACK 14 GW Freeride | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4367,7 +4459,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/572386-h-power68-comp-13-fdt-gw-din.html",
       "name": "Sci H-POWER68 + Attacco COMP 13 FDT GW On-Piste Versatile | 2027",
-      "brand": "Non classificato",
+      "brand": "VAN DEER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4387,7 +4480,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/572393-sci-pro-attacchi-comp-16-gw-on-piste-2027.html",
       "name": "Sci PRO + Attacchi COMP 16 GW On Piste | 2027",
-      "brand": "Non classificato",
+      "brand": "VAN DEER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4407,7 +4501,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/572413-sci-redster-j4-attacchi-l-6-gw-on-piste-junior.html",
       "name": "Sci REDSTER J4 + Attacchi L 6 GW On Piste Junior",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4427,7 +4522,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/572414-bent-chetler-mini-153-163.html",
       "name": "Sci BENT CHETLER MINI 153-163 Freeride",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4447,7 +4543,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/572415-bent-chetler-mini-133-143.html",
       "name": "Sci BENT CHETLER MINI 133-143 Freeride Junior",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4467,7 +4564,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/153-easy-carving/572417-sci-redster-x5-teal-attacchi-m-10-gw-on-piste-easy-carving-2027.html",
       "name": "Sci REDSTER X5 TEAL + Attacchi M 10 GW On Piste Easy Carving | 2027",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4487,7 +4585,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/572419-sci-redster-x2-100-120-attacchi-c-5-gw-junior.html",
       "name": "Sci REDSTER X2 100-120 + Attacchi C 5 GW Junior",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4501,33 +4600,14 @@ window.SKI_DATA = {
       "image": "images/ba1ff9f205359a73897b.webp"
     },
     {
-      "id": "d146f0575e96d7a6552d",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/152-accessori-sci/384-sacche-portasci/572470-double-ski-bag.html",
-      "name": "Porta Sci DOUBLE SKI BAG Sci Alpino e Alpinismo",
-      "brand": "Non classificato",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 89.0,
-          "list_price": 99.99
-        }
-      ],
-      "last_seen": "2026-12-02",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/72435-home_default/572470-double-ski-bag.jpg",
-      "image": "images/d146f0575e96d7a6552d.webp"
-    },
-    {
       "id": "5f0f4e5afe0720fa4754",
       "store": "Bottero Ski",
       "kind": "Sci",
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/572471-bent-chetler-120.html",
       "name": "Sci BENT CHETLER 120 Freeride Powder",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4547,7 +4627,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/572584-n-depart-ten.html",
       "name": "Sci Freeride DÉPART. TEN Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4567,7 +4648,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/572585-sci-equipe-gs-pro-attacchi-i12-gw-racing-2027.html",
       "name": "Sci EQUIPE GS PRO + Attacchi I12 GW Racing | 2027",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4587,7 +4669,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/572586-sci-equipe-gs-12-attacchi-i12-gw-race-carve-gs-2027.html",
       "name": "Sci EQUIPE GS 12 + Attacchi I12 GW Race Carve GS | 2027",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4607,7 +4690,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/572588-sci-equipe-sl-10-attacchi-mi12-gw-race-carve-sl-2027.html",
       "name": "Sci EQUIPE SL 10 + Attacchi MI12 GW Race Carve SL | 2027",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4627,7 +4711,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/572589-e-equipe-8-m11-gw.html",
       "name": "Sci EQUIPE 8 + Attacco M11 GW All Round",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4647,7 +4732,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/153-easy-carving/572590-sci-s-max-8-attacchi-m10-gw-l80-on-piste-2027.html",
       "name": "Sci S/MAX 8 + Attacchi M10 GW L80 On Piste | 2027",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4667,7 +4753,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/572606-e-s-max-4-m10-gw-l80.html",
       "name": "Sci S/MAX 4 + Attacchi M10 GW L80 All Round",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4687,7 +4774,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/572609-n-qst-94-lilac.html",
       "name": "Sci Freeride QST 94 LILAC | 2027",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4707,7 +4795,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/572783-arv-116-jj-ul.html",
       "name": "Sci ARV 116 JJ UL Freeride e Freestyle | 2027",
-      "brand": "Non classificato",
+      "brand": "ARMADA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4727,7 +4816,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/572784-arv-100-madsteez.html",
       "name": "Sci ARV 100 MADSTEEZ All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "ARMADA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4747,7 +4837,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/572785-arv-94-madsteez.html",
       "name": "Sci ARV 94 MADSTEEZ All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "ARMADA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4767,7 +4858,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/572786-arv-88-madsteez.html",
       "name": "Sci All Mountain Freestyle ARV 88 MADSTEEZ",
-      "brand": "Non classificato",
+      "brand": "ARMADA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4787,7 +4879,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/572788-antimatter-92.html",
       "name": "Sci ANTIMATTER 92 All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "ARMADA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4807,7 +4900,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/572789-bdog-94.html",
       "name": "Sci BDOG 94 Freestyle | 2027",
-      "brand": "Non classificato",
+      "brand": "ARMADA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4827,7 +4921,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/572790-edollo-91.html",
       "name": "Sci EDOLLO 91 Freestyle | 2027",
-      "brand": "Non classificato",
+      "brand": "ARMADA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4847,7 +4942,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/573132-mindbender-96-griffon-x-13-black.html",
       "name": "Sci MINDBENDER 96 + Attacco GRIFFON X 13 BLACK All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4867,7 +4963,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/573133-mindbender-88-griffon-13-mn-black.html",
       "name": "Sci MINDBENDER 88 + Attacco GRIFFON 13 MN BLACK Freeride | 2027",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4887,7 +4984,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/573134-reckoner-92-squire-10-blackanthracite.html",
       "name": "Sci RECKONER 92 + Attacco SQUIRE 10 All Mountain",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4907,7 +5005,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/573135-omen-90-griffon-13-mn-black.html",
       "name": "Sci OMEN 90 + Attacco GRIFFON 13 MN BLACK All Mountain e Freestyle",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4927,7 +5026,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/573143-mindbender-96.html",
       "name": "Sci All Mountain MINDBENDER 96 | 2027",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4947,7 +5047,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/573144-blur-74-mxc-12-tcx-light-quikclik-black-anthracite.html",
       "name": "Sci BLUR 74 + Attacco MXC 12 TCX LIGHT QUIKCLIK All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4967,7 +5068,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/573167-honey-badger.html",
       "name": "Sci HONEY BADGER Freestyle | 2027",
-      "brand": "Non classificato",
+      "brand": "LINE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -4987,7 +5089,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/573168-blend.html",
       "name": "Sci BLEND Freestyle | 2027",
-      "brand": "Non classificato",
+      "brand": "LINE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5007,7 +5110,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/573196-laser-wrt-pro-mo-edt-wrt-d20wrt-12-gw.html",
       "name": "Sci LASER WRT PRO MO EDT+ Piastra WRT D20+ Attacchi WRT 12 GW Sport Carving",
-      "brand": "Non classificato",
+      "brand": "STÖCKLI",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5027,7 +5131,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/573197-laser-wrt-pro-mo-edtsrt-carbon-d20srt12.html",
       "name": "Sci LASER WRT PRO MO EDT + Piastra SRT CARBON D20 + Attacchi SRT12 Race Carve",
-      "brand": "Non classificato",
+      "brand": "STÖCKLI",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5047,7 +5152,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/573198-laser-wrt-srt-speed-d20srt12.html",
       "name": "LASER WRT + Piastra SRT SPEED D20 + Attacco SRT12",
-      "brand": "Non classificato",
+      "brand": "STÖCKLI",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5067,7 +5173,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/573199-laser-sx-srt-speed-d20srt12.html",
       "name": "Sci LASER SX + Piastra SRT SPEED D20 + Attacchi SRT12 All Round",
-      "brand": "Non classificato",
+      "brand": "STÖCKLI",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5087,7 +5194,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/573200-montero-ax-strive-13d.html",
       "name": "Sci MONTERO AX + Attacchi STRIVE 13D All Mountain",
-      "brand": "Non classificato",
+      "brand": "STÖCKLI",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5107,7 +5215,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/573297-m-free-112-f-team-open.html",
       "name": "Sci M-FREE 112 F-TEAM OPEN Freeride | 2027",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5127,7 +5236,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/573375-hero-st-ti-r22-spx-14-rockerace-gw-white-blac.html",
       "name": "Sci HERO ST TI R22 + Attacchi SPX 14 ROCKERACE GW WHITE BLAC Race Carve | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5147,7 +5257,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/573376-hero-lt-ti-r22-spx-14-rockerace-gw-white-blac.html",
       "name": "Sci HERO LT TI R22 + Attacchi SPX 14 ROCKERACE GW WHITE BLACK Race Carve | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5167,7 +5278,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/573377-hero-st-ti-konect-nx-12-konect-gw-b80-silver-red.html",
       "name": "Sci HERO ST TI KONECT + Attacchi NX 12 KONECT GW B80 SILVER RED Race Carve | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5187,7 +5299,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/573378-hero-lt-ti-konect-nx-12-konect-gw-b80-silver-red.html",
       "name": "Sci HERO LT TI KONECT + Attacchi NX 12 KONECT GW B80 SILVER RED Race Carve | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5207,7 +5320,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/573379-hero-mt-ti-cam-konect-nx-12-konect-gw-b80-silver-red.html",
       "name": "Sci HERO MT TI C.A.M. KONECT + Attacchi NX 12 KONECT GW B80 SILVER RED Race Carve | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5227,7 +5341,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/573381-nova-savage-xpress-w-11-gw-b83-granit-blk.html",
       "name": "Sci NOVA SAVAGE + Attacchi XPRESS W 11 GW All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5247,7 +5362,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/573382-nova-4-xpress-xpress-w-10-gw-b83-granit-blk.html",
       "name": "Sci NOVA 4 XPRESS + Attacchi XPRESS W 10 GW B83 GRANIT BLK All Round Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5267,7 +5383,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/573383-nova-2-xpress-xpress-w-10-gw-b83-granit-whit.html",
       "name": "Sci NOVA 2 XPRESS + Attacchi XPRESS W 10 GW B83 GRANIT WHITE All Round Donna",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5287,7 +5404,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/573384-soul-pro-xpress-xpress-10-gw-b93-black.html",
       "name": "Sci SOUL PRO XPRESS + Attacchi XPRESS 10 GW B93 BLACK Freeride Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5307,7 +5425,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/573386-hero-pro-multi-event-xpress-jr-xpress-7-gw-b83-black.html",
       "name": "Sci HERO PRO MULTI-EVENT XPRESS JR + Attacchi XPRESS 7 GW B83 BLACK | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5327,7 +5446,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/573387-hero-pro-multi-event-kid-x-kid-4-gw-b76-black.html",
       "name": "Sci HERO PRO MULTI-EVENT KID-X + Attacchi KID 4 GW B76 BLACK Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5347,7 +5467,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/573388-react-rtx-xpress-rtl-xpress-10-gw-b83-black.html",
       "name": "Sci REACT RTX XPRESS RTL + Attacchi XPRESS 10 GW B83 BLACK All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5367,7 +5488,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/573405-sender-100-open.html",
       "name": "Sci SENDER 100 OPEN Freeride | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5387,7 +5509,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/573406-nova-10-xpress-xpress-w-11-gw-b83-tonic-sun.html",
       "name": "Sci NOVA 10 XPRESS + Attacchi XPRESS W 11 GW B83 TONIC SUN All Round Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5407,7 +5530,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/437-Sci-esperti-agonisti/573407-sender-pro-open.html",
       "name": "Sci SENDER PRO OPEN Freeride Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5427,7 +5551,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/573418-savage-piste-konect-nx-12-konect-gw-b80-savage.html",
       "name": "Sci SAVAGE PISTE KONECT + Attacchi NX 12 KONECT GW B80 SAVAGE All Round Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5447,7 +5572,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/573427-speed-master-sl-konect-spx-14-konect-gw-b80-silver-red.html",
       "name": "Sci SPEED MASTER SL KONECT + Attacchi SPX 14 KONECT GW Race Carve SL",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5467,7 +5593,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/573428-speed-crs-master-gs-r22-spx-15-rockerace-silver-red.html",
       "name": "Sci SPEED CRS MASTER GS R22 + Attacchi SPX 15 ROCKERACE Race Carve GS",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5487,7 +5614,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/573429-speed-crs-master-gs-konect-spx-14-konect-gw-b80-silver-red.html",
       "name": "Sci SPEED CRS MASTER GS KONECT + Attacchi SPX 14 KONECT GW Race Crave GS",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5507,7 +5635,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/573430-speed-650-konect-spx-12-konect-gw-b80-blue-steel.html",
       "name": "Sci SPEED 650 KONECT + Attacchi SPX 12 KONECT GW All Round",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5527,7 +5656,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/573433-m-cross-88-open.html",
       "name": "Sci All Mountain M-CROSS 88 OPEN | 2027",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5547,7 +5677,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/573435-m-pro-94-ti-open.html",
       "name": "Sci M-PRO 94 TI OPEN Freeride e All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5567,7 +5698,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/573439-elite-5-xpress-xpress-w-11-gw-b83-dark-green.html",
       "name": "Sci ELITE 5 XPRESS + Attacco XPRESS W 11 GW B83 DARK GREEN All Round Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5587,7 +5719,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/573445-mcross-82-konect-nx-12-konect-gw-b90-orange-met.html",
       "name": "Sci M-CROSS 82 KONECT + Attacco NX 12 KONECT GW B90 ORANGE MET All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5607,7 +5740,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/573446-mfree-100-open.html",
       "name": "Sci M-FREE 100 OPEN Freeride e All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5627,7 +5761,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/573473-n-stance-pro-86.html",
       "name": "Sci STANCE PRO 86 All Mountain",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5647,7 +5782,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/573474-n-stance-pro-90.html",
       "name": "Sci STANCE PRO 90 All Mountain",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5667,7 +5803,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle/573535-bent-90-str-12-gw.html",
       "name": "Sci BENT 90 + Attacco STRIVE 12 GW Freestyle | 2027",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5687,7 +5824,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/573615-rx12-sl-raceplate-k14-freeflex-st.html",
       "name": "Sci RX12 SL + Piastra RACEPLATE EVO 14 + Attacco K14 FREEFLEX ST Race Carve | 2027",
-      "brand": "Non classificato",
+      "brand": "KÄSTLE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5707,7 +5845,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/573616-rx12-gs-raceplate-k14-freeflex-st.html",
       "name": "Sci RX12 GS + Piastra RACEPLATE EVO 14 + Attacco K14 FREEFLEX ST Alte Prestazioni su Pista | 2027",
-      "brand": "Non classificato",
+      "brand": "KÄSTLE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5727,7 +5866,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/573617-rx11-prem-k12-tri-gw.html",
       "name": "Sci RX11 + Attacco K12 TRI GW Race Carve | 2027",
-      "brand": "Non classificato",
+      "brand": "KÄSTLE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5747,7 +5887,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/573618-rx9-prem-k12-tri-gw.html",
       "name": "Sci RX9 + Attacco K12 TRI GW All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "KÄSTLE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5767,7 +5908,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/573619-kx-holly-prem-k45-jrs-gw.html",
       "name": "Sci KX HOLLY + Attacco K4.5 JRS GW Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "KÄSTLE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5787,7 +5929,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/573620-rx12-alpha-prem-k45-jrs-gw.html",
       "name": "Sci RX12 ALPHA + Attacco K4.5 JRS GW Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "KÄSTLE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5807,7 +5950,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior/436-Sci-principianti-intermedi/573621-rx12-alpha-prem-k75-jrs-gw.html",
       "name": "Sci RX12 ALPHA + Attacco K7.5 JRS GW Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "KÄSTLE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5827,7 +5971,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/507481-mach-boa-mv-130.html",
       "name": "Scarponi MACH BOA MV 130 Sci Alpino All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5847,7 +5992,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/556615-mach-boa-hv-130.html",
       "name": "Scarponi MACH BOA HV 130 Sci Alpino | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5868,6 +6014,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/491663-scarponi-sci-dalbello-cx-10-cabrio-gw.html",
       "name": "Scarpone CX 1.0 CABRIO GW JR Sci Junior",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5887,7 +6034,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/569133-dobermann-60.html",
       "name": "Scarpone Sci Junior DOBERMANN 60 Allround | 2027",
-      "brand": "Non classificato",
+      "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5908,6 +6056,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/491666-scarponi-sci-dalbello-drs-60-jr.html",
       "name": "Scarponi DRS 60 DEEP Sci Alpino Junior | 2027",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5927,7 +6076,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/494777-speed-rental-hv.html",
       "name": "Scarponi SPEED RENTAL HV+ - BLACK Sci Alpino",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5947,7 +6097,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/549705-raptor-wcr-3-rv.html",
       "name": "Scarpone sci RAPTOR WCR 3 RV Racing | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5968,6 +6119,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/491102-scarponi-sci-head-raptor-wcr-120s-pv.html",
       "name": "Scarpone sci RAPTOR WCR 120S PV Racing | 2027",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -5987,7 +6139,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/507414-mach-boa-hv-90-rt-gw.html",
       "name": "Scarponi MACH BOA HV 90 RT GW Sci Alpino All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6007,7 +6160,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/507493-mach-boa-mv-130-dual.html",
       "name": "Scarponi MACH BOA MV 130 DUAL GW Sci Alpino All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6027,7 +6181,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/549902-mach1-lv-115-w-td2.html",
       "name": "Scarponi MACH1 LV 115 W TD2 GW Sci Alpino Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6047,7 +6202,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/568788-kaliber-pro-110-lv-gw-boa.html",
       "name": "Scarpone KALIBER PRO 110 LV GW BOA Sci",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6068,6 +6224,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/491672-scarponi-sci-dalbello-veloce-max-gw-90.html",
       "name": "Scarponi Sci VELOCE MAX GW 90 BLACK/ANTHRAC Uomo All Mountain | 2027",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6088,6 +6245,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/493757-scarponi-sci-atomic-hawx-ultra-130-s-dual-boa.html",
       "name": "Scarponi HAWX ULTRA 130 S DUAL BOA",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6108,6 +6266,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/490401-scarponi-sci-lange-rs-110-sc.html",
       "name": "Scarponi sci RS 110 SC_VIBRANT BLUE",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6128,6 +6287,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/478456-scarponi-sci-head-j3-jr.html",
       "name": "Scarponi sci Head J3 JR",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6148,6 +6308,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/484861-scarponi-sci-dalbello-veloce-95-w-gw.html",
       "name": "Scarponi sci Dalbello Veloce 95 W GW",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6168,6 +6329,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/472355-scarponi-da-sci-nordica-cruise-s-donna.html",
       "name": "Scarponi da sci Nordica CRUISE S Donna",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6188,6 +6350,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/492326-scarponi-sci-nordica-pro-machine-90-gw.html",
       "name": "Scarponi sci Nordica Promachine 90 GW",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6208,6 +6371,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/501321-scarponi-sci-nordica-dobermann.html",
       "name": "SCARPONI SCI NORDICA DOBERMANN",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6227,7 +6391,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/549901-mach-boa-mv-120.html",
       "name": "MACH BOA MV 120",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6248,6 +6413,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/477764-scarponi-sci-tecnica-mach-boa-hv-95-w-gw.html",
       "name": "Scarponi sci Tecnica Mach Boa HV 95 W GW",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6268,6 +6434,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/477758-scarponi-sci-tecnica-mach-boa-hv-100-rt-gw.html",
       "name": "Scarponi sci Tecnica Mach Boa HV 100 RT GW",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6284,10 +6451,11 @@ window.SKI_DATA = {
       "id": "5b69d4d185940fc30f80",
       "store": "Bottero Ski",
       "kind": "Scarponi",
-      "segment": "Alpinismo",
+      "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/471-Freestyle-freeride/484304-scarponi-alpinismo-scarpa-4-quattro-pro.html",
       "name": "Scarponi alpinismo Scarpa 4-Quattro Pro",
       "brand": "SCARPA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6308,6 +6476,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/480350-scarponi-sci-rossignol-hi-speed-pro-130-ca-mv-gw.html",
       "name": "Scarponi sci Rossignol Hi-Speed Pro 130 CA MV GW",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6328,6 +6497,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/472292-scarponi-sci-dalbello-drs-wc-xs-j.html",
       "name": "Scarponi sci Dalbello DRS WC XS J",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6348,6 +6518,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/473604-scarponi-sci-dalbello-drs-wc-xs.html",
       "name": "Scarponi sci Dalbello DRS WC XS",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6368,6 +6539,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/473608-scarponi-sci-dalbello-drs-75.html",
       "name": "Scarponi sci Dalbello DRS 75",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6388,6 +6560,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/478427-scarponi-sci-head-formula-95-w-lv-gw.html",
       "name": "Scarponi sci Head Formula 95 W LV GW",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6404,10 +6577,11 @@ window.SKI_DATA = {
       "id": "c113db814f81988993d7",
       "store": "Bottero Ski",
       "kind": "Scarponi",
-      "segment": "Alpinismo",
+      "segment": "Alpino",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/485638-scarponi-sci-dalbello-cabrio-mv-free-100-if.html",
       "name": "Scarponi Sci Dalbello Cabrio MV Free 100 IF",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6428,6 +6602,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/469439-scarponi-sci-fischer-rc4-podium-rd-5-1-130-std.html",
       "name": "Scarponi sci Fischer RC4 Podium RD Worldcup 130 STD",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6448,6 +6623,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/479450-scarponi-sci-fischer-rc4-120-mv-vacuum-gw.html",
       "name": "Scarponi sci Fischer RC4 120 MV Vacuum GW",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6468,6 +6644,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/471-Freestyle-freeride/484868-scarponi-sci-dalbello-cabrio-mv-100-if.html",
       "name": "Scarponi sci Dalbello Cabrio MV 100 IF",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6488,6 +6665,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/484869-scarponi-sci-dalbello-cabrio-mv-85-w-if.html",
       "name": "Scarponi sci Dalbello Cabrio MV 85 W IF",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6504,10 +6682,11 @@ window.SKI_DATA = {
       "id": "6e252b3664cbe8ad6b76",
       "store": "Bottero Ski",
       "kind": "Scarponi",
-      "segment": "Alpinismo",
+      "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/471-Freestyle-freeride/485165-scarponi-sci-k2-recon-110-boa.html",
       "name": "Scarponi sci K2 Recon 110 Boa",
       "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6528,6 +6707,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/485641-scarponi-sci-dalbello-j-green-2-gw.html",
       "name": "Scarponi Sci Dalbello J Green 2.0 GW",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6548,6 +6728,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/485643-scarponi-sci-dalbello-cx-3.html",
       "name": "Scarponi Sci Dalbello CX 3.0",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6568,6 +6749,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/477752-scarponi-sci-tecnica-mach1-mv-120-td-gw.html",
       "name": "Scarponi sci Tecnica Mach1 MV 120 TD GW",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6588,6 +6770,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/460348-scarponi-rossignol-hi-speed-pro-120-mv-sci-inverno-2023.html",
       "name": "Scarponi sci Rossignol Hi Speed Pro 120 MV",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6608,6 +6791,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/474634-scarponi-sci-atomic-hawx-ultra-130-s-gw.html",
       "name": "Scarponi sci Atomic Hawx Ultra130 S GW",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6628,6 +6812,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/464508-scarponi-sci-lange-rs-110-sc.html",
       "name": "Scarponi sci Lange RS 110 SC",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6648,6 +6833,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/465017-scarponi-sci-rossignol-hero-wc-130-medium.html",
       "name": "Scarponi sci Rossignol Hero WC 130 Medium",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6668,6 +6854,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/465643-scarponi-sci-rossignol-hero-wc-zj.html",
       "name": "Scarponi sci Rossignol Hero WC ZJ+",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6688,6 +6875,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/466534-scarponi-sci-lange-wc-rs-zj.html",
       "name": "Scarponi sci WORLD CUP RS ZJ+ - Inverno 2022 | 2023",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6708,6 +6896,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/451206-scarponi-da-sci-nordica-hf-elite-heat.html",
       "name": "Scarponi da sci Nordica HF Elite Heat",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6728,6 +6917,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/472765-scarponi-sci-head-kore-rs-105-w-gw.html",
       "name": "Scarponi sci Head Kore RS 105 W GW",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6748,6 +6938,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/464505-scarponi-sci-lange-rs-130-mv.html",
       "name": "Scarponi Sci RS 130 MV - Inverno 2022 | 2023",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6768,6 +6959,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/466000-scarponi-sci-rossignol-pure-confort-60.html",
       "name": "Scarponi sci Rossignol Pure Confort 60",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6788,6 +6980,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/451646-scarponi-sci-head-raptor-wcr-5-sc.html",
       "name": "Scarponi sci Head Raptor WCR 5 SC",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6808,6 +7001,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/451787-scarponi-sci-head-raptor-wcr-3.html",
       "name": "Scarponi sci RAPTOR WCR 3 - Inverno 2022 | 2023",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6828,6 +7022,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/464304-scarponi-sci-fischer-rc4-podium-lt-70.html",
       "name": "Scarponi sci Fischer RC4 Podium LT 70",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6848,6 +7043,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/469450-scarponi-sci-lange-wc-rs-za.html",
       "name": "Scarponi Sci WORLD CUP RS ZA+ - Inverno 2022 | 2023",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6868,6 +7064,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/461586-scarponi-fischer-rc4-podium-lt-110-scarponi-junior-inverno-2023.html",
       "name": "Scarponi sci Fischer RC4 Podium LT 110",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6888,6 +7085,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/461587-scarponi-fischer-rc4-podium-lt-90-scarponi-junior-inverno-2023.html",
       "name": "Scarponi sci Fischer RC4 Podium LT 90",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6908,6 +7106,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/463208-scarponi-sci-head-raptor-wcr-70-junior-scarponi-junior-inverno-2023.html",
       "name": "Scarponi Sci RAPTOR WCR 70 Junior - Inverno 2021 | 2022",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6928,6 +7127,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/444254-scarponi-sci-lange-rs-90-sc.html",
       "name": "Scarponi Sci Lange RS 90 S.C.",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6948,6 +7148,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/459469-scarponi-sci-head-formula-rs-130.html",
       "name": "Scarponi Sci FORMULA RS 130 - 2021 | 22",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6968,6 +7169,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/471-Freestyle-freeride/459530-scarponi-rossignol-alltrack-elite-90-lt-alpinismo-inverno-2022.html",
       "name": "Scarponi Sci Rossignol Alltrack Elite 90 LT W",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -6988,6 +7190,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/451345-scarponi-sci-lange-world-cup-rs-zsoft.html",
       "name": "Scarponi sci Lange World Cup Rs Zsoft +",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7008,6 +7211,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/451891-scarponi-sci-head-raptor-90s-rs.html",
       "name": "Scarponi sci Head RAPTOR 90S RS",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7027,7 +7231,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/448702-scarponi-sci-alpinismo-scarpamagic.html",
       "name": "Scarpone MAGIC WMN Sci Donna",
-      "brand": "Non classificato",
+      "brand": "SCARPA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7048,6 +7253,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/452104-scarponi-sci-head-raptor-wcr-4.html",
       "name": "Scarponi Sci RAPTOR WCR 4 - Inverno 2022 | 2023",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7068,6 +7274,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/471-Freestyle-freeride/458201-scarponi-head-kore-2-freeride-inverno-2022.html",
       "name": "Scarponi sci KORE 2",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7088,6 +7295,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/463887-scarponi-sci-head-nexo-lyt-100.html",
       "name": "Scarponi sci NEXO LYT 100",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7108,6 +7316,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/465975-scarponi-sci-nordica-speedmachine-3-105w.html",
       "name": "Scarponi SPEEDMACHINE 3 105 W (GW) - Donna",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7128,6 +7337,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/466124-scarponi-sci-atomic-hawx-prime.html",
       "name": "Scarponi Sci HAWX PRIME Uomo - Inverno 2023 | 2024",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7148,6 +7358,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/467006-scarponi-sci-head-raptor-wcr-2.html",
       "name": "Scarponi da Sci RAPTOR WCR 2",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7168,6 +7379,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/470582-scarponi-sci-head-raptor-WCR-140-s.html",
       "name": "Scarponi Sci RAPTOR WCR 140S - Inverno 2023 | 2024",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7188,6 +7400,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/470589-scarponi-sci-head-edge-130-hv-gw.html",
       "name": "Scarponi EDGE 130 HVG Top All Round | 2027",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7208,6 +7421,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/470591-scarponi-sci-head-edge-95-w-hv-gw.html",
       "name": "Scarponi Sci EDGE 95 W HV GW Donna - Inverno 2023 | 2024",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7228,6 +7442,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/472357-scarponi-sci-nordica-dobermann-60.html",
       "name": "Scarponi DOBERMANN 60",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7248,6 +7463,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/472360-scarponi-sci-nordica-pro-machine-110-gw.html",
       "name": "Scarponi sci PRO MACHINE 110 (GW) - Inverno 2024 | 2025",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7268,6 +7484,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/472361-scarponi-sci-nordica-speedmachine-3-130-gw.html",
       "name": "Scarponi Sci SPEEDMACHINE 3 130 GW Uomo - Inverno 2023 | 2024",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7288,6 +7505,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/472365-scarponi-sci-nordica-sportmachine-3-95-w-gw.html",
       "name": "Scarponi sci donna SPORTMACHINE 3 95 W (GW) - Inverno 2024 | 2025",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7308,6 +7526,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/472770-scarponi-sci-head-raptor-wcr-120s.html",
       "name": "Scarponi Sci RAPTOR WCR 120S - Inverno 2023 | 2024",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7328,6 +7547,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/472771-scarponi-sci-head-raptor-wcr-115-w.html",
       "name": "Scarponi Sci RAPTOR WCR 115 W Donna - Inverno 2023 | 2024",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7348,6 +7568,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/472782-scarponi-sci-head-edge-lyt-rx-80-hv.html",
       "name": "Scarponi sci EDGE LYT RX HV - Inverno 2023 | 2024",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7368,6 +7589,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/472786-scarponi-sci-head-j2-junior.html",
       "name": "Scarponi da Sci Head J2 Junior",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7388,6 +7610,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/473411-scarponi-sci-rossignol-speed-120-hv-gw.html",
       "name": "Scarponi Sci SPEED 120 HV+ GW- Inverno 2022 | 2023",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7408,6 +7631,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/473603-scarponi-sci-dalbello-drs-wc-ss.html",
       "name": "Scarponi sci DRS WC SS",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7428,6 +7652,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/473605-scarponi-sci-dalbello-drs-130.html",
       "name": "Scarponi DRS 130",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7448,6 +7673,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/473607-scarponi-sci-dalbello-drs-90-lc.html",
       "name": "Scarponi DRS 90 LC",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7468,6 +7694,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/473614-scarponi-sci-dalbello-panterra-75-w.html",
       "name": "Scarponi sci PANTERRA 75 W",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7488,6 +7715,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/471-Freestyle-freeride/473616-scarponi-sci-dalbello-panterra-100.html",
       "name": "Scarponi da Sci PANTERRA",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7504,10 +7732,11 @@ window.SKI_DATA = {
       "id": "8cbdf3aa8baa0bcf890b",
       "store": "Bottero Ski",
       "kind": "Scarponi",
-      "segment": "Alpinismo",
+      "segment": "Alpino",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/474633-scarponi-alpinismo-atomic-backland-expert.html",
       "name": "Scarponi alpinismo BACKLAND EXPERT",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7528,6 +7757,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/475187-scarponi-sci-head-edge-10-r-hv-gw.html",
       "name": "Scarponi sci EDGE 10 R HV GW",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7548,6 +7778,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/475464-scarponi-sci-head-j1-junior.html",
       "name": "Scarponi da Sci J1 Junior",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7568,6 +7799,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/475465-scarponi-sci-head-edge-8-w-rh-gw.html",
       "name": "Scarponi sci EDGE 8 W R H",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7588,6 +7820,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/477744-scarponi-sci-rossignol-vizion-4b-elite-130-gw.html",
       "name": "Scarponi sci VIZION 4B ELITE 130 LV GW",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7608,6 +7841,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/477747-scarponi-sci-rossignol-vizion-pro-100-women-gw.html",
       "name": "Scarponi sci VIZION 4B PRO 100 W GW - Inverno 2024 | 2025",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7628,6 +7862,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/477750-scarponi-sci-tecnica-mach-boa-hv-110-gw.html",
       "name": "Scarponi sci MACH BOA HV 110 GW - Inverno 2024 | 2025",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7648,6 +7883,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/477751-scarponi-sci-tecnica-mach1-mv-130-td-gw.html",
       "name": "Scarponi sci MACH1 MV 130 TD GW - Inverno 2024 | 2025",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7668,6 +7904,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/477753-scarponi-sci-tecnica-mach1-mv-110-td-gw.html",
       "name": "Scarponi sci MACH1 MV 110 TD GW - Inverno 2024 | 2025",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7688,6 +7925,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/477754-scarponi-sci-tecnica-mach-sport-mv-90-gw.html",
       "name": "Scarponi sci MACH SPORT MV 90 GW - Inverno 2024 | 2025",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7708,6 +7946,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/477755-scarponi-sci-tecnica-mach1-hv-130-td-gw.html",
       "name": "Scarponi sci MACH1 HV 130 TD GW - Inverno 2024 | 2025",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7728,6 +7967,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/477757-scarponi-sci-tecnica-mach1-hv-110-td-gw.html",
       "name": "Scarponi MACH1 HV 110 TD GW",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7748,6 +7988,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/477760-scarponi-sci-tecnica-mach1-mv-105-w-td-gw.html",
       "name": "Scarponi sci donna MACH1 MV 105 TD GW WMN - Inverno 2024 | 2025",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7768,6 +8009,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/477761-scarponi-sci-tecnica-mach1-mv-95-w-td-gw.html",
       "name": "Scarponi sci donna MACH1 MV 95 TD GW WMNScarponi sci donna MACH1 MV 95 TD GW WMN",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7788,6 +8030,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/477762-scarponi-sci-tecnica-mach-sport-mv-85-w-gw.html",
       "name": "Scarponi sci donna MACH SPORT MV 85 GW WMN - Inverno 2024 | 2025",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7808,6 +8051,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/477763-scarponi-sci-tecnica-mach-sport-mv-75-w-gw.html",
       "name": "Scarponi sci donna MACH SPORT MV 75GW - Inverno 2024 | 2025",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7828,6 +8072,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/477765-scarponi-sci-tecnica-mach-sport-hv-75-w-gw.html",
       "name": "Scarponi sci donna MACH SPORT HV 75 GW WMN",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7848,6 +8093,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/478429-scarponi-sci-head-formula-100-mv.html",
       "name": "Scarpone Sci FORMULA 100 MV",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7868,6 +8114,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/478430-scarponi-sci-head-formula-85-donna.html",
       "name": "Scarpone Sci FORMULA 85 W MV Donna",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7888,6 +8135,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/478453-scarponi-sci-head-edge-105-w-hv-gw.html",
       "name": "Scarponi EDGE 105 W HV GW All Round Donna | 2027",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7908,6 +8156,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/478455-scarponi-sci-head-edge-85-w-hv.html",
       "name": "Scarponi Sci EDGE 85 W HV Donna - Inverno 2023 | 2024",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7928,6 +8177,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/478591-scarponi-sci-head-formula-120-lv-gw.html",
       "name": "Scarpone sci FORMULA 120 LV GW - 2026",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7948,6 +8198,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/478592-scarponi-sci-head-formula-120-mv-gw.html",
       "name": "Scarponi sci FORMULA 120 MV GW - Inverno 2024 | 2025",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7968,6 +8219,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/478617-scarponi-sci-lange-wc-rs-zj.html",
       "name": "Scarponi sci WORLD CUP RS ZJ+ - Inverno 2024 | 2025",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -7988,6 +8240,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/478618-scarponi-sci-lange-wc-rs-za.html",
       "name": "Scarponi sci WORLD CUP RS ZA+ - Inverno 2024 | 2025",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8008,6 +8261,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/478619-scarponi-sci-lange-wc-rs-zsoft.html",
       "name": "Scarponi sci WORLD CUP RS ZSOFT+ - Inverno 2024 | 2025",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8028,6 +8282,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/478769-scarponi-sci-rossignol-hero-wc-110-sc.html",
       "name": "Scarponi sci HERO WORLD CUP 110 SC - METEOR - Inverno 2024 | 2025",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8048,6 +8303,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/478770-scarponi-sci-rossignol-hero-wc-90-sc.html",
       "name": "Scarponi sci HERO WORLD CUP 90 SC - METEOR - Inverno 2024 | 2025",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8068,6 +8324,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/478771-scarponi-sci-rossignol-hero-wc-70-sc.html",
       "name": "Scarponi sci HERO WORLD CUP 70 SC - METEOR - Inverno 2024 | 2025",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8088,6 +8345,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/478774-scarponi-sci-rossignol-hero-wc-z-soft.html",
       "name": "Scarponi sci HERO WORLD CUP Z SOFT+ - Inverno 2024 | 2025",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8108,6 +8366,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/479528-scarponi-sci-atomic-hawx-prime-120-s-boa-gw-red.html",
       "name": "Scarponi sci HAWX PRIME 120 S BOA GW - Inverno 2024 | 2025",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8128,6 +8387,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/479632-scarponi-sci-lange-rs-130-mv.html",
       "name": "Scarponi sci RS 130 MV_VIBRANT BLUE - Inverno 2024 | 2025",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8148,6 +8408,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/479633-scarponi-sci-lange-rs-110-mv.html",
       "name": "Scarponi sci RS 110 MV_VIBRANT BLUE - Inverno 2024 | 2025",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8168,6 +8429,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/479646-scarponi-sci-lange-rsj-60-rtl.html",
       "name": "Scarponi sci RSJ 60 RTL _VIBRANT BLUE",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8188,6 +8450,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/479647-scarponi-sci-lange-rsj-50-rtl.html",
       "name": "Scarponi sci RSJ 50 RTL_VIBRANT BLUE",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8208,6 +8471,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/480351-scarponi-sci-rossignol-hi-sped-pro-110-mv-gw.html",
       "name": "Scarponi sci HI-SPEED PRO 110 MV GW - Inverno 2024 | 2025",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8228,6 +8492,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/480353-scarponi-sci-rossignol-pure-pro-80.html",
       "name": "Scarponi sci PURE PRO 80 - METAL BLACK - Inverno 2024 | 2025",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8248,6 +8513,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/480354-scarponi-sci-rossignol-hero-j4.html",
       "name": "Scarponi da sci bambino HERO J4 - METEOR GREY - Inverno 2024 | 2025",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8268,6 +8534,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/480358-scarponi-sci-rossignol-pure-comfort-60.html",
       "name": "Scarponi sci PURE COMFORT 60 -WHITE GREY - Inverno 2024 | 2025",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8288,6 +8555,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/480973-scarponi-sci-rossignol-hi-speed-100-hv.html",
       "name": "Scarponi sci HI-SPEED 100 HV - MOON GREY - Inverno 2024 | 2025",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8308,6 +8576,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/483827-scarponi-sci-rossignol-hero-wc-140-lv.html",
       "name": "Scarponi sci HERO WORLD CUP 140 LV - Inverno 2024 | 2025",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8328,6 +8597,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/483828-scarponi-sci-rossignol-hi-speed-elite-120-lv-gw.html",
       "name": "Scarponi sci HI-SPEED ELITE120 LV GW - Inverno 2024 | 2025",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8348,6 +8618,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/483829-scarponi-sci-rossignol-pure-comfort-60.html",
       "name": "Scarponi sci PURE COMFORT 60-BLACK - Inverno 2024 | 2025",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8368,6 +8639,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/471-Freestyle-freeride/484867-scarponi-sci-dalbello-cabrio-mv-120-if.html",
       "name": "Scarponi sci CABRIO MV 120 IF - Inverno 2024 | 2025",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8388,6 +8660,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/484916-scarponi-sci-nordica-promachine-130-gw.html",
       "name": "Scarponi sci PRO MACHINE 130 (GW) - Inverno 2024 | 2025",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8408,6 +8681,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/484920-scarponi-sci-nordica-hf-75-w.html",
       "name": "HF 75 W Sci Alpino All Mountain Donna",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8428,6 +8702,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/484924-scarponi-sci-nordica-speedmachine-3-110-boa-gw.html",
       "name": "Scarponi sci SPEEDMACHINE 3 BOA 110 (GW) - Inverno 2024 | 2025",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8448,6 +8723,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/484925-scarponi-sci-nordica-speedmachine-3-95-w-boa-gw.html",
       "name": "Scarponi sci donna SPEEDMACHINE 3 BOA 95 W (GW) - Inverno 2024 | 2025",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8468,6 +8744,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/485097-scarponi-sci-tecnica-mach-sport-hv-100-gw.html",
       "name": "Scarponi sci MACH SPORT HV 100 GW - Inverno 2024 | 2025",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8488,6 +8765,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/485154-scarponi-sci-tecnica-mach-sport-mv-100-gw.html",
       "name": "Scarponi sci MACH SPORT MV 100 GW - Inverno 2025 | 2026",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8508,6 +8786,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/471-Freestyle-freeride/485164-scarponi-sci-k2-recon-120-boa.html",
       "name": "Scarponi Sci RECON 120 BOA - Inverno 2024 | 2025",
       "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8528,6 +8807,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/485593-scarponi-sci-lange-rs-130-lv.html",
       "name": "Scarponi sci RS 130 LV_VIBRANT BLUE - Inverno 2024 | 2025",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8548,6 +8828,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/486909-scarponi-sci-dalbello-cxr-10.html",
       "name": "Scarponi da Sci CXR 1.0 Junior",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8568,6 +8849,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/487065-scarponi-sci-head-kaliber-130-mv-gw-boa2.html",
       "name": "Scarponi sci KALIBER 130 MV GW BOA2",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8588,6 +8870,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/487503-scarponi-sci-nordica-speedmachine-3-130-boa-dd-gw.html",
       "name": "Scarponi SPEEDMACHINE 3 130 BOA DD (GW)",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8608,6 +8891,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/487504-scarponi-sci-nordica-speedmachine-3-boa-cuff-130-s-gw.html",
       "name": "SPEEDMACHINE 3 130S BOA C.(GW)",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8628,6 +8912,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/487581-scarponi-sci-atomic-redster-tx-130.html",
       "name": "Scarponi sci REDSTER TX 130 - 2026",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8648,6 +8933,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/487582-scarponi-sci-atomic-hawx-ultra-130-s-boa.html",
       "name": "Scarpone sci HAWX ULTRA 130 S BOA - 2026",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8668,6 +8954,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/487583-scarponi-sci-atomic-hawx-prime-130-s-boa.html",
       "name": "Scarponi HAWX PRIME 130 S BOA",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8688,6 +8975,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/490376-scarponi-sci-head-raptor-wcr-130s-pv.html",
       "name": "Scarponi RAPTOR WCR 130S PV",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8708,6 +8996,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/490402-scarponi-sci-lange-rs-90-sc.html",
       "name": "Scarponi sci RS 90 SC_VIBRANT BLUE",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8728,6 +9017,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/490403-scarponi-sci-lange-rs-70-sc.html",
       "name": "Scarponi sci RS 70 SC_VIBRANT BLUE",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8748,6 +9038,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/490445-scarponi-sci-atomic-redster.html",
       "name": "Scarponi Sci ATOMIC REDSTERSTR STR F4 Racing | 2027",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8768,6 +9059,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/491100-scarponi-sci-head-raptor-wcr-6.html",
       "name": "Scarponi RAPTOR WCR 6 SC RV",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8788,6 +9080,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/491101-scarponi-sci-head-raptor-wr-140s.html",
       "name": "Scarponi RAPTOR WCR 140S PV",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8807,7 +9100,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/491103-scarponi-sci-raptor-wcr-115-wcr-115-w-pv.html",
       "name": "Scarpone RAPTOR WCR 115 W PV - 2026",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8828,6 +9122,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/491104-scarponi-sci-head-raptor-wcr-95-w-pv.html",
       "name": "Scarponi da Sci RAPTOR WCR 95 WPV Racing Donna | 2027",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8848,6 +9143,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/491107-scarponi-sci-head-kaliber-105-w-mv-gw-boa2.html",
       "name": "Scarponi KALIBER 105 W MV GW BOA2 donna",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8868,6 +9164,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/491108-scarponi-sci-head-kaliber-110-mv-gw-boa2.html",
       "name": "Scarponi KALIBER 110 MV GW BOA2",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8888,6 +9185,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/491116-scarponi-sci-head-raptor-wcr-90-junior.html",
       "name": "Scarpone sci RAPTOR WCR 90 PV - 2026",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8908,6 +9206,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/491117-scarponi-sci-head-raptor-70-jr.html",
       "name": "Scarponi RAPTOR 70 Junior",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8928,6 +9227,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/491118-scarponi-sci-head-raptor-60-jr.html",
       "name": "Scarponi RAPTOR 60",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8948,6 +9248,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/491119-scarponi-sci-head-raptor-40-junior.html",
       "name": "Scarponi da Sci Head Raptor 40 Junior",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8968,6 +9269,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/491665-scarponi-sci-dalbello-drs-110.html",
       "name": "Scarponi DRS 110 DEEP",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -8988,6 +9290,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/491667-scarponi-sci-dalbello-veloce-space-130-dual.html",
       "name": "Scarponi VELOCE SPACE 130 DUAL",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9008,6 +9311,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/491668-scarponi-sci-dalbello-veloce-space-105-w-dual.html",
       "name": "Scarponi VELOCE SPACE 105 W DUAL - Donna",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9028,6 +9332,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/491669-scarponi-sci-dalbello-veloce-space-95-w.html",
       "name": "Scarponi VELOCE SPACE 95 W - Donna",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9048,6 +9353,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/491671-scarponi-sci-dalbello-veloce-space-110.html",
       "name": "Scarponi VELOCE SPACE 110",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9068,6 +9374,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/491673-scarponi-sci-dalbello-veloce-max-75.html",
       "name": "Scarponi VELOCE MAX 75",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9088,6 +9395,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/491674-scarponi-sci-dalbello-veloce-max-65-w.html",
       "name": "Scarponi VELOCE MAX 65 W - Donna",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9108,6 +9416,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/492178-scarponi-sci-tecnica-mach-boa-mv-85-w-gw.html",
       "name": "Scarpone sci MACH BOA MV 85 W - 2026",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9128,6 +9437,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/492194-scarponi-sci-tecnica-mach1-lv-130-td2-gw.html",
       "name": "Scarponi MACH1 LV 130 TD2",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9148,6 +9458,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/492195-scarponi-sci-tecnica-mach-boa-mv-120-gw.html",
       "name": "Scarponi MACH BOA MV 120",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9168,6 +9479,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/492196-scarponi-sci-tecnica-mach-boa-mv-110-gw.html",
       "name": "Scarponi MACH BOA MV 110",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9188,6 +9500,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/492206-scarponi-sci-tecnica-mach1-lv-115-w-td2-gw.html",
       "name": "Scarponi MACH1 LV 115 W TD2 GW - Donna",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9208,6 +9521,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/492207-scarponi-sci-tecnica-mach-boa-mv-95-w-gw.html",
       "name": "Scarponi MACH BOA MV 95 W GW - Donna",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9228,6 +9542,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/492322-scarponi-sci-nordica-the-cruise-75-w.html",
       "name": "Scarponi THE CRUISE 75 W",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9248,6 +9563,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/492323-scarponi-sci-nordica-dobermann-70.html",
       "name": "Scarponi DOBERMANN 70",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9268,6 +9584,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/492325-scarponi-sci-nordica-pro-machine-115-w-gw.html",
       "name": "Scarponi PRO MACHINE 115 W (GW)",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9288,6 +9605,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/492327-scarponi-sci-nordica-sportmachine-3-100-boa-gw.html",
       "name": "Scarponi SPORTMACHINE 3 100 BOA (GW)",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9308,6 +9626,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/492328-scarponi-sci-nordica-sportmachine-3-110-gw.html",
       "name": "Scarponi SPORTMACHINE 3 110 (GW)",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9328,6 +9647,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/492329-scarponi-sci-nordica-sportmachine-3-100-gw.html",
       "name": "SPORTMACHINE 3 100 (GW)",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9348,6 +9668,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/492330-scarponi-sci-nordica-sportmachine-3-75-w.html",
       "name": "Scarponi SPORTMACHINE 3 75 W",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9367,7 +9688,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/492355-drs-wc-xs-j.html",
       "name": "Scarpone Sci DRS WC XS Junior Race | 2027",
-      "brand": "Non classificato",
+      "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9388,6 +9710,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/492501-scarpone-sci-fischer-rc4-carbon-pro-lv-boa.html",
       "name": "Scarponi da Sci RC4 CARBON PRO LV ZF BOA",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9408,6 +9731,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/492502-scarponi-sci-fischer-rc4-130-mv-boa.html",
       "name": "RC4 130 MV BOA",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9428,6 +9752,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/492503-scarponi-sci-fischer-rc4-110-mv-boa.html",
       "name": "Scarponi da Sci RC4 110 MV BOA",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9448,6 +9773,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/492594-scarponi-sci-head-edge-120-hv-gw.html",
       "name": "Scarponi EDGE 120 HV GW BOA",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9468,6 +9794,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/492595-scarponi-sci-head-edge-105-w.html",
       "name": "Scarponi EDGE 105 W HV GW BOA All Mountain Donna | 2027",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9488,6 +9815,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/492596-scarponi-sci-head-edge-110.html",
       "name": "Scarponi EDGE 110 HV GW All Mountain BOA | 2027",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9508,6 +9836,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/492597-scarponi-sci-head-edge-95-w-hv-gw.html",
       "name": "Scarponi EDGE 95 W HV GW BOA - Donna",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9528,6 +9857,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/492598-scarponi-sci-head-edge-100-hv.html",
       "name": "Scarponi EDGE 100 HV BOA",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9548,6 +9878,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/492599-scarponi-sci-head-edge-85-w-hv.html",
       "name": "Scarpone sci EDGE 85 W HV BOA - 2026",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9568,6 +9899,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/492600-scarponi-sci-head-edge-65-w.html",
       "name": "Scarponi Sci EDGE 65 W HV All Mountain | 2027",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9588,6 +9920,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/471-Freestyle-freeride/492717-scarponi-sci-k2-recon-110-boa.html",
       "name": "Scarpone RECON 110 BOA",
       "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9604,10 +9937,11 @@ window.SKI_DATA = {
       "id": "fb360e3454ba63f376c8",
       "store": "Bottero Ski",
       "kind": "Scarponi",
-      "segment": "Alpinismo",
+      "segment": "Alpino",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/492718-mindbender-130-boa.html",
       "name": "Scarponi da Sci Alpinismo MINDBENDER 130 BOA Freeride",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9628,6 +9962,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/493035-scarponi-sci-head-raptor-wcr-4-rv.html",
       "name": "Scarpone sci RAPTOR WCR 4 RV",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9648,6 +9983,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/493036-scarponi-sci-head-raptor-wcr-5-sc-rv.html",
       "name": "Scarponi RAPTOR WCR 5 SC RV",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9667,7 +10003,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/493037-raptor-wcr-90-pv.html",
       "name": "Scarponi RAPTOR WCR 70 PV Racing Junior",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9688,6 +10025,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/493526-scarponi-sci-atomic-redster-str-3.html",
       "name": "Scarpone Sci REDSTER STR 3 Racing LW 110 | 2027",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9708,6 +10046,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/493527-scarponi-sci-atomic-redster-str-2-lc.html",
       "name": "Scarpone Sci Junior REDSTER STR 2 LC | 2027",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9728,6 +10067,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/493751-scarponi-sci-atomic-hawx-prime-110-s-boa.html",
       "name": "Scarpone sci HAWX PRIME 110 S BOA - 2026",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9748,6 +10088,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/493752-scarponi-sci-atomic-hawx-prime-90.html",
       "name": "Scarpone sci HAWX PRIME 90 - 2026",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9768,6 +10109,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/493753-scarponi-sci-atomic-hawx-prime-95-boa-w.html",
       "name": "Scarpone sci HAWX PRIME 95 BOA W - 2026",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9788,6 +10130,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/493754-scarponi-sci-atomic-hawx-magna-130-s.html",
       "name": "Scarpone sci HAWX MAGNA 130 S - 2026",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9808,6 +10151,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/493756-scarponi-sci-atomic-hawx-prime-75-w.html",
       "name": "Scarpone sci HAWX PRIME 75 W - 2026",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9828,6 +10172,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/494572-scarponi-sci-lange-shadow-130-hv-gw.html",
       "name": "Scarponi sci SHADOW 130 HV GW",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9848,6 +10193,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/494573-scarponi-sci-lange-shadow-130-mv-gw.html",
       "name": "Scarponi sci SHADOW 130 MV GW",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9868,6 +10214,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/494574-scarponi-sci-lange-shadow-120-mv-gw.html",
       "name": "Scarponi sci SHADOW 120 MV GW",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9888,6 +10235,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/494578-scarpone-da-sci-lange-shadow-rtl-mv-gw.html",
       "name": "Scarponi sci SHADOW RTL MV GW",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9908,6 +10256,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/494579-scarponi-sci-lange-concept-12-gw-boa.html",
       "name": "Scarponi sci CONCEPT 12 GW_BOA",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9928,6 +10277,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/494581-scarponi-sci-lange-concept-rtl-gw-boa.html",
       "name": "Scarponi sci CONCEPT RTL GW_BOA",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9948,6 +10298,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/494582-scarponi-sci-lange-concept-w-rtl-gw-boa.html",
       "name": "Scarponi sci CONCEPT W RTL GW_BOA - Donna",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9968,6 +10319,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/494772-scarponi-sci-rossignol-hero-world-cup-zb.html",
       "name": "Scarponi sci HERO WORLD CUP ZB - M.GREY - Inverno 2024 | 2025",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -9988,6 +10340,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/494773-scarponi-sci-rossignol-alltrack-110-hv-boa-gw.html",
       "name": "Scarponi sci ALLTRACK 110 HV BOA GW - STEEL",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10008,6 +10361,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/494776-scarponi-sci-rossignol-speed-120-hv-gw.html",
       "name": "Scarponi sci SPEED 120 HV+ GW- BLACK",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10024,10 +10378,11 @@ window.SKI_DATA = {
       "id": "8919a98a4bd8d31eaf5f",
       "store": "Bottero Ski",
       "kind": "Scarponi",
-      "segment": "Alpinismo",
+      "segment": "Alpino",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/495038-scarpone-sci-alpinismo-scarpa-4-quattro-gt-w.html",
       "name": "Scarponi 4-QUATTRO GT WOMAN Sci Alpinismo Donna",
       "brand": "SCARPA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10048,6 +10403,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/495907-scarponi-sci-van-deer-pro-130.html",
       "name": "Scarponi VDRBS PRO 130",
       "brand": "VAN DEER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10068,6 +10424,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/496111-scarponi-sci-nordica-hf-85-donna-gw.html",
       "name": "Scarponi HF 85 W (GW) Donna",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10088,6 +10445,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/496112-scarponi-sci-nordica-hf-100.html",
       "name": "Scarponi HF 100 Sci Alpino All Mountain",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10108,6 +10466,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/496248-scarponi-sci-nordica-hf-s-110-gw.html",
       "name": "Scarponi HF S 110 (GW)",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10128,6 +10487,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/496308-scarponi-sci-nordica-hf-110.html",
       "name": "Scarponi da Sci HF 110 All Mountain",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10148,6 +10508,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/496504-scarponi-sci-nordica-pro.html",
       "name": "Scarponi PRO MACHINE 3 130 (GW) Sci Alpino | 2027",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10168,6 +10529,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/496693-scarponi-sci-nordica-pro.html",
       "name": "Scarponi da Sci PRO MACHINE 3 130 S (GW) Racing | 2027",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10188,6 +10550,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/496694-scarponi-sci-nordica-pro.html",
       "name": "Scarponi da Sci PROMACHINE 3 115 W S (GW) Sci All Mountain Donna | 2027",
       "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10208,6 +10571,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/496786-scarponi-sci-head-j1.html",
       "name": "Scarponi da Sci Bambino Head J1 HV",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10228,6 +10592,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/496804-scarponi-sci-atomic-hawx-prime.html",
       "name": "Scarponi Sci ATOMIC HAWX PRIME 130 S BOA All Mountain | 2027",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10248,6 +10613,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/496815-scarponi-sci-head-formula-rs.html",
       "name": "Scarponi da Sci FORMULA RS 105 W GW All Round Donna",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10268,6 +10634,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/496874-scarponi-sci-head-kaliber-pro.html",
       "name": "KALIBER PRO 130 LV GW BOA2",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10288,6 +10655,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/496876-scarponi-sci-head-kaliber-pro.html",
       "name": "KALIBER PRO 130 LV GW BOA",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10307,7 +10675,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/507406-mach1-mv-95-w.html",
       "name": "Scarponi MACH1 MV 95 W TD2 Sci Alpino All Round Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10327,7 +10696,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/507407-mach-boa-hv-75-w-rt-gw.html",
       "name": "Scarponi MACH BOA HV 75 W RT GW Sci Alpino Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10347,7 +10717,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/507408-mach-boa-mv-110.html",
       "name": "Scarponi MACH BOA MV 110 GW Sci Alpino All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10367,7 +10738,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/507409-mach-sport-mv-100.html",
       "name": "Scarponi MACH SPORT MV 100 GW Sci Alpino All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10387,7 +10759,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/507413-mach-sport-mv-85-w.html",
       "name": "MACH SPORT MV 85 W GW Sci Alpino All Round Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10407,7 +10780,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/507416-mach-boa-mv-120.html",
       "name": "Scarponi MACH BOA MV 120 GW Sci Alpino All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10427,7 +10801,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/507418-mach1-mv-120.html",
       "name": "Scarponi MACH1 MV 120 TD2 GW Sci Alpino All mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10447,7 +10822,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/507419-mach-sport-mv-75-w.html",
       "name": "Scarponi MACH SPORT MV 75 W Sci Alpino All Round Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10467,7 +10843,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/507422-mach-sport-mv-90.html",
       "name": "Scarponi MACH SPORT MV 90 GW Sci Alpino All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10487,7 +10864,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/507432-mach-boa-hv-110.html",
       "name": "Scarponi MACH BOA HV 110 GW Sci Alpino All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10507,7 +10885,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/507433-mach-boa-mv-120-dual.html",
       "name": "Scarponi MACH BOA MV 120 DUAL GW Sci Alpino All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10527,7 +10906,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/507435-mach-boa-hv-95-w.html",
       "name": "Scarponi MACH BOA HV 95 W GW Sci Alpino All Mountain Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10547,7 +10927,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/507436-mach-boa-mv-85-w.html",
       "name": "Scarponi MACH BOA MV 85 W Sci Alpino All Mountain Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10567,7 +10948,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/507475-firebird-r-130.html",
       "name": "Scarponi FIREBIRD R 130 Sci Alpino Race | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10587,7 +10969,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/507477-mach-sport-hv-90.html",
       "name": "Scarponi MACH SPORT HV 90 GW Sci Alpino All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10607,7 +10990,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/507479-mach1-mv-110.html",
       "name": "MACH1 MV 110 Sci Alpino All mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10627,7 +11011,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/507482-mach-sport-hv-85-w.html",
       "name": "Scarponi MACH SPORT HV 85 W GW Sci Alpinismo All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10647,7 +11032,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/507483-mach1-hv-130-td.html",
       "name": "Scarponi MACH1 HV 130 TD Sci Alpino All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10664,10 +11050,11 @@ window.SKI_DATA = {
       "id": "2b021ed189960d360600",
       "store": "Bottero Ski",
       "kind": "Scarponi",
-      "segment": "Alpinismo",
+      "segment": "Alpino",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/507486-zero-g-peak.html",
       "name": "Scarponi ZERO G PEAK Sci Alpinismo | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10687,7 +11074,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/507487-mach-boa-mv-105-w.html",
       "name": "Scarponi MACH BOA MV 105 W Sci Alpino All Mountain Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10707,7 +11095,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/507496-mach-boa-mv-95-w.html",
       "name": "Scarponi MACH BOA MV 95 W GW Sci Alpino All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10727,7 +11116,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/507499-mach1-hv-95-w.html",
       "name": "Scarponi MACH1 HV 95 W TD Sci Alpino All Mountain Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10747,7 +11137,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/507500-mach1-mv-115-w.html",
       "name": "Scarponi MACH1 MV 115 W Sci Alpino All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10767,7 +11158,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/522921-x-tour-ultra.html",
       "name": "X-TOUR ULTRA",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10787,7 +11179,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/524801-bfc-90.html",
       "name": "Scarponi Sci BFC 90 | 2024",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10807,7 +11200,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/883-outlet-days-rossignol/530729-alltrack-el-130lt-lv-gw.html",
       "name": "Scarponi scialpinismo ALLTRACK EL 130LT LV GW-M GREY - Inverno 2024 | 2025",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -10821,193 +11215,14 @@ window.SKI_DATA = {
       "image": "images/14f8884d8e12486d52f4.webp"
     },
     {
-      "id": "1153f7709b21d37f5401",
-      "store": "Bottero Ski",
-      "kind": "Scarponi",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531054-x-ium-carbon-premium-ska.html",
-      "name": "X-IUM CARBON PREMIUM+ SKATE",
-      "brand": "Non classificato",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 455.0,
-          "list_price": 700.0
-        }
-      ],
-      "last_seen": "2026-12-02",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/109774-home_default/531054-x-ium-carbon-premium-ska.jpg",
-      "image": "images/1153f7709b21d37f5401.webp"
-    },
-    {
-      "id": "787a171a79a3f99baa96",
-      "store": "Bottero Ski",
-      "kind": "Scarponi",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531055-x-ium-carbon-premium-sc.html",
-      "name": "X-IUM CARBON PREMIUM+ SC",
-      "brand": "Non classificato",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 455.0,
-          "list_price": 700.0
-        }
-      ],
-      "last_seen": "2026-12-02",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/111046-home_default/531055-x-ium-carbon-premium-sc.jpg",
-      "image": "images/787a171a79a3f99baa96.webp"
-    },
-    {
-      "id": "4394e11ea7e684c6802d",
-      "store": "Bottero Ski",
-      "kind": "Scarponi",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531056-x-ium-carbon-premium-clas.html",
-      "name": "X-IUM CARBON PREMIUM CLASSIC",
-      "brand": "Non classificato",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 239.0,
-          "list_price": 370.0
-        }
-      ],
-      "last_seen": "2026-12-02",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/111600-home_default/531056-x-ium-carbon-premium-clas.jpg",
-      "image": "images/4394e11ea7e684c6802d.webp"
-    },
-    {
-      "id": "59777b724ad569a49c37",
-      "store": "Bottero Ski",
-      "kind": "Scarponi",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531057-x-ium-wcs-classic.html",
-      "name": "X-IUM WCS CLASSIC",
-      "brand": "Non classificato",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 195.0,
-          "list_price": 300.0
-        }
-      ],
-      "last_seen": "2026-12-02",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/110183-home_default/531057-x-ium-wcs-classic.jpg",
-      "image": "images/59777b724ad569a49c37.webp"
-    },
-    {
-      "id": "d3410c04447da6d11cca",
-      "store": "Bottero Ski",
-      "kind": "Scarponi",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/531058-x-ium-wcs-classic-fw.html",
-      "name": "X-IUM WCS CLASSIC FW",
-      "brand": "Non classificato",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 195.0,
-          "list_price": 300.0
-        }
-      ],
-      "last_seen": "2026-12-02",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/109853-home_default/531058-x-ium-wcs-classic-fw.jpg",
-      "image": "images/d3410c04447da6d11cca.webp"
-    },
-    {
-      "id": "1fe123d6aff0a9216b20",
-      "store": "Bottero Ski",
-      "kind": "Scarponi",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531059-x-ium-carbon-premium-cla.html",
-      "name": "X-IUM CARBON PREMIUM+ CLASSIC",
-      "brand": "Non classificato",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 309.0,
-          "list_price": 480.0
-        }
-      ],
-      "last_seen": "2026-12-02",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/111618-home_default/531059-x-ium-carbon-premium-cla.jpg",
-      "image": "images/1fe123d6aff0a9216b20.webp"
-    },
-    {
-      "id": "c033f2794eb87d9a5b04",
-      "store": "Bottero Ski",
-      "kind": "Scarponi",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531060-x-ium-carbon-premium-skat.html",
-      "name": "X-IUM CARBON PREMIUM SKATE",
-      "brand": "Non classificato",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 383.0,
-          "list_price": 590.0
-        }
-      ],
-      "last_seen": "2026-12-02",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/109765-home_default/531060-x-ium-carbon-premium-skat.jpg",
-      "image": "images/c033f2794eb87d9a5b04.webp"
-    },
-    {
-      "id": "eb38db6e8f823fddcf8e",
-      "store": "Bottero Ski",
-      "kind": "Scarponi",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531061-x-ium-wcs-skate.html",
-      "name": "X-IUM WCS SKATE",
-      "brand": "Non classificato",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 259.0,
-          "list_price": 400.0
-        }
-      ],
-      "last_seen": "2026-12-02",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/110276-home_default/531061-x-ium-wcs-skate.jpg",
-      "image": "images/eb38db6e8f823fddcf8e.webp"
-    },
-    {
-      "id": "3466c45514eca03d5ebd",
-      "store": "Bottero Ski",
-      "kind": "Scarponi",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/531062-x-ium-wcs-skate-fw.html",
-      "name": "X-IUM WCS SKATE FW",
-      "brand": "Non classificato",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 259.0,
-          "list_price": 400.0
-        }
-      ],
-      "last_seen": "2026-12-02",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/111585-home_default/531062-x-ium-wcs-skate-fw.jpg",
-      "image": "images/3466c45514eca03d5ebd.webp"
-    },
-    {
       "id": "c41d8d545b922e2b49fe",
       "store": "Bottero Ski",
       "kind": "Scarponi",
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531063-xc-3.html",
       "name": "Colore Unico",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11027,7 +11242,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531064-xc-2.html",
       "name": "Colore Unico",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11047,7 +11263,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531065-x-1.html",
       "name": "Colore Unico",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11067,7 +11284,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531066-x-r.html",
       "name": "Colore Unico",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11087,7 +11305,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531067-xc-1-ultra.html",
       "name": "Colore Unico",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11107,7 +11326,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531068-x-5-ot.html",
       "name": "Colore Unico",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11127,7 +11347,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531069-xc-5.html",
       "name": "Colore Unico",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11147,7 +11368,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/531070-x-5-ot-fw.html",
       "name": "Colore Unico",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11167,7 +11389,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531072-xp-12.html",
       "name": "Colore Unico",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11187,7 +11410,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531073-bc-x10.html",
       "name": "Colore Unico",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11207,7 +11431,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531074-bc-x5.html",
       "name": "Colore Unico",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11227,7 +11452,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531075-bc-x6.html",
       "name": "Colore Unico",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11247,7 +11473,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/531076-bc-6-fw.html",
       "name": "Colore Unico",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11267,7 +11494,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/531078-bc-5-fw.html",
       "name": "Colore Unico",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11287,7 +11515,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/531079-xc-5-fw.html",
       "name": "XC 5 FW - Donna",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11307,7 +11536,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/531080-x-1-fw.html",
       "name": "X-1 FW - Donna",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11327,7 +11557,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/531081-xc-1-ultra-fw.html",
       "name": "XC 1 ULTRA FW",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11347,7 +11578,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/531082-xc-2-fw.html",
       "name": "Colore Unico",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11367,7 +11599,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/531083-xc-3-fw.html",
       "name": "Colore Unico",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11381,53 +11614,14 @@ window.SKI_DATA = {
       "image": "images/615863709ee2561da6ad.webp"
     },
     {
-      "id": "341618e788434ee81609",
-      "store": "Bottero Ski",
-      "kind": "Scarponi",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/531084-x-ium-junior-cl.html",
-      "name": "X-IUM JUNIOR CL",
-      "brand": "Non classificato",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 79.0,
-          "list_price": 125.0
-        }
-      ],
-      "last_seen": "2026-12-02",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/109967-home_default/531084-x-ium-junior-cl.jpg",
-      "image": "images/341618e788434ee81609.webp"
-    },
-    {
-      "id": "bdf7313389b578c4ad78",
-      "store": "Bottero Ski",
-      "kind": "Scarponi",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/531085-x-ium-junior-sc.html",
-      "name": "X-IUM JUNIOR SC",
-      "brand": "Non classificato",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 97.0,
-          "list_price": 150.0
-        }
-      ],
-      "last_seen": "2026-12-02",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/111472-home_default/531085-x-ium-junior-sc.jpg",
-      "image": "images/bdf7313389b578c4ad78.webp"
-    },
-    {
       "id": "4f38f3ea9cc60e50c596",
       "store": "Bottero Ski",
       "kind": "Scarponi",
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/531087-x1-jr.html",
       "name": "Colore Unico",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11447,7 +11641,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/533753-speedmachine-3-85-w-gw.html",
       "name": "Scarponi sci donna SPEEDMACHINE 3 85 W (GW)",
-      "brand": "Non classificato",
+      "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11467,7 +11662,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/534293-s-pro-hv-130-gw.html",
       "name": "Scarponi da Sci All Round S/PRO HV 130 GW",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11487,7 +11683,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/547799-concept-11-gw.html",
       "name": "Scarponi sci CONCEPT 11 GW BOA All Mountain",
-      "brand": "Non classificato",
+      "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11507,7 +11704,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/547808-concept-95-w-gw.html",
       "name": "Scarponi sci CONCEPT 9.5 W GW BOA All Mountain Donna",
-      "brand": "Non classificato",
+      "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11527,7 +11725,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/548085-evo-rental.html",
       "name": "Scarponi da Sci EVO RENTAL GW All Mountain",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11547,7 +11746,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/548089-flash-rental.html",
       "name": "Scarponi sci FLASH RENTAL - BLACK",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11567,7 +11767,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/550835-ar-one-90-mv.html",
       "name": "AR ONE 90 MV",
-      "brand": "Non classificato",
+      "brand": "ARMADA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11587,7 +11788,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/552557-speedmachine-3-100-r-gw.html",
       "name": "Scarponi da Sci SPEEDMACHINE 3 100 R (GW) Sci All round",
-      "brand": "Non classificato",
+      "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11607,7 +11809,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/553083-pro-machine-3-115-w-gw.html",
       "name": "Scarponi da Sci PRO MACHINE 3 115 W (GW) | 2027",
-      "brand": "Non classificato",
+      "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11627,7 +11830,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/553135-s-pro-delta-90-w.html",
       "name": "Scarponi S/PRO DELTA 90 W Donna",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11647,7 +11851,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/471-Freestyle-freeride/555066-ar-one-120-mv.html",
       "name": "Scarponi da Sci AR ONE 120 MV Sci Alpino Freeride",
-      "brand": "Non classificato",
+      "brand": "ARMADA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11664,10 +11869,11 @@ window.SKI_DATA = {
       "id": "4db6b7745c6b8e1ad7b9",
       "store": "Bottero Ski",
       "kind": "Scarponi",
-      "segment": "Alpinismo",
+      "segment": "Alpino",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/557845-zero-g-peak-w.html",
       "name": "Scarponi ZERO G PEAK W Sci Alpinismo Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11687,7 +11893,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/568070-cx-20-cabrio-gw-jr.html",
       "name": "Scarponi CX 2.0 CABRIO GW JR Sci Alpino Junior | 2025",
-      "brand": "Non classificato",
+      "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11707,7 +11914,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/568071-drs-wc-ss.html",
       "name": "Scarponi DRS WC SS Sci Alpino Racing | 2026",
-      "brand": "Non classificato",
+      "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11727,7 +11935,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/568072-drs-wc-xs.html",
       "name": "Scarponi DRS WC XS Sci Alpino Racing | 2026",
-      "brand": "Non classificato",
+      "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11747,7 +11956,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/568076-veloce-120-mv.html",
       "name": "Scarponi VELOCE 120 MV Sci Alpino All Round Top Level | 2027",
-      "brand": "Non classificato",
+      "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11767,7 +11977,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/568077-veloce-95-mv-w.html",
       "name": "Scarponi VELOCE 95 MV W Sci Alpino All Round Top Level Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11787,7 +11998,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/568078-veloce-space-105-w.html",
       "name": "Scarponi VELOCE SPACE 105 W Sci Alpino All Mountain Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11807,7 +12019,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/568079-cabrio-mv-120.html",
       "name": "Scarponi CABRIO MV 120 Sci Alpino All Mountain ! 2027",
-      "brand": "Non classificato",
+      "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11827,7 +12040,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/471-Freestyle-freeride/568080-cabrio-lv-free-pro.html",
       "name": "Scarponi CABRIO LV FREE PRO Sci Alpino FreeRide | 2027",
-      "brand": "Non classificato",
+      "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11847,7 +12061,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/471-Freestyle-freeride/568081-il-moro-jakk-if.html",
       "name": "Scarponi IL MORO JAKK IF Sci Alpino Freestyle | 2027",
-      "brand": "Non classificato",
+      "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11867,7 +12082,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/568122-veloce-130-mv.html",
       "name": "Scarponi VELOCE 130 MV Sci Alpino | 2027",
-      "brand": "Non classificato",
+      "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11887,7 +12103,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/568123-veloce-110-mv.html",
       "name": "Scarponi VELOCE 110 MV Sci Alpino All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11907,7 +12124,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/568124-veloce-100-mv.html",
       "name": "Scarponi VELOCE 100 MV Sci Alpino All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11927,7 +12145,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/568125-veloce-90-mv.html",
       "name": "Scarponi VELOCE 90 MV Sci Alpino All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11947,7 +12166,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/568126-veloce-105-mv-w.html",
       "name": "Scarponi VELOCE 105 MV W Sci Alpino All Mountain Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11967,7 +12187,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/568127-veloce-75-mv-w.html",
       "name": "Scarponi VELOCE 75 MV W Sci Alpino All Mountain Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -11987,7 +12208,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/568659-kaliber-120-mv-gw-boa.html",
       "name": "Scarponi da Sci KALIBER 120 MV GW BOA | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12007,7 +12229,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/568660-kaliber-120-mv-gw-boa.html",
       "name": "Scarponi di Sci KALIBER 120 MV GW BOA | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12027,7 +12250,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/568661-kaliber-95-w-mv-gw-boa.html",
       "name": "Scarponi da Sci KALIBER 95 W MV GW BOA Donna | 2026",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12047,7 +12271,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/568740-kaliber-110-mv-gw-boa2.html",
       "name": "Scarponi da Sci KALIBER 110 MV GW BOA2 Performance | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12067,7 +12292,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/471-Freestyle-freeride/568742-kore-60.html",
       "name": "Scarponi da Sci KORE 60 Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12087,7 +12313,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/568848-rc4-podium-lt-110-yellow-yell.html",
       "name": "Scarponi RC4 PODIUM LT 110 JR Sci Alpino Racing Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12107,7 +12334,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/569128-the-cruise-100.html",
       "name": "Scarpone Sci Alpino THE CRUISE 100 | 2027",
-      "brand": "Non classificato",
+      "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12127,7 +12355,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/569129-the-cruise-75-w.html",
       "name": "Scarponi Sci Donna THE CRUISE 75 Allround | 2027",
-      "brand": "Non classificato",
+      "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12147,7 +12376,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/569130-the-cruise-w.html",
       "name": "Scarponi Sci THE CRUISE 55 Donna Allround | 2027",
-      "brand": "Non classificato",
+      "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12167,7 +12397,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/569131-speedmachine-3-100-gw.html",
       "name": "Scarponi da Sci SPEEDMACHINE 3 100 (GW) All Mountain",
-      "brand": "Non classificato",
+      "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12187,7 +12418,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/569132-the-cruise.html",
       "name": "Scarponi THE CRUISE Sci Alpino",
-      "brand": "Non classificato",
+      "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12207,7 +12439,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/569135-pro-machine-3-105-w-gw.html",
       "name": "Scarponi PRO MACHINE 3 105 W (GW) Sci Alpino All Round Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12227,7 +12460,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/569136-speedmachine-3-120-gw.html",
       "name": "Scarponi SPEEDMACHINE 3 120 (GW) Sci Alpino | 2027",
-      "brand": "Non classificato",
+      "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12247,7 +12481,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/569139-hf-90-r-gw.html",
       "name": "Scarpone Sci HF 90 R (GW) All round | 2027",
-      "brand": "Non classificato",
+      "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12267,7 +12502,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/569140-speedmachine-3-85-w-boa-gw.html",
       "name": "Scarponi SPEEDMACHINE 3 85 W BOA (GW) Sci Alpino All Mountain Donna",
-      "brand": "Non classificato",
+      "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12287,7 +12523,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/569141-sportmachine-3-120-gw.html",
       "name": "Scarponi SPORTMACHINE 3 120 (GW) Sci Alpino Top All Round",
-      "brand": "Non classificato",
+      "brand": "NORDICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12307,7 +12544,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/569858-scarpone-kaliber-pro-105-w-lv-gw-boa-sci-donna.html",
       "name": "Scarpone KALIBER PRO 105 W LV GW BOA Sci Donna",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12327,7 +12565,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/569954-kaliber-pro-120-lv-gw-boa.html",
       "name": "Scarponi da Sci KALIBER PRO 120 LV GW BOA High Performance | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12347,7 +12586,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/569955-kaliber-pro-95-w-lv-gw-boa.html",
       "name": "Scarponi da Sci KALIBER PRO 95 W LV GW BOA High Performance | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12367,7 +12607,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/569956-kaliber-110-mv-gw.html",
       "name": "Scarponi da Sci KALIBER 110 MV GW Performance | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12387,7 +12628,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/569957-edge-110-hv-gw.html",
       "name": "Scarponi da Sci EDGE 110 HV GW All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12407,7 +12649,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/569958-edge-85-w-hv.html",
       "name": "Scarponi da Sci EDGE 85 W HV All Mountain Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12427,7 +12670,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/569959-j-2.html",
       "name": "Scarponi da Sci J 2 Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12447,7 +12691,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/569960-j-2.html",
       "name": "Scarponi da Sci J1 Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12467,7 +12712,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/571667-edge-lyt-rx-hv.html",
       "name": "EDGE LYT RX HV",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12487,7 +12733,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/572424-scarponi-hawx-prime-110-s-boa-all-mountain-2027.html",
       "name": "Scarponi HAWX PRIME 110 S BOA All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12507,7 +12754,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/572425-scarponi-hawx-prime-all-mountain-2027.html",
       "name": "Scarponi HAWX PRIME All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12527,7 +12775,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/572426-scarpe-hawx-prime-95-boa-w-all-mountain-donna-2027.html",
       "name": "Scarpe HAWX PRIME 95 BOA W All Mountain Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12547,7 +12796,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/572427-scarponi-hawx-prime-w-all-mountain-donna-2027.html",
       "name": "Scarponi HAWX PRIME W All Mountain Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12567,7 +12817,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/572428-scarponi-hawx-magna-110-s-boa-all-mountain-2027.html",
       "name": "Scarponi HAWX MAGNA 110 S BOA All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12587,7 +12838,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/572429-scarponi-da-sci-hawx-magna-130-s-all-mountain-2027.html",
       "name": "Scarponi da Sci HAWX MAGNA 130 S All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12607,7 +12859,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/572430-scarponi-hawx-magna-110-s-all-mountain-2027.html",
       "name": "Scarponi HAWX MAGNA 110 S All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12627,7 +12880,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/572432-scarponi-nexus-110-boa-all-round-2027.html",
       "name": "Scarponi NEXUS 110 BOA All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12647,7 +12901,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/572433-scarponi-nexus-95-boa-w-all-mountain-donna-2027.html",
       "name": "Scarponi NEXUS 95 BOA W All Mountain Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12667,7 +12922,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/572477-scarponi-hawx-prime-120-s-boa-all-mountain-2027.html",
       "name": "Scarponi HAWX PRIME 120 S BOA All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12687,7 +12943,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/572478-scarponi-hawx-prime-110-all-mountain-2027.html",
       "name": "Scarponi HAWX PRIME 110 All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12707,7 +12964,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/572479-scarponi-hawx-prime-95-boa-w-all-mountain-2027.html",
       "name": "Scarponi HAWX PRIME 95 BOA W All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12727,7 +12985,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/572480-scarponi-hawx-prime-95-w-all-mountain-2027.html",
       "name": "Scarponi HAWX PRIME 95 W All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12747,7 +13006,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/572481-scarponi-hawx-magna-95-w-all-mountain-donna-2027.html",
       "name": "Scarponi HAWX MAGNA 95 W All Mountain Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12767,7 +13027,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/572482-scarponi-hawx-magna-85-w-all-mountain-2027.html",
       "name": "Scarponi HAWX MAGNA 85 W All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12787,7 +13048,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/572483-scarponi-hawx-magna-75-w-all-mountain-2027.html",
       "name": "Scarponi HAWX MAGNA 75 W All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12807,7 +13069,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/572593-scarponi-da-sci-s-pro-supra-c-boa-130-2027.html",
       "name": "Scarponi da Sci S/PRO SUPRA C BOA 130 | 2027",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12827,7 +13090,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/572594-scarponi-da-sci-s-pro-supra-s-boa-95-w-all-mountain-donna.html",
       "name": "Scarponi da Sci S/PRO SUPRA S BOA 95 W All Mountain Donna",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12847,7 +13111,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/572595-scarponi-da-sci-s-pro-supra-110-all-mountain.html",
       "name": "Scarponi da Sci S/PRO SUPRA 110 All Mountain",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12867,7 +13132,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/572599-s-pro-race-140.html",
       "name": "Scarponi da Sci S/PRO RACE 140 All Mountain",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12887,7 +13153,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/572600-scarponi-da-sci-s-pro-race-110-all-mountain.html",
       "name": "Scarponi da Sci S/PRO RACE 110 All Mountain",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12907,7 +13174,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/572601-s-pro-supra-100.html",
       "name": "Scarponi da Sci S/PRO SUPRA 100 All Mountain",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12927,7 +13195,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/572602-s-pro-supra-sport-w.html",
       "name": "Scarponi da Sci Donna S/PRO SUPRA SPORT W",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12947,7 +13216,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/572603-s-pro-supra-90.html",
       "name": "Scarponi da Sci S/PRO SUPRA 90 All Mountain",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12967,7 +13237,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/572604-s-pro-delta-120.html",
       "name": "Scarponi da Sci S/PRO DELTA 120 All Mountain",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -12987,7 +13258,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/572605-s-pro-delta-100.html",
       "name": "Scarponi da Sci S/PRO DELTA 100 All Mountain",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13007,7 +13279,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/471-Freestyle-freeride/572792-ar-one-100-mv.html",
       "name": "Scarpone AR ONE 100 MV All Mountain",
-      "brand": "Non classificato",
+      "brand": "ARMADA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13027,7 +13300,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/471-Freestyle-freeride/572793-ar-one-af-130mv.html",
       "name": "Scarponi da Sci AR ONE AF 130 MV Freeride | 2027",
-      "brand": "Non classificato",
+      "brand": "ARMADA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13047,7 +13321,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/471-Freestyle-freeride/573124-anthem-x-95-boa.html",
       "name": "Scarpone da Sci ANTHEM X 95 BOA All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13067,7 +13342,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/471-Freestyle-freeride/573125-anthem-105-zonal-boa.html",
       "name": "Scarponi da Sci ANTHEM 105 ZONAL BOA All Mountain Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13087,7 +13363,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/224-In-evoluzione/573126-bfc-100-boa.html",
       "name": "Scarponi da Sci BFC 100 BOA All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13107,7 +13384,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/224-In-evoluzione/573127-bfc-90.html",
       "name": "Scarponi da Sci BFC 90 All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13127,7 +13405,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/573128-recon-110-af-zonal-boa.html",
       "name": "Scarponi da Sci RECON 110 AF ZONAL BOA All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13147,7 +13426,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/573129-bfc-100.html",
       "name": "Scarponi da Sci BFC 100 All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13167,7 +13447,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/471-Freestyle-freeride/573130-revolve.html",
       "name": "Scarponi da Sci REVOLVE All Mountain",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13187,7 +13468,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/573138-bfc-rx-boa-w.html",
       "name": "Scarponi da Sci All Mountain BFC RX BOA W | 2027",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13207,7 +13489,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/573139-anthem-rx-boa.html",
       "name": "Scarponi da Sci All Mountain Donna ANTHEM RX BOA | 2027",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13227,7 +13510,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/573140-bfc-rx-boa.html",
       "name": "Scarponi da Sci BFC RX BOA | 2027",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13247,7 +13531,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/573141-recon-120-zonal-boa.html",
       "name": "Scarponi da Sci RECON 120 ZONAL BOA All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13267,7 +13552,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/573142-recon-x-110-boa.html",
       "name": "Scarponi da Sci RECON X 110 BOA All Mountain | 2027",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13284,10 +13570,11 @@ window.SKI_DATA = {
       "id": "d13225cd36f016ea0dfc",
       "store": "Bottero Ski",
       "kind": "Scarponi",
-      "segment": "Alpinismo",
+      "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/224-In-evoluzione/573145-anthem-85-boa.html",
       "name": "Scarponi da Sci ANTHEM 85 BOA All Mountain Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13307,7 +13594,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/573357-hero-world-cup-130-mv.html",
       "name": "Scarponi da Sci HERO WORLD CUP 130 MV Racing | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13327,7 +13615,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/573358-hero-world-cup-120-lv.html",
       "name": "Scarponi da Sci HERO WORLD CUP 120 LV Race | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13347,7 +13636,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/573359-hi-speed-120-pro-mv-gw.html",
       "name": "Scarponi da Sci HI-SPEED 120 PRO MV GW All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13367,7 +13657,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/573360-hi-speed-120-pro-mv-boa-gw.html",
       "name": "Scarponi da Sci HI-SPEED 120 PRO MV BOA GW All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13387,7 +13678,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/573361-hi-speed-100-pro-mv-gw.html",
       "name": "Scarponi da Sci HI-SPEED 100 PRO MV GW All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13407,7 +13699,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/573362-hi-speed-100-pro-mv-boa-gw.html",
       "name": "Scarponi da Sci HI-SPEED 100 PRO MV BOA GW All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13427,7 +13720,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/573363-hi-speed-120-hv-boa-gw.html",
       "name": "Scarponi da Sci HI-SPEED 120 HV BOA GW All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13447,7 +13741,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/573364-hi-speed-100-hv-gw.html",
       "name": "Scarponi da Sci HI-SPEED 100 HV GW All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13467,7 +13762,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/573365-vizion-4b-130-elite-lv-gw.html",
       "name": "Scarponi da Sci VIZION 4B 130 ELITE LV GW All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13487,7 +13783,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/573366-vizion-4b-120-pro-mv-gw.html",
       "name": "Scarponi da Sci VIZION 4B 120 PRO MV GW All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13507,7 +13804,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/573367-vizion-4b-100-hv-gw.html",
       "name": "Scarponi da Sci VIZION 4B 100 HV GW All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13527,7 +13825,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/573368-pure-95-elite-gw.html",
       "name": "Scarponi da Sci PURE 95 ELITE GW All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13547,7 +13846,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/573369-pure-105-pro-gw.html",
       "name": "Scarponi da Sci PURE 105 PRO GW All Round Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13567,7 +13867,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/573370-pure-95-pro-gw.html",
       "name": "Scarponi da Sci PURE 95 PRO GW All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13587,7 +13888,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/573371-pure-95-pro-boa-gw.html",
       "name": "Scarponi da Sci PURE 95 PRO BOA GW All Round Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13607,7 +13909,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/573373-vizion-4b-80-pro-w-gw.html",
       "name": "Scarponi da Sci VIZION 4B 80 PRO W GW All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13627,7 +13930,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/573374-alltrack-90-pro-boa-w.html",
       "name": "Scarponi da Sci ALLTRACK 90 PRO BOA W All Mountain Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13647,7 +13951,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing/573403-hero-world-cup-140-lv.html",
       "name": "Scarponi da Sci HERO WORLD CUP 140 LV Racing | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13667,7 +13972,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/573404-hi-speed-120-elite-lv-gw.html",
       "name": "Scarponi da Sci HI-SPEED 120 ELITE LV GW All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13687,7 +13993,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/573419-x-tour-ultra.html",
       "name": "X-TOUR ULTRA",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13704,10 +14011,11 @@ window.SKI_DATA = {
       "id": "79d2b7f79a7f611b0d82",
       "store": "Bottero Ski",
       "kind": "Scarponi",
-      "segment": "Alpinismo",
+      "segment": "Alpino",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/573423-code-95-w-boalvgw.html",
       "name": "Scarponi da Sci CODE 95 W BOA LV GW Freeride | 2027",
-      "brand": "Non classificato",
+      "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13727,7 +14035,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/573424-rsj-65.html",
       "name": "Scarponi da Sci RSJ 65 Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13747,7 +14056,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround/573426-lx-rtl.html",
       "name": "Scarponi da Sci LX RTL All Round | 2027",
-      "brand": "Non classificato",
+      "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13764,10 +14074,11 @@ window.SKI_DATA = {
       "id": "1319a2f297045c8d9443",
       "store": "Bottero Ski",
       "kind": "Scarponi",
-      "segment": "Alpinismo",
+      "segment": "Alpino",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/573442-code-95-w-boamvgw.html",
       "name": "Scarponi da Sci CODE 95 W BOA MV GW Alpinismo Freeride | 2027",
-      "brand": "Non classificato",
+      "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13787,7 +14098,8 @@ window.SKI_DATA = {
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/573450-rsj-50.html",
       "name": "Scarponi da Sci RSJ 50 Junior | 2027",
-      "brand": "Non classificato",
+      "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13808,6 +14120,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/504450-sci-neve-93.html",
       "name": "SCI NEVE 93 Sci Alpinismo",
       "brand": "Non classificato",
+      "brand_source": "non identificato",
       "history": [
         {
           "date": "2026-12-02",
@@ -13828,6 +14141,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/504451-sci-magico2.html",
       "name": "Asta SCI MAGICO.2 Sci Alpinismo",
       "brand": "Non classificato",
+      "brand_source": "non identificato",
       "history": [
         {
           "date": "2026-12-02",
@@ -13848,6 +14162,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/547138-sci-mistico2.html",
       "name": "Asta SCI MISTICO.2 Sci Alpinismo",
       "brand": "Non classificato",
+      "brand_source": "non identificato",
       "history": [
         {
           "date": "2026-12-02",
@@ -13867,7 +14182,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/530822-escaper-88-nano-open.html",
       "name": "Sci ESCAPER 88 NANO OPEN Sci Alpinismo | 2027",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13888,6 +14204,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/492474-sci-alpinismo-fischer-transalp-86-cti.html",
       "name": "Sci alpinismo Fischer Transalp 86 CTI Flat",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13908,6 +14225,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/492475-sci-alpinismo-fischer-transalp-86-cti.html",
       "name": "Sci alpinismo Fischer Transalp 86 CTI Flat",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13928,6 +14246,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/492473-sci-alpinismo-fischer-transalp-92-cti.html",
       "name": "Sci alpinismo Fischer Transalp 92 CTI Flat",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13948,6 +14267,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/460341-sci-dynastarm-vertical-88-alpinismo-inverno-2022.html",
       "name": "Sci alpinismo Dynastar M-Vertical 88 Flat",
       "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13968,6 +14288,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/459476-sci-dynastar-m-vertical-open-alpinismo-inverno-2022.html",
       "name": "Sci Alpinismo Dynastar M-Vertical Open Flat",
       "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -13988,6 +14309,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/459484-sci-alpinismo-rossignol-escaper-w-87-nano-inverno-2022.html",
       "name": "Sci Alpinismo Rossignol Escaper W 87 Nano Flat",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14008,6 +14330,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/459485-sci-alpinismo-rossignol-escaper-w-87-inverno-2022.html",
       "name": "Sci Alpinismo Rossignol Escaper W 87 Flat",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14027,7 +14350,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/455128-sci-volkl-rise-above-88w-flat.html",
       "name": "Sci Volkl Rise Above 88W Flat",
-      "brand": "VOLKL",
+      "brand": "VÖLKL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14048,6 +14372,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/458643-sci-alpinismo-dynastar-m-tour-86-open.html",
       "name": "Sci Alpinismo Dynastar M-Tour 86 open Flat",
       "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14068,6 +14393,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/454740-sci-alpinismo-k2-f18-wayback-88.html",
       "name": "Sci alpinismo K2 F18 Wayback 88 Flat",
       "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14088,6 +14414,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/454770-sci-alpinismo-k2-talkback-88.html",
       "name": "Sci alpinismo K2 Talkback 88 Flat",
       "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14107,7 +14434,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/459930-sci-alpinismo-kastle-tx87-up-inverno-2022.html",
       "name": "Sci Alpinismo Kastle TX87 UP Flat",
-      "brand": "KASTLE",
+      "brand": "KÄSTLE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14124,10 +14452,11 @@ window.SKI_DATA = {
       "id": "db685d8273ade9d6c71e",
       "store": "Bottero Ski",
       "kind": "Sci",
-      "segment": "Luxury",
+      "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/823-botteroski/825-sci-botteroski/455091-sci-alpinismo-bottero-ski-xplorer-85.html",
       "name": "Sci alpinismo Bottero Ski Xplorer 85",
       "brand": "BOTTERO SKI",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14148,6 +14477,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/459483-sci-alpinismo-rossignol-escaper-87-inverno-2022.html",
       "name": "Sci Alpinismo Rossignol Escaper 87 Flat",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14168,6 +14498,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/458832-sci-fischer-transalp-90-carbon-alpinismo-inverno-2022.html",
       "name": "Sci Alpinismo Fischer Transalp 90 Carbon Flat",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14188,6 +14519,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/458913-sci-alpinismo-blizzard-zero-g-085-flat.html",
       "name": "Sci Alpinismo Blizzard Zero G 085 flat",
       "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14207,7 +14539,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/454990-sci-volkl-rise-up-82-w-flat.html",
       "name": "Sci Volkl Rise Up 82 W Flat",
-      "brand": "VOLKL",
+      "brand": "VÖLKL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14228,6 +14561,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/458830-sci-fischer-transalp-86-carbon-alpinismo-inverno-2022.html",
       "name": "Sci Alpinismo Fischer Transalp 86 Carbon Flat",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14248,6 +14582,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/458833-sci-fischer-transalp-86-carbon-alpinismo-inverno-2022.html",
       "name": "Sci Alpinismo Fischer Transalp 86 Carbon Flat",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14268,6 +14603,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/459481-sci-dynastar-e-vertical-open-alpinismo-inverno-2022.html",
       "name": "Sci Alpinismo Dynastar E-Vertical Open Flat",
       "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14287,7 +14623,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/500527-sci-alpinismo-blizard-zero-g84.html",
       "name": "SCI ALPINISMO BLIZARD ZERO G84",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14308,6 +14645,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/459477-sci-alpinismo-rossignol-escaper-97-inverno-2022.html",
       "name": "SCI ALPINISMO ROSSIGNOL ESCAPE",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14328,6 +14666,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/479625-sci-alpinismo-dynastar-m-tour-90.html",
       "name": "Sci M-TOUR 90 OPEN FLAT (SENZA ATTACCO) - 2026",
       "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14347,7 +14686,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/481193-sci-alpinismo-volkl-vta-108.html",
       "name": "Sci VTA 108 Freeride Touring - Inverno 2017 | 2018",
-      "brand": "VOLKL",
+      "brand": "VÖLKL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14368,6 +14708,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/483844-sci-alpinismo-head-crux-87.html",
       "name": "Sci Alpinismo CRUX 87",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14387,7 +14728,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/485663-sco-ski-explorair-92-lt.html",
       "name": "Asta EXPLORAIR 92 LT",
-      "brand": "Non classificato",
+      "brand": "SCOTT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14408,6 +14750,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/492710-sci-alpinismo-k2-wayback-89.html",
       "name": "WAYBACK 89 FLAT (SENZA ATTACCO) - 2025",
       "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14427,7 +14770,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/493745-backland-88-w-skin-88-89.html",
       "name": "Sci BACKLAND 88 W + Pelli SKIN 88/89 Alpinismo Donna",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14448,6 +14792,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/495422-sci-scott-explorair-95.html",
       "name": "Asta Sci SKI EXPLORAIR 95",
       "brand": "SCOTT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14468,6 +14813,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/495424-sci-scott-explorair-88.html",
       "name": "Sci SKI EXPLORAIR 88",
       "brand": "SCOTT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14488,6 +14834,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/496879-sci-atomic-n-backland-86-ul.html",
       "name": "Sci ATOMIC N BACKLAND 86 UL Alpinismo | 2027",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14508,6 +14855,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/504452-sci-ortles-90-next.html",
       "name": "Sci Pro Touring ORTLES 90 NEXT | 2027",
       "brand": "Non classificato",
+      "brand_source": "non identificato",
       "history": [
         {
           "date": "2026-12-02",
@@ -14528,6 +14876,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/504453-sci-ortles-wmn-88.html",
       "name": "Sci Pro Touring Donna ORTLES WMN 88 | 2027",
       "brand": "Non classificato",
+      "brand_source": "non identificato",
       "history": [
         {
           "date": "2026-12-02",
@@ -14547,7 +14896,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/507434-zero-g-088-w-flat.html",
       "name": "Sci ZERO G 088 W FLAT Sci Alpinismo Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14568,6 +14918,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/515569-pala-shovel-beast.html",
       "name": "Pala da valanga SHOVEL BEAST",
       "brand": "Non classificato",
+      "brand_source": "non identificato",
       "history": [
         {
           "date": "2026-12-02",
@@ -14587,7 +14938,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/517870-tlt-x-boot.html",
       "name": "Scarponi sci TLT X BOOT Scialpinismo",
-      "brand": "Non classificato",
+      "brand": "DYNAFIT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14607,7 +14959,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/517875-seven-summits-boot.html",
       "name": "Scarponi sci SEVEN SUMMITS BOOT Scialpinismo",
-      "brand": "Non classificato",
+      "brand": "DYNAFIT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14627,7 +14980,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/517969-sci-camox-freebird-178.html",
       "name": "Sci CAMOX FREEBIRD FLAT Sci alpinismo - Inverno 2022 | 2023",
-      "brand": "Non classificato",
+      "brand": "BLACK CROWS",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14647,7 +15001,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/517973-ova-freebird-flat.html",
       "name": "Sci OVA FREEBIRD - FLAT Sci alpinismo",
-      "brand": "Non classificato",
+      "brand": "BLACK CROWS",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14667,7 +15022,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/517975-orb-freebird-flat.html",
       "name": "Sci ORB FREEBIRD - FLAT Sci alpinismo - 2022 | 23",
-      "brand": "Non classificato",
+      "brand": "BLACK CROWS",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14687,7 +15043,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/519430-zero-g-095-flat.html",
       "name": "Sci ZERO G 095 FLAT Scialpinismo - Inverno 2021 | 2022",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14707,7 +15064,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/520861-zero-g-105-flat.html",
       "name": "Sci ZERO G 105 FLAT - Inverno 2022 | 2023",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14727,7 +15085,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/525289-vta-108.html",
       "name": "Sci VTA 108 Freeride Touring - Inverno 2018 | 2019",
-      "brand": "Non classificato",
+      "brand": "VÖLKL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14747,7 +15106,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/530820-escaper-105-nano-open.html",
       "name": "ESCAPER 105 NANO OPEN FLAT (SENZA ATTACCO)",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14767,7 +15127,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/530821-escaper-97-nano-open.html",
       "name": "ESCAPER 97 NANO OPEN FLAT (SENZA ATTACCO) - 2025",
-      "brand": "Non classificato",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14787,7 +15148,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/532536-m-tour-85-open.html",
       "name": "M-TOUR 85 OPEN FLAT (SENZA ATTACCO) - 2026",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14807,7 +15169,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/533559-sakana.html",
       "name": "Sci SAKANA - Inverno 2023 | 2024 - FLAT (SENZA ATTACCHI)",
-      "brand": "Non classificato",
+      "brand": "LINE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14827,7 +15190,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/533560-vision-96.html",
       "name": "VISION 96 FLAT (SENZA ATTACCO) - 2025",
-      "brand": "Non classificato",
+      "brand": "LINE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14847,7 +15211,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/533561-tom-wallisch-pro.html",
       "name": "Sci TOM WALLISCH PRO Freestyle - Inverno 2023 | 2024 - FLAT (SENZA ATTACCHI)",
-      "brand": "Non classificato",
+      "brand": "LINE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14867,7 +15232,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/534212-sea-88.html",
       "name": "Sci SEA 88 - 2025 | 2026",
-      "brand": "Non classificato",
+      "brand": "SCOTT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14887,7 +15253,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/534237-transalp-92-cti-pro.html",
       "name": "Sci alpinismo TRANSALP 92 CTI PRO",
-      "brand": "Non classificato",
+      "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14907,7 +15274,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/534338-proguide-89.html",
       "name": "Sci PROGUIDE 89",
-      "brand": "Non classificato",
+      "brand": "SCOTT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14927,7 +15295,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/534683-wayback-98.html",
       "name": "Sci WAYBACK 98 FLAT | 2025",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14947,7 +15316,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/537305-la-machine-2.html",
       "name": "Sci LA MACHINE 2",
-      "brand": "Non classificato",
+      "brand": "FACTION",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14967,7 +15337,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/544939-n-mtn-86.html",
       "name": "Asta N MTN 86",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -14987,7 +15358,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/545321-agent-2.html",
       "name": "Asta AGENT 2",
-      "brand": "Non classificato",
+      "brand": "FACTION",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15007,7 +15379,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/545322-la-machine-1.html",
       "name": "Asta LA MACHINE 1",
-      "brand": "Non classificato",
+      "brand": "FACTION",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15027,7 +15400,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/546996-zero-g-96-flat.html",
       "name": "Sci touring ZERO G 96 FLAT - 2026",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15047,7 +15421,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/546997-zero-g-88-flat.html",
       "name": "ZERO G 88 FLAT - 2026",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15067,7 +15442,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/546998-zero-g-096-w-flat.html",
       "name": "Sci Touring ZERO G 096 W FLAT - 2026",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15087,7 +15463,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/546999-zero-g-088-w-flat.html",
       "name": "Sci Touring ZERO G 088 W FLAT - 2026",
-      "brand": "Non classificato",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15107,7 +15484,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/552438-n-mtn-96.html",
       "name": "Asta N MTN 96",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15127,7 +15505,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/553123-seven-summits-ski.html",
       "name": "Sci SEVEN SUMMITS SKI Scialpinismo",
-      "brand": "Non classificato",
+      "brand": "DYNAFIT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15147,7 +15526,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/553126-ridge-95-ski.html",
       "name": "Sci RIDGE 95 SKI Scialpinismo | 2027",
-      "brand": "Non classificato",
+      "brand": "DYNAFIT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15167,7 +15547,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/553127-blacklight-88-fi-90-ski.html",
       "name": "Sci BLACKLIGHT 88 FI 90 SKI Scialpinismo",
-      "brand": "Non classificato",
+      "brand": "DYNAFIT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15187,7 +15568,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/553181-blacklight-pro-ski.html",
       "name": "BLACKLIGHT PRO SKI",
-      "brand": "Non classificato",
+      "brand": "DYNAFIT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15207,7 +15589,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/553477-dna-pro-ski.html",
       "name": "DNA PRO SKI",
-      "brand": "Non classificato",
+      "brand": "DYNAFIT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15227,7 +15610,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/553478-dna-ski.html",
       "name": "DNA SKI",
-      "brand": "Non classificato",
+      "brand": "DYNAFIT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15247,7 +15631,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/553480-radical-97-ski.html",
       "name": "RADICAL 97 SKI",
-      "brand": "Non classificato",
+      "brand": "DYNAFIT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15267,7 +15652,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/553483-tigard-114-ski.html",
       "name": "TIGARD 114 SKI",
-      "brand": "Non classificato",
+      "brand": "DYNAFIT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15287,7 +15673,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/553486-tigard-97-ski.html",
       "name": "TIGARD 97 SKI",
-      "brand": "Non classificato",
+      "brand": "DYNAFIT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15307,7 +15694,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/555676-n-depart-01.html",
       "name": "N. DEPART 01",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15327,7 +15715,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/557091-ski-agent-2.html",
       "name": "Sci SKI AGENT 2",
-      "brand": "Non classificato",
+      "brand": "FACTION",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15347,7 +15736,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/557236-skis-prodigy-1.html",
       "name": "Sci PRODIGY 1 Freestyle",
-      "brand": "Non classificato",
+      "brand": "FACTION",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15367,7 +15757,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/557237-skis-prodigy-0.html",
       "name": "SKIS PRODIGY 0",
-      "brand": "Non classificato",
+      "brand": "FACTION",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15387,7 +15778,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/568683-crux-93-bg-almonte-10-pt-br105.html",
       "name": "Sci CRUX 93 BG + Attacco ALMONTE 10 PT BR.105 | 2025",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15401,33 +15793,14 @@ window.SKI_DATA = {
       "image": "images/fba11caa111ec6f46a9c.webp"
     },
     {
-      "id": "c369ab1877fda87b596f",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpinismo",
-      "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/570545-jacket-ms-explorair-3l.html",
-      "name": "JACKET MS EXPLORAIR 3L",
-      "brand": "Non classificato",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 239.0,
-          "list_price": 299.9
-        }
-      ],
-      "last_seen": "2026-12-02",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/71187-home_default/570545-jacket-ms-explorair-3l.jpg",
-      "image": "images/c369ab1877fda87b596f.jpg"
-    },
-    {
       "id": "d9575c65af7a32f2a8b0",
       "store": "Bottero Ski",
       "kind": "Sci",
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/572411-backland-88-skin-88-89.html",
       "name": "Sci BACKLAND 88 + Pelle SKIN 88/89 Sci Alpinismo",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15447,7 +15820,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/572412-backland-95-skin-95.html",
       "name": "Sci BACKLAND 95 + Pelle SKIN 95 Sci Alpinismo",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15467,7 +15841,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/573121-wayback-89-w.html",
       "name": "Sci da Scialpinismo Donna WAYBACK 89 W | 2027",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15487,7 +15862,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/573122-wayback-98-w.html",
       "name": "Sci WAYBACK 98 W Sci Alpinismo Touring Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15507,7 +15883,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/573123-wayback-89.html",
       "name": "Sci WAYBACK 89 Sci Alpinismo Touring | 2027",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15527,7 +15904,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/573131-wayback-98.html",
       "name": "Sci WAYBACK 98 Sci Alpinismo Touring | 2027",
-      "brand": "Non classificato",
+      "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15547,7 +15925,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/573437-m-tour-94-open.html",
       "name": "M-TOUR 94 OPEN Freetouring | 2027",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15567,7 +15946,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/573438-m-vertical-88-open.html",
       "name": "Sci M-VERTICAL 88 OPEN Sci Alpinismo | 2027",
-      "brand": "Non classificato",
+      "brand": "DYNASTAR",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15588,6 +15968,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/483797-scarponi-sci-alpinismo-head-crux.html",
       "name": "Scarponi Sci Alpinismo Head CRUX",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15608,6 +15989,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/486386-scarponi-head-kore-130mv-gw.html",
       "name": "Scarponi Head Kore 130MV GW",
       "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15628,6 +16010,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/463900-scarponi-alpinismo-tecnica-zero-g-tour-w.html",
       "name": "Scarponi alpinismo Tecnica Zero G Tour W",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15648,6 +16031,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/459044-scarponi-alpinismo-dalbello-quantum-free-asolo-factory-130.html",
       "name": "Scarponi Alpinismo Dalbello Quantum Free Asolo Factory 130",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15668,6 +16052,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/458799-scarponi-fischer-transalp-tour-ws-alpinismo-inverno-2022.html",
       "name": "Scarponi Alpinismo Fischer Transalp Tour WS",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15688,6 +16073,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/481203-scarponi-sci-alpinismo-scarpa-maestrale-xt.html",
       "name": "Scarponi Sci Alpinismo Scarpa Maestrale XT",
       "brand": "SCARPA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15708,6 +16094,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/465852-scarponi-alpinismo-atomic-backland-sport.html",
       "name": "Scarponi Alpinismo Atomic Backland Sport",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15728,6 +16115,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/458908-scarponi-lange-xt3-tour-sport-alpinismo-inverno-2022.html",
       "name": "Scarponi Alpinismo Lange XT3 Tour Sport",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15748,6 +16136,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/458907-scarponi-lange-xt3-tour-pro-alpinismo-inverno-2022.html",
       "name": "Scarponi Alpinismo Lange XT3 Tour Pro",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15768,6 +16157,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/461512-scarponi-atomic-backland-expert-alpinismo-inverno-2023.html",
       "name": "Scarponi Sci Alpinismo Atomic Backland Expert",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15788,6 +16178,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/452278-scarponi-sci-alpinismo-scarpa-f1-inverno-2021.html",
       "name": "Scarponi sci alpinismo Scarpa F1",
       "brand": "SCARPA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15808,6 +16199,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/454942-scarponi-alpinismo-atomic-backland-pro-w.html",
       "name": "Scarponi alpinismo Atomic Backland Pro W",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15828,6 +16220,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/449460-scarponi-alpinismo-dalbello-quantumasolofactory-touring-inverno-2021.html",
       "name": "Scarponi alpinismo Dalbello Quantum Asolo Factory",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15848,6 +16241,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/454816-scarponi-sci-alpinismo-fischer-my-travers-gr.html",
       "name": "Scarponi sci alpinismo Fischer My Travers Gr",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15868,6 +16262,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/458821-scarponi-alpinismo-atomic-backland-sport.html",
       "name": "Scarponi Alpinismo Atomic Backland Sport",
       "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15888,6 +16283,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/459122-scarponi-alpinismo-scott-celeste.html",
       "name": "Scarponi Alpinismo Scott Celeste",
       "brand": "SCOTT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15907,7 +16303,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/458435-gea.html",
       "name": "Scarponi Sci GEA WMN Sci Alpinismo Donna",
-      "brand": "Non classificato",
+      "brand": "SCARPA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15928,6 +16325,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/452523-scarponi-alpinismo-dalbello-quantum.html",
       "name": "Scarponi Alpinismo Dalbello Quantum",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15948,6 +16346,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/458433-maestrale-rs.html",
       "name": "Scarponi sci alpinismo Scarpa Maestrale RS",
       "brand": "SCARPA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15968,6 +16367,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/458934-scarponi-fischer-transalp-tour-alpinismo-inverno-2022.html",
       "name": "Scarponi Alpinismo Fischer Transalp Tour",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -15988,6 +16388,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/454817-scarponi-sci-alpinismo-fischer-travers-cs.html",
       "name": "Scarponi sci alpinismo Fischer Travers Cs",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16007,7 +16408,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/448701-scarponi-sci-alpinismo-scarpaflash.html",
       "name": "Scarpone FLASH ALPINISMO Scialpinismo",
-      "brand": "Non classificato",
+      "brand": "SCARPA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16028,6 +16430,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/460131-scarponi-scarpa-f1-junior-alpinismo-inverno-2022.html",
       "name": "Scarpone F1 JUNIOR Scialpinismo Junior",
       "brand": "SCARPA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16047,7 +16450,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/463898-scarponi-alpinismo-zero-g-peak.html",
       "name": "Scarponi sci ZERO G PEAK - Inverno 2024 | 2025",
-      "brand": "Non classificato",
+      "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16068,6 +16472,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/464928-scarponi-alpinismo-dalbello-quantum-evo.html",
       "name": "Scarponi Alpinismo QUANTUM EVO",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16088,6 +16493,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/475442-scarponi-sci-alpinismo-scarpa-maestrale.html",
       "name": "scarpone MAESTRALE - Inverno 2023 | 2024",
       "brand": "SCARPA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16108,6 +16514,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/475774-scarponi-sci-alpinismo-la-sportiva-solar-ii.html",
       "name": "Scarponi Sci Alpinismo SOLAR II",
       "brand": "LA SPORTIVA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16128,6 +16535,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/477759-scarponi-alpinismo-tecnica-zero-g-tour-pro.html",
       "name": "Scarponi sci ZERO G TOUR PRO - Inverno 2024 | 2025",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16148,6 +16556,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/484870-scarponi-sci-dalbello-cabrio-lv-free-120-if.html",
       "name": "Scarponi sci alpinismo CABRIO LV FREE 120 IF - Inverno 2024 | 2025",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16168,6 +16577,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/491675-scarponi-alpinismo-dalbello-cabrio-lv-free-120-if.html",
       "name": "Scarponi CABRIO LV FREE 120 IF",
       "brand": "DALBELLO",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16187,7 +16597,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/492170-scarponi-alpinismo-tecnica-zero-g-tour.html",
       "name": "Scarpone sci ZERO G TOUR - 2026",
-      "brand": "TECNICA",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16208,6 +16619,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/492179-scarponi-alpinismo-tecnica-zero-g-tour-w.html",
       "name": "Scarponi ZERO G TOUR W - Donna",
       "brand": "TECNICA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16228,6 +16640,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/492721-scarponi-alpinismo-k2-cortex-130-zonal-boa.html",
       "name": "Scarponi Sci CORTEX 130 ZONAL BOA - Inverno 2025 | 2026",
       "brand": "K2",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16248,6 +16661,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/495176-scarpone-sci-fischer-travers-ts-1-0.html",
       "name": "Scarponi Alpinismo TRAVERS TS 1.0",
       "brand": "FISCHER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16267,7 +16681,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/507302-radical-pro-boot.html",
       "name": "Scarponi RADICAL PRO BOOT Sci Alpinismo | 2027",
-      "brand": "Non classificato",
+      "brand": "DYNAFIT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16287,7 +16702,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/507303-radical-boot.html",
       "name": "Scarponi RADICAL BOOT Sci Alpinismo | 2027",
-      "brand": "Non classificato",
+      "brand": "DYNAFIT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16307,7 +16723,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/507305-seven-summits-boot.html",
       "name": "Scarponi SEVEN SUMMITS BOOT Sci Alpinismo | 2027",
-      "brand": "Non classificato",
+      "brand": "DYNAFIT",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16327,7 +16744,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/556617-s-pro-supra-dual-boa-120.html",
       "name": "Scarponi S/PRO SUPRA DUAL BOA 120 Sci alpino",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16347,7 +16765,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/556618-s-pro-supra-dual-boa-105w.html",
       "name": "Scarponi S/PRO SUPRA DUAL BOA 105W Sci alpino",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16367,7 +16786,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/569288-4-quattro-pro.html",
       "name": "Scarpone Sci Alpinismo 4-QUATTRO PRO All Mountain Freeride | 2027",
-      "brand": "Non classificato",
+      "brand": "SCARPA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16387,7 +16807,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/569289-maestrale.html",
       "name": "Scarpone da Sci MAESTRALE Sci Alpinismo | 2027",
-      "brand": "Non classificato",
+      "brand": "SCARPA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16407,7 +16828,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/569290-gea.html",
       "name": "Scarpone da Sci GEA Sci Alpinismo Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "SCARPA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16427,7 +16849,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/569291-f1-rs.html",
       "name": "Scarpone da Sci F1 RS Sci Alpinismo | 2027",
-      "brand": "Non classificato",
+      "brand": "SCARPA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16447,7 +16870,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/569292-f1-xt.html",
       "name": "Scarpone da Sci F1 XT Sci Alpinismo | 2027",
-      "brand": "Non classificato",
+      "brand": "SCARPA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16467,7 +16891,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/569293-4-quattro-pro-le.html",
       "name": "Scarpone da Sci 4-QUATTRO PRO LE Sci Alpinismo | 2027",
-      "brand": "Non classificato",
+      "brand": "SCARPA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16487,7 +16912,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/569294-f1-rs-wmn.html",
       "name": "Scarpone da Sci F1 RS WMN Sci Alpinismo Donna | 2027",
-      "brand": "Non classificato",
+      "brand": "SCARPA",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16507,7 +16933,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/569857-scarpone-crux-pro-sci-alpinismo.html",
       "name": "Scarpone CRUX PRO Sci Alpinismo",
-      "brand": "Non classificato",
+      "brand": "HEAD",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16527,7 +16954,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/572431-scarponi-backland-pro-sci-alpinismo.html",
       "name": "Scarponi BACKLAND PRO Sci Alpinismo",
-      "brand": "Non classificato",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16547,7 +16975,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/572596-scarponi-da-sci-alpinismo-s-lab-mtn-summit.html",
       "name": "Scarponi da Sci Alpinismo S/LAB MTN SUMMIT",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16567,7 +16996,8 @@ window.SKI_DATA = {
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-sci-alpinismo/377-scarponi-sci-alpinismo/572597-scarponi-da-sci-alpinismo-mtn-summit-pure.html",
       "name": "Scarponi da Sci Alpinismo MTN SUMMIT PURE",
-      "brand": "Non classificato",
+      "brand": "SALOMON",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -16588,6 +17018,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/815-luxury/816-sci-di-lusso/495920-sci-van-deer-h-power78-con-attacchi-comp-13-fdt.html",
       "name": "Sci H-POWER78 R16.5+ COMP 13 FDT G",
       "brand": "VAN DEER",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -18488,6 +18919,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/494575-scarponi-sci-lange-shadow-115-w-lv-gw.html",
       "name": "Scarponi sci SHADOW 115 W LV GW - Donna",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -18508,6 +18940,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/155-Allround/494576-scarponi-sci-lange-shadow-95-w-lv-gw.html",
       "name": "Scarponi sci All RoundSHADOW 95 W LV GW",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -18528,6 +18961,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/494577-scarponi-sci-lange-shadow-85-w-mv-gw.html",
       "name": "Scarponi sci SHADOW 85 W MV GW",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -18548,6 +18982,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/494580-scarponi-sci-lange-concept-10-5-w-gw-boa.html",
       "name": "Scarponi sci CONCEPT 10.5 W GW BOA",
       "brand": "LANGE",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -18568,6 +19003,7 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/494775-scarponi-sci-rossignol-alltrack-80-w-boa-gw.html",
       "name": "Scarponi sci ALLTRACK 80 W BOA GW Donna - BEIGE/T",
       "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
       "history": [
         {
           "date": "2026-12-02",
@@ -18597,7 +19033,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/background-def/end/articoli/rossignol_hero_j3_power_grey_4519154_thumb_03_20261119142646.png",
       "image": "images/b381fed9f53414caba84.png"
     },
@@ -18618,7 +19054,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/background-def/end/articoli/rossignol_comp_j4_black_4519142_thumb_03_20261124162018.png",
       "image": "images/dd911ce3324ad094a91f.png"
     },
@@ -18639,7 +19075,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/background-def/end/articoli/rossignol_hero_j4_power_grey_4519136_thumb_03_20261124162018.png",
       "image": "images/462e51f56caeb6a4a325.png"
     },
@@ -18660,7 +19096,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_alltrack_jr_80_black_violet_4519129_thumb_03_20261119142646.png",
       "image": "images/821fc932467c2a98a950.png"
     },
@@ -18681,7 +19117,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_vizion_4b_90_elite_90_w_gw_w_4519122_thumb_03_20261119142646.png",
       "image": "images/879c55a7131c76528c18.png"
     },
@@ -18702,7 +19138,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_alltrack_70_w_beigeviolet_b_4519115_thumb_03_20261124162017.png",
       "image": "images/27201d0bde204c96c1a9.png"
     },
@@ -18723,7 +19159,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_alltrack_80_w_gw_red_beigem_4519108_thumb_03_20261119142647.png",
       "image": "images/a47eb8c78775339bced5.png"
     },
@@ -18744,7 +19180,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_alltrack_90_w_boa_gw_khakip_4519101_thumb_03_20261119142645.png",
       "image": "images/257c8225892e9df3cb1f.png"
     },
@@ -18765,7 +19201,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_alltrack_90_pro_boa_w_4519087_thumb_03_20261126194805.png",
       "image": "images/6429a7c2925ac2aa5d3b.png"
     },
@@ -18786,7 +19222,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_vizion_4b_80_w_gw_white_4519073_thumb_03_20261124162017.png",
       "image": "images/0b91c32634a1b27c0997.png"
     },
@@ -18807,7 +19243,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_vizion_4b_80_pro_w_gw_black_4519066_thumb_03_20261119142645.png",
       "image": "images/a53b7f28e85b1d9692ea.png"
     },
@@ -18828,7 +19264,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_vizion_4b_80_pro_w_gw_white_4519059_thumb_03_20261124161955.png",
       "image": "images/984b6480bd68fe4fb2c1.png"
     },
@@ -18849,7 +19285,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_vizion_4b_90_pro_90_w_gw_sab_4519052_thumb_03_20261119142646.png",
       "image": "images/538a1e11d7480c566c9c.png"
     },
@@ -18870,7 +19306,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_vizion_4b_100_pro_w_gw_whit_4519045_thumb_03_20261124161955.png",
       "image": "images/7febbcfc97baf224a22d.png"
     },
@@ -18891,7 +19327,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_kelia_50_blackwhite_4519038_thumb_03_20261119142644.png",
       "image": "images/c50329ed4efd0a98296b.png"
     },
@@ -18912,7 +19348,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_pure_comfort_60_black_4519031_thumb_03_20261124161954.png",
       "image": "images/6cbba79f447a8ed096e7.png"
     },
@@ -18933,7 +19369,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_pure_comfort_60_white_grey_4519024_thumb_03_20261124161954.png",
       "image": "images/6e87ee88f4d69f79a306.png"
     },
@@ -18954,7 +19390,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_pure_75_dark_grey_metal_4519017_thumb_03_20261119142625.png",
       "image": "images/4656de3fea48fc1125d6.png"
     },
@@ -18975,7 +19411,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_pure_85_boa_gw_dark_grey_4519010_thumb_03_20261124161954.png",
       "image": "images/f73aec80ec70b5d221f2.png"
     },
@@ -18996,7 +19432,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_pure_85_pro_boa_gw_black_4519003_thumb_03_20261119142623.png",
       "image": "images/3b22308d6720ad2e595b.png"
     },
@@ -19017,7 +19453,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_pure_85_pro_gw_black_4518996_thumb_03_20261119142625.png",
       "image": "images/18f2723f85e854723143.png"
     },
@@ -19038,7 +19474,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_pure_95_pro_boa_gw_white_4518989_thumb_03_20261119142625.png",
       "image": "images/4be654aece2ec5412213.png"
     },
@@ -19059,7 +19495,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_pure_95_pro_gw_sporty_4518982_thumb_03_20261124161954.png",
       "image": "images/a10cef6444139c256cf6.png"
     },
@@ -19080,7 +19516,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_pure_105_pro_gw_black_4518975_thumb_03_20261124161956.png",
       "image": "images/3c0d3dc202861c56fe73.png"
     },
@@ -19101,7 +19537,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_pure_75_elite_gw_dar_4518968_thumb_03_20261124161954.png",
       "image": "images/dc0793e6aa86af79d48e.png"
     },
@@ -19122,7 +19558,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_pure_125_elite_gw_tonic_sun_4518961_thumb_03_20261119142624.png",
       "image": "images/d5d55f9647bb11681442.png"
     },
@@ -19143,7 +19579,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_track_90_hv_steel_greyblac_4518950_thumb_03_20261119142624.png",
       "image": "images/36b5b7b76f8915c6c6b7.png"
     },
@@ -19164,7 +19600,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_track_110_hv_gw_dark_greyi_4518941_thumb_03_20261119142623.png",
       "image": "images/0f31f29f6c2df2b1a26a.png"
     },
@@ -19185,7 +19621,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_track_130_hv_gw_steel_grey_4518932_thumb_03_20261119142625.png",
       "image": "images/2f79c093ba72bd210678.png"
     },
@@ -19206,7 +19642,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_alltrack_90_hv_boa_gw_steel_4518923_thumb_03_20261119142626.png",
       "image": "images/e776f1a77fd59d8907aa.png"
     },
@@ -19227,7 +19663,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_alltrack_130_hv_boa_gw_steel_4518905_thumb_03_20261119142624.png",
       "image": "images/771e78bab5a59c9bc888.png"
     },
@@ -19248,7 +19684,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_alltrack_90_pro_mv_boa_gw_bro_4518898_thumb_03_20261119141736.png",
       "image": "images/2f6a71fb4d84cfb4083c.png"
     },
@@ -19269,7 +19705,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_alltrack_110_pro_mv_gw_dark_4518889_thumb_03_20261119141738.png",
       "image": "images/52591dc72f55973aba5b.png"
     },
@@ -19290,7 +19726,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_alltrack_110_pro_mv_boa_gw_b_4518882_thumb_03_20261119141736.png",
       "image": "images/a397e7f175864b55602f.png"
     },
@@ -19311,7 +19747,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_vizion_4b_100_hv_gw_silver_g_4518859_thumb_03_20261119141737.png",
       "image": "images/2abe3cf50b134088d4fe.png"
     },
@@ -19332,7 +19768,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_vizion_4b_100_pro_mv_gw_silv_4518850_thumb_03_20261119141737.png",
       "image": "images/db6a61e8f82c9e5ddcd3.png"
     },
@@ -19353,7 +19789,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_vizion_4b_120_hv_gw_blu_4518841_thumb_03_20261124161954.png",
       "image": "images/a7c6ca4cdc9e10991664.png"
     },
@@ -19374,7 +19810,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_vizion_4b_120_pro_mv_gw_blue_4518832_thumb_03_20261124161955.png",
       "image": "images/8f44185264acda77728a.png"
     },
@@ -19395,7 +19831,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_vizion_4b_130_elite_lv_gw_g_4518823_thumb_03_20261119141736.png",
       "image": "images/cbb10edb327b34d67728.png"
     },
@@ -19416,7 +19852,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_evo_70_hv_redblack_4518812_thumb_03_20261124161927.png",
       "image": "images/ef4d091eb348abfce6bc.png"
     },
@@ -19437,7 +19873,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_speed_80_hv_black_4518801_thumb_03_20261124161926.png",
       "image": "images/8a8ca0fccdd864712c5c.png"
     },
@@ -19458,7 +19894,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_speed_100_hv_black_4518792_thumb_03_20261119141735.png",
       "image": "images/33f23a79b74991385832.png"
     },
@@ -19479,7 +19915,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_speed_120_hv_gw_black_4518782_thumb_03_20261124161926.png",
       "image": "images/e8ac20107cccb97e5cab.png"
     },
@@ -19500,7 +19936,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_hi_speed_100_hv_boa_gw_storm_4518773_thumb_03_20261124161926.png",
       "image": "images/447e9a6c02a411021f47.png"
     },
@@ -19521,7 +19957,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_hi_speed_120_hv_boa_gw_st_4518764_thumb_03_20261119141738.png",
       "image": "images/077721252535d79a6a77.png"
     },
@@ -19542,7 +19978,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_hi_speed_120_hv_gw_storm_gre_4518755_thumb_03_20261124161926.png",
       "image": "images/3156af1f2ffc0c3eb4b0.png"
     },
@@ -19563,7 +19999,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_hi_speed_pro_100_mv_black_4518738_thumb_03_20261124161927.png",
       "image": "images/aa7b85166e36d15a2c78.png"
     },
@@ -19584,7 +20020,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_hi_speed_100_pro_mv_boa_gw_s_4518729_thumb_03_20261124161927.png",
       "image": "images/3518231298757c03afee.png"
     },
@@ -19605,7 +20041,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_hi_speed_120_pro_mv_gw_g_4518720_thumb_03_20261119141710.png",
       "image": "images/81fc1cac4cb546b3b1e9.png"
     },
@@ -19626,7 +20062,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_hi_speed_140_elite_lv_g_4518702_thumb_03_20261119141710.png",
       "image": "images/c33491d76b62d20773e1.png"
     },
@@ -19647,7 +20083,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_hero_world_cup_120_lv_power_4518695_thumb_03_20261124161926.png",
       "image": "images/4d6b90db8a54247a1f17.png"
     },
@@ -19668,7 +20104,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/nordica_pro_machine_3_130_gw_l_98_4486835_thumb_03_20261016144613.png",
       "image": "images/b1ef0099f364977c160d.png"
     },
@@ -19689,7 +20125,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_90x_4469407_thumb_03_20261123180230.png",
       "image": "images/f0e6eea93b16805a9cbf.png"
     },
@@ -19710,7 +20146,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_95x_w_4469401_thumb_03_20261123180232.png",
       "image": "images/c9e106de1cd6259a0329.png"
     },
@@ -19731,7 +20167,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_100x_4469393_thumb_03_20261123180236.png",
       "image": "images/3d08751e64783fe65253.png"
     },
@@ -19752,7 +20188,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_110_boa_4469386_thumb_03_20261016101614.png",
       "image": "images/009ce60b39bf40b2b7a1.png"
     },
@@ -19773,7 +20209,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_ultra_115_s_w_4469379_thumb_03_20261016101601.png",
       "image": "images/82c57c1e63acc0280389.png"
     },
@@ -19794,7 +20230,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_ultra_130_s_4469371_thumb_03_20261016101601.png",
       "image": "images/c247b8a0c0c67b288674.png"
     },
@@ -19815,7 +20251,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_remedy_90_lc_4469364_thumb_03_20261016101601.png",
       "image": "images/a81074077066b171bdcc.png"
     },
@@ -19836,7 +20272,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_95x_boa_w_4469358_thumb_03_20261123180231.png",
       "image": "images/ed34f16e5f02739d1f30.png"
     },
@@ -19857,7 +20293,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_100x_boa_4469350_thumb_03_20261123180231.png",
       "image": "images/160b78a77526f98b11e1.png"
     },
@@ -19878,7 +20314,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_nexus_95_w_4469315_thumb_03_20261016101601.png",
       "image": "images/a0335f26d970b475c46d.png"
     },
@@ -19899,7 +20335,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_nexus_105_boa_w_4469301_thumb_03_20261016101601.png",
       "image": "images/7ada99bed888724c355e.png"
     },
@@ -19920,7 +20356,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_nexus_110_4469293_thumb_03_20261016101602.png",
       "image": "images/649b1126ac65159a5bb4.png"
     },
@@ -19941,7 +20377,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_nexus_120_boa_4469275_thumb_03_20261016101602.png",
       "image": "images/b52bae89fb02dfe813fe.png"
     },
@@ -19962,7 +20398,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_nexus_130_boa_4469266_thumb_03_20261016101601.png",
       "image": "images/571e73d85376dc1ddf2e.png"
     },
@@ -19983,7 +20419,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_75_w_4469171_thumb_03_20261016101535.png",
       "image": "images/667dd8de19e6add91f56.png"
     },
@@ -20004,7 +20440,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_75_w_4469165_thumb_03_20261016101535.png",
       "image": "images/a05bd4773f3e18a4ff47.png"
     },
@@ -20025,7 +20461,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_85_w_4469159_thumb_03_20261016101535.png",
       "image": "images/8d874c893aad2127aa6f.png"
     },
@@ -20046,7 +20482,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_85_boa_w_4469153_thumb_03_20261016101536.png",
       "image": "images/355ceb5245e75c1b4449.png"
     },
@@ -20067,7 +20503,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_95_boa_w_4469146_thumb_03_20261016101536.png",
       "image": "images/f494ab4297fd1d4cd5f2.png"
     },
@@ -20088,7 +20524,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_105_s_boa_w_4469139_thumb_03_20261016101535.png",
       "image": "images/d40037fc41d73355713c.png"
     },
@@ -20109,7 +20545,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_90_4469130_thumb_03_20261016101536.png",
       "image": "images/6bce3fc6b68a4d6f1535.png"
     },
@@ -20130,7 +20566,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_100_4469121_thumb_03_20261016101535.png",
       "image": "images/ef6d1fe451679b75b3d2.png"
     },
@@ -20151,7 +20587,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_110_4469114_thumb_03_20261016101429.png",
       "image": "images/201690b603e15f921eb0.png"
     },
@@ -20172,7 +20608,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_110_s_4469105_thumb_03_20261016101428.png",
       "image": "images/4feb4ecb5e08fd9d7c8c.png"
     },
@@ -20193,7 +20629,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_130_s_4469097_thumb_03_20261016101428.png",
       "image": "images/69b3d8c11f13a8250a82.png"
     },
@@ -20214,7 +20650,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_110_s_boa_4469088_thumb_03_20261016101428.png",
       "image": "images/ad6e9d5421a6d2a8f22f.png"
     },
@@ -20235,7 +20671,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_130_s_boa_4469079_thumb_03_20261016101415.png",
       "image": "images/fcb514f7aab08fe35e64.png"
     },
@@ -20256,7 +20692,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_magna_120_s_dual_boa_4469072_thumb_03_20261016101414.png",
       "image": "images/05a34e315d28db1afee0.png"
     },
@@ -20277,7 +20713,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_95_w_4469059_thumb_03_20261016101414.png",
       "image": "images/f096fe7b376dee9f2e2b.png"
     },
@@ -20298,7 +20734,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_105_s_w_4469052_thumb_03_20261016101414.png",
       "image": "images/a413870c3e46678501b6.png"
     },
@@ -20319,7 +20755,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_85_boa_w_4469045_thumb_03_20261016101414.png",
       "image": "images/27009a881d231fded90a.png"
     },
@@ -20340,7 +20776,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_95_boa_w_4469038_thumb_03_20261016101414.png",
       "image": "images/aaa7ba3800d50bc5b6f0.png"
     },
@@ -20361,7 +20797,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_105_s_boa_w_4469031_thumb_03_20261016101414.png",
       "image": "images/7def1ec64373f1de09d0.png"
     },
@@ -20382,7 +20818,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_115_s_boa_w_4469024_thumb_03_20261016101414.png",
       "image": "images/b25f71ea2c030055dbd3.png"
     },
@@ -20403,7 +20839,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_105_dual_boa_w_4469017_thumb_03_20261016101413.png",
       "image": "images/6fcd766ee244e63d0e40.png"
     },
@@ -20424,7 +20860,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_115_s_dual_boa_w_4469010_thumb_03_20261016101401.png",
       "image": "images/3f32cbe13b3e4b0769a0.png"
     },
@@ -20445,7 +20881,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_100_4468994_thumb_03_20261016101400.png",
       "image": "images/f97606e15a31093efe00.png"
     },
@@ -20466,7 +20902,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_110_4468987_thumb_03_20261016101401.png",
       "image": "images/8818f787d32013ad6c57.png"
     },
@@ -20487,9 +20923,1262 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-02",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_110_s_4468978_thumb_03_20261016101400.png",
       "image": "images/52264a3115cf585a5757.png"
+    },
+    {
+      "id": "84bdf037e2b5807d4b47",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/152-accessori-sci/150-protezioni-sci-e-snowboard/484125-protezione-energiapura-long-back-protector-adj-genesis.html",
+      "name": "LONG BACK PROTECTOR",
+      "brand": "Non classificato",
+      "brand_source": "non identificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 98.0,
+          "list_price": 123.5
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/54163-home_default/484125-protezione-energiapura-long-back-protector-adj-genesis.jpg",
+      "image": "images/84bdf037e2b5807d4b47.webp"
+    },
+    {
+      "id": "cf1ddb423524b691f8e1",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/ande-makalu-20-tech-vib-wp.html",
+      "name": "ANDE MAKALU 2.0 TECH VIB WP",
+      "brand": "Non classificato",
+      "brand_source": "non identificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 124.97,
+          "list_price": 162.3,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/background-def/end/articoli/ande_makalu_20_tech_vib_wp_4485983_thumb_03_20261125085207.png",
+      "image": "images/cf1ddb423524b691f8e1.png"
+    },
+    {
+      "id": "556a3b59eb1e1f34ca82",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/atomic-backland-pro-4469251.html",
+      "name": "ATOMIC BACKLAND PRO",
+      "brand": "ATOMIC",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 375.4,
+          "list_price": 491.8,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/background-def/end/articoli/atomic_backland_pro_4469251_thumb_03_20261016101549.png",
+      "image": "images/556a3b59eb1e1f34ca82.png"
+    },
+    {
+      "id": "7b8077eececb50183d88",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/atomic-backland-carbon-4469243.html",
+      "name": "ATOMIC BACKLAND CARBON",
+      "brand": "ATOMIC",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 504.09,
+          "list_price": 655.73,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/background-def/end/articoli/atomic_backland_carbon_4469243_thumb_03_20261016101549.png",
+      "image": "images/7b8077eececb50183d88.png"
+    },
+    {
+      "id": "aec2484f2126636c6ef2",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/atomic-backland-xtd-carbon-115-w.html",
+      "name": "ATOMIC BACKLAND XTD CARBON 115 W",
+      "brand": "ATOMIC",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 524.55,
+          "list_price": 655.73,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_backland_xtd_carbon_115_w_4469228_thumb_03_20261016101549.png",
+      "image": "images/aec2484f2126636c6ef2.png"
+    },
+    {
+      "id": "a08dad118773995bd237",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/atomic-backland-xtd-carbon-120-gw.html",
+      "name": "ATOMIC BACKLAND XTD CARBON 120 GW",
+      "brand": "ATOMIC",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 500.4,
+          "list_price": 655.73,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_backland_xtd_carbon_120_gw_4469221_thumb_03_20261016101549.png",
+      "image": "images/a08dad118773995bd237.png"
+    },
+    {
+      "id": "d8b251ddbeabed2e4d1d",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/atomic-backland-xtd-110.html",
+      "name": "ATOMIC BACKLAND XTD 110",
+      "brand": "ATOMIC",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 458.98,
+          "list_price": 573.76,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_backland_xtd_110_4469213_thumb_03_20261016101549.png",
+      "image": "images/d8b251ddbeabed2e4d1d.png"
+    },
+    {
+      "id": "64da7cf0bb3b05e1f5d2",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-prime-xtd-95-boa-w.html",
+      "name": "ATOMIC HAWX PRIME XTD 95 BOA W",
+      "brand": "ATOMIC",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 393.4,
+          "list_price": 491.8,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_xtd_95_boa_w_4469199_thumb_03_20261016101550.png",
+      "image": "images/64da7cf0bb3b05e1f5d2.png"
+    },
+    {
+      "id": "72dd947f22a3e9ab2646",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-prime-xtd-115-boa-w.html",
+      "name": "ATOMIC HAWX PRIME XTD 115 BOA W",
+      "brand": "ATOMIC",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 458.25,
+          "list_price": 598.35,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_xtd_115_boa_w_4469192_thumb_03_20261016101549.png",
+      "image": "images/72dd947f22a3e9ab2646.png"
+    },
+    {
+      "id": "9c162d2bb74788ecbece",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-prime-xtd-120-boa.html",
+      "name": "ATOMIC HAWX PRIME XTD 120 BOA",
+      "brand": "ATOMIC",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 448.28,
+          "list_price": 598.35,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_xtd_120_boa_4469185_thumb_03_20261016101535.png",
+      "image": "images/9c162d2bb74788ecbece.png"
+    },
+    {
+      "id": "5a042bf3bf0541bb5d4a",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/atomic-hawx-prime-xtd-130-boa.html",
+      "name": "ATOMIC HAWX PRIME XTD 130 BOA",
+      "brand": "ATOMIC",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 524.55,
+          "list_price": 655.73,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_hawx_prime_xtd_130_boa_4469177_thumb_03_20261016101536.png",
+      "image": "images/5a042bf3bf0541bb5d4a.png"
+    },
+    {
+      "id": "71aeda07c40a5399f49e",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-radical-w-boot-4061416.html",
+      "name": "DYNAFIT RADICAL W BOOT",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 327.79,
+          "list_price": 491.8,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_radical_w_boot_4061416_thumb_03_20260305101426.png",
+      "image": "images/71aeda07c40a5399f49e.png"
+    },
+    {
+      "id": "fd7f35f10ae985b3d1e1",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/scarpa-t2-eco-ms.html",
+      "name": "SCARPA T2 ECO M'S",
+      "brand": "SCARPA",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 419.75,
+          "list_price": 466.39,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/scarpa_t2_eco_ms_3919612_thumb_03_20260401190023.png",
+      "image": "images/fd7f35f10ae985b3d1e1.png"
+    },
+    {
+      "id": "5173b8a29a6806ddb9e5",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/scarpa-f1-junior.html",
+      "name": "SCARPA F1 JUNIOR",
+      "brand": "SCARPA",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 368.11,
+          "list_price": 409.02,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/scarpa_f1_junior_3919554_thumb_03_20260401170057.png",
+      "image": "images/5173b8a29a6806ddb9e5.png"
+    },
+    {
+      "id": "323a2a6285b066be6fe9",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/scarpa-f1-wmn.html",
+      "name": "SCARPA F1 WMN",
+      "brand": "SCARPA",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 493.52,
+          "list_price": 548.36,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/scarpa_f1_wmn_3919513_thumb_03_20260401170056.png",
+      "image": "images/323a2a6285b066be6fe9.png"
+    },
+    {
+      "id": "2c90fd77822abc1c0a13",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/scarpa-f1-lt-wmn.html",
+      "name": "SCARPA F1 LT WMN",
+      "brand": "SCARPA",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 515.57,
+          "list_price": 654.92,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/scarpa_f1_lt_wmn_3919499_thumb_03_20260401170056.png",
+      "image": "images/2c90fd77822abc1c0a13.png"
+    },
+    {
+      "id": "3ec43e9b5acaba32ae0e",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/scarpa-f1-lt-3919495.html",
+      "name": "SCARPA F1 LT",
+      "brand": "SCARPA",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 589.43,
+          "list_price": 654.92,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/scarpa_f1_lt_3919495_thumb_03_20260401170056.png",
+      "image": "images/3ec43e9b5acaba32ae0e.png"
+    },
+    {
+      "id": "56a5d41c8bba11f7c365",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/scarpa-4-quattro-gt-wmn.html",
+      "name": "SCARPA 4-QUATTRO GT WMN",
+      "brand": "SCARPA",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 478.77,
+          "list_price": 531.97,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/scarpa_4_quattro_gt_wmn_3919433_thumb_03_20260401190023.png",
+      "image": "images/56a5d41c8bba11f7c365.png"
+    },
+    {
+      "id": "5bbfaef98dfde462a44a",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/la-sportiva-vega-woman-3878549.html",
+      "name": "LA SPORTIVA VEGA WOMAN",
+      "brand": "LA SPORTIVA",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 374.18,
+          "list_price": 450.82,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/la_sportiva_vega_woman_w01w01_3878549_thumb_03_20260820153902.png",
+      "image": "images/5bbfaef98dfde462a44a.png"
+    },
+    {
+      "id": "8d957941d45d1dfe2dea",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-mezzalama-boot-3816679.html",
+      "name": "DYNAFIT MEZZALAMA BOOT",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 590.16,
+          "list_price": 655.74,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_mezzalama_boot_3816679_thumb_03_20261127134002.png",
+      "image": "images/8d957941d45d1dfe2dea.png"
+    },
+    {
+      "id": "e5cddf8867b5498f52ee",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/la-sportiva-vega-woman-w01p02-3667315.html",
+      "name": "LA SPORTIVA VEGA WOMAN",
+      "brand": "LA SPORTIVA",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 302.46,
+          "list_price": 433.61,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/la_sportiva_vega_woman_3667315_thumb_03_20250822152552.png",
+      "image": "images/e5cddf8867b5498f52ee.png"
+    },
+    {
+      "id": "db3bef18ab82dbb3505d",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/la-sportiva-skorpius-cr-ii-k00y00-1.html",
+      "name": "LA SPORTIVA SKORPIUS CR II",
+      "brand": "LA SPORTIVA",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 361.48,
+          "list_price": 516.39,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/la_sportiva_skorpius_cr_ii_3655092_thumb_03_20250818165426.png",
+      "image": "images/db3bef18ab82dbb3505d.png"
+    },
+    {
+      "id": "84ab232c26024191de7e",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-tigard-110-boot.html",
+      "name": "DYNAFIT TIGARD 110 BOOT",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 516.39,
+          "list_price": 573.77,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_tigard_110_boot_3303067_thumb_03_20241204182453.png",
+      "image": "images/84ab232c26024191de7e.png"
+    },
+    {
+      "id": "56dfdddee0f959aff98e",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-tigard-130-boot-5755-3303052.html",
+      "name": "DYNAFIT TIGARD 130 BOOT",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 590.16,
+          "list_price": 655.74,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_tigard_130_boot_3303052_thumb_03_20241204182456.png",
+      "image": "images/56dfdddee0f959aff98e.png"
+    },
+    {
+      "id": "082fc2b81b798c3b14d0",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-speed-w-boot-0560-3302935.html",
+      "name": "DYNAFIT SPEED WOMAN BOOT",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 383.61,
+          "list_price": 426.23,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_speed_woman_boot_3302935_thumb_03_20241205172732.png",
+      "image": "images/082fc2b81b798c3b14d0.png"
+    },
+    {
+      "id": "40fbe37f2a2e80347e75",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/rossignol-alltrk-elite90-lt-w-gw-dk-g-bk.html",
+      "name": "ROSSIGNOL ALLTRK ELITE90 LT W GW-DK G/BK",
+      "brand": "ROSSIGNOL",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 360.66,
+          "list_price": 450.82,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/rossignol_alltrk_elite90_lt_w_gw_dk_gbk_2922811_thumb_03_20240524185535.png",
+      "image": "images/40fbe37f2a2e80347e75.png"
+    },
+    {
+      "id": "d833126fb10086c2e3ee",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/scarpa-maestrale-2732678.html",
+      "name": "SCARPA MAESTRALE",
+      "brand": "SCARPA",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 515.66,
+          "list_price": 572.95,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/scarpa_maestrale_2732678_thumb_03_20231031104118.png",
+      "image": "images/d833126fb10086c2e3ee.png"
+    },
+    {
+      "id": "309eba87f15a3d78612f",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/k2-dispatch-w-l100.html",
+      "name": "K2 DISPATCH W L100",
+      "brand": "K2",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 344.24,
+          "list_price": 491.76,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/k2_dispatch_w_l100_2544644_thumb_20221115122042.png",
+      "image": "images/309eba87f15a3d78612f.png"
+    },
+    {
+      "id": "e649ecc4c37457661c9f",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-seven-summit-2534698.html",
+      "name": "DYNAFIT SEVEN SUMMIT",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 327.87,
+          "list_price": 409.84,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_seven_summit_2534698_thumb_20221122152648.png",
+      "image": "images/e649ecc4c37457661c9f.png"
+    },
+    {
+      "id": "f93fe0d5d422212d4018",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/lange-xt-3-tour-sport-l99.html",
+      "name": "LANGE XT 3 TOUR SPORT L99",
+      "brand": "LANGE",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 392.62,
+          "list_price": 491.8,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/lange-xt-3-tour-sport-l99-lange-493713-thumb.png",
+      "image": "images/f93fe0d5d422212d4018.png"
+    },
+    {
+      "id": "fb1abd89ac64c9471781",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/scarpa-f1.html",
+      "name": "SCARPA F1",
+      "brand": "SCARPA",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 493.52,
+          "list_price": 548.36,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/scarpa-f1-scarpa-488899-thumb.png",
+      "image": "images/fb1abd89ac64c9471781.png"
+    },
+    {
+      "id": "76c8be936427c939c28b",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/scarpa-maestrale-488898.html",
+      "name": "SCARPA MAESTRALE",
+      "brand": "SCARPA",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 327.05,
+          "list_price": 466.39,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/scarpa-maestrale-scarpa-488898-thumb.png",
+      "image": "images/76c8be936427c939c28b.png"
+    },
+    {
+      "id": "461818bda47a70961f98",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/nordica-strider-95-w-dyn-l100.html",
+      "name": "NORDICA STRIDER 95 W DYN L100",
+      "brand": "NORDICA",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 231.15,
+          "list_price": 385.25,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/nordica-strider-95-w-dyn-l100-nordica-471564-thumb.png",
+      "image": "images/461818bda47a70961f98.png"
+    },
+    {
+      "id": "600b5f7c9bf407cc2d7d",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/atomic-backland-xtd-carbon-120.html",
+      "name": "ATOMIC BACKLAND XTD CARBON 120",
+      "brand": "ATOMIC",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 524.55,
+          "list_price": 655.73,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/atomic_backland_xtd_carbon_120_4469205_thumb_03_20261016101550.png",
+      "image": "images/600b5f7c9bf407cc2d7d.png"
+    },
+    {
+      "id": "59f90f4f493d302c8f5c",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-speed3-sole-set.html",
+      "name": "DYNAFIT SPEED3 SOLE SET",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 26.11,
+          "list_price": 37.3,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_speed3_sole_set_4061799_thumb_03_20260305101604.png",
+      "image": "images/59f90f4f493d302c8f5c.png"
+    },
+    {
+      "id": "8fb4cb756d9939f6579e",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-speed3-gaiter.html",
+      "name": "DYNAFIT SPEED3 GAITER",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 46.65,
+          "list_price": 66.64,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_speed3_gaiter_4061790_thumb_03_20260305101604.png",
+      "image": "images/8fb4cb756d9939f6579e.png"
+    },
+    {
+      "id": "b66ad32fb218eb18f02c",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-speed3-twistfit-set.html",
+      "name": "DYNAFIT SPEED3 TWISTFIT SET",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 36.78,
+          "list_price": 52.54,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_speed3_twistfit_set_4061785_thumb_03_20260305101604.png",
+      "image": "images/b66ad32fb218eb18f02c.png"
+    },
+    {
+      "id": "159b2b930f31285205e0",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-tour2-tongue-set.html",
+      "name": "DYNAFIT TOUR2 TONGUE SET",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 22.09,
+          "list_price": 31.56,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_tour2_tongue_set_4061781_thumb_03_20260305101605.png",
+      "image": "images/159b2b930f31285205e0.png"
+    },
+    {
+      "id": "4d1257ef5bd99032803b",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-tour2-sole-set.html",
+      "name": "DYNAFIT TOUR2 SOLE SET",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 21.8,
+          "list_price": 31.15,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_tour2_sole_set_4061771_thumb_03_20260305101601.png",
+      "image": "images/4d1257ef5bd99032803b.png"
+    },
+    {
+      "id": "4f2bb2db516cb9769258",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-tour2-left-instep-buckle.html",
+      "name": "DYNAFIT TOUR2 LEFT INSTEP BUCKLE",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 6.89,
+          "list_price": 9.84,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_tour2_left_instep_buckle_4061768_thumb_03_20260305101601.png",
+      "image": "images/4f2bb2db516cb9769258.png"
+    },
+    {
+      "id": "fa463cd2570b02d91017",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-tour2-right-instep-buckle.html",
+      "name": "DYNAFIT TOUR2 RIGHT INSTEP BUCKLE",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 6.89,
+          "list_price": 9.84,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_tour2_right_instep_buckle_4061765_thumb_03_20260305101601.png",
+      "image": "images/fa463cd2570b02d91017.png"
+    },
+    {
+      "id": "a7c725377d62455d4b5b",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-tour1-spoiler-set.html",
+      "name": "DYNAFIT TOUR1 SPOILER SET",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 11.76,
+          "list_price": 16.8,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_tour1_spoiler_set_4061760_thumb_03_20260305101601.png",
+      "image": "images/a7c725377d62455d4b5b.png"
+    },
+    {
+      "id": "c70ea0902e5e6a98778c",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-tour1-left-cuff-buckle-set.html",
+      "name": "DYNAFIT TOUR1 LEFT CUFF BUCKLE SET",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 13.77,
+          "list_price": 19.67,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_tour1_left_cuff_buckle_set_4061747_thumb_03_20260305101601.png",
+      "image": "images/c70ea0902e5e6a98778c.png"
+    },
+    {
+      "id": "07d4a3e06042b90558f3",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-tour1-right-cuff-buckle-set.html",
+      "name": "DYNAFIT TOUR1 RIGHT CUFF BUCKLE SET",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 13.77,
+          "list_price": 19.67,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_tour1_right_cuff_buckle_set_4061744_thumb_03_20260305101601.png",
+      "image": "images/07d4a3e06042b90558f3.png"
+    },
+    {
+      "id": "581ce7ea051c275a0e9b",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-speed2-3-spoiler-set.html",
+      "name": "DYNAFIT SPEED2/3 SPOILER SET",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 10.33,
+          "list_price": 14.75,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_speed23_spoiler_set_4061740_thumb_03_20260305101601.png",
+      "image": "images/581ce7ea051c275a0e9b.png"
+    },
+    {
+      "id": "6747895c90252b3a8418",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-tour1-sole-set.html",
+      "name": "DYNAFIT TOUR1 SOLE SET",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 24.1,
+          "list_price": 34.43,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_tour1_sole_set_4061734_thumb_03_20260305101601.png",
+      "image": "images/6747895c90252b3a8418.png"
+    },
+    {
+      "id": "849bb37f99dcf9c47fb2",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-race1-twistfit-set.html",
+      "name": "DYNAFIT RACE1 TWISTFIT SET",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 28.13,
+          "list_price": 46.89,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_race1_twistfit_set_4051324_thumb_03_20260305101407.png",
+      "image": "images/849bb37f99dcf9c47fb2.png"
+    },
+    {
+      "id": "1b813871cef565c8c4cc",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-race1-sole-set.html",
+      "name": "DYNAFIT RACE1 SOLE SET",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 18.69,
+          "list_price": 31.15,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_race1_sole_set_4051288_thumb_03_20260305101408.png",
+      "image": "images/1b813871cef565c8c4cc.png"
+    },
+    {
+      "id": "f25403d278b30db90de9",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-liner-dynafitter-5-w-20.html",
+      "name": "DYNAFIT LINER DYNAFITTER 5 W 2.0",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 93.44,
+          "list_price": 155.74,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_liner_dynafitter_5_w_20_4051277_thumb_03_20260305101407.png",
+      "image": "images/f25403d278b30db90de9.png"
+    },
+    {
+      "id": "0025471982898bb3624a",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-liner-dynafitter-5-w-4051264.html",
+      "name": "DYNAFIT LINER DYNAFITTER 5 W",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 93.44,
+          "list_price": 155.74,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_liner_dynafitter_5_w_4051264_thumb_03_20260305101407.png",
+      "image": "images/0025471982898bb3624a.png"
+    },
+    {
+      "id": "af24d90e98b3347a440d",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-liner-dynafitter-5.html",
+      "name": "DYNAFIT LINER DYNAFITTER 5",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 93.44,
+          "list_price": 155.74,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_liner_dynafitter_5_4051255_thumb_03_20260305101235.png",
+      "image": "images/af24d90e98b3347a440d.png"
+    },
+    {
+      "id": "122a0cbfa045318eaf33",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/dynafit-liner-dynafitter-10-w.html",
+      "name": "DYNAFIT LINER DYNAFITTER 10 W",
+      "brand": "DYNAFIT",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 109.02,
+          "list_price": 155.74,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/dynafit_liner_dynafitter_10_w_3817306_thumb_03_20260305101219.png",
+      "image": "images/122a0cbfa045318eaf33.png"
+    },
+    {
+      "id": "eac9091d9d11001c58ce",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/la-sportiva-vanguard-woman-w01p02-3665237.html",
+      "name": "LA SPORTIVA VANGUARD WOMAN",
+      "brand": "LA SPORTIVA",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 384.43,
+          "list_price": 549.18,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/la_sportiva_vanguard_woman_3665237_thumb_03_20250818165426.png",
+      "image": "images/eac9091d9d11001c58ce.png"
+    },
+    {
+      "id": "08bfb0502e2a4b68fc6b",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/la-sportiva-vanguard-woman-e30p02-3654938.html",
+      "name": "LA SPORTIVA VANGUARD WOMAN",
+      "brand": "LA SPORTIVA",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 384.43,
+          "list_price": 549.18,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/la_sportiva_vanguard_woman_3654938_thumb_03_20250818165426.png",
+      "image": "images/08bfb0502e2a4b68fc6b.png"
+    },
+    {
+      "id": "e6bbd8826292853b3ab6",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/la-sportiva-vanguard-e31y00-3654925.html",
+      "name": "LA SPORTIVA VANGUARD",
+      "brand": "LA SPORTIVA",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 439.34,
+          "list_price": 549.18,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/la_sportiva_vanguard_3654925_thumb_03_20250819104034.png",
+      "image": "images/e6bbd8826292853b3ab6.png"
+    },
+    {
+      "id": "fec605dca9d98a78b186",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/scarpa-phantom-6000-hd-har6-tt12-ac-nero-black-bright-orange-3492654.html",
+      "name": "SCARPA PHANTOM 6000 HD HAR6 TT12 AC",
+      "brand": "SCARPA",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 663.93,
+          "list_price": 761.48,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/scarpa_phantom_6000_hd_har6_tt12_ac_3492654_thumb_03_20260401190023.png",
+      "image": "images/fec605dca9d98a78b186.png"
+    },
+    {
+      "id": "425dff31955c1c456e50",
+      "store": "Nencini Sport",
+      "kind": "Scarponi",
+      "segment": "Alpinismo",
+      "url": "https://www.nencinisport.it/it/scarpa-phantom-8000-thermic-hd-har8-0-gravity-lite-black-bright-orange-3492641.html",
+      "name": "SCARPA PHANTOM 8000 THERMIC HD HAR8 0 GRAVITY LITE",
+      "brand": "SCARPA",
+      "brand_source": "titolo",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 958.28,
+          "list_price": 1064.75,
+          "market": "non confermato"
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.nencinisport.it/images/width-450/format-def/background-def/end/articoli/scarpa_phantom_8000_thermic_hd_har8_0_gravity_lite_3492641_thumb_03_20250828175749.png",
+      "image": "images/425dff31955c1c456e50.png"
     }
   ],
   "last_run": "2026-12-02",
@@ -20499,11 +22188,15 @@ window.SKI_DATA = {
       "kind": "Sci",
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/s/243/sci",
-      "found": 287,
+      "found": 282,
       "expected": 309,
+      "seen": 287,
+      "excluded": 5,
+      "pages": 9,
+      "unpriced": 0,
       "status": "partial",
       "warnings": [
-        "Copertura 287/309; possibili esclusioni o schede non lette"
+        "Schede con prezzo candidato 287/309; possibili schede non estratte"
       ]
     },
     {
@@ -20511,8 +22204,12 @@ window.SKI_DATA = {
       "kind": "Scarponi",
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci",
-      "found": 406,
+      "found": 395,
       "expected": 406,
+      "seen": 406,
+      "excluded": 11,
+      "pages": 12,
+      "unpriced": 0,
       "status": "ok",
       "warnings": []
     },
@@ -20521,8 +22218,12 @@ window.SKI_DATA = {
       "kind": "Sci",
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-alpinismo/465-sci-alpinismo",
-      "found": 90,
+      "found": 89,
       "expected": 90,
+      "seen": 90,
+      "excluded": 1,
+      "pages": 3,
+      "unpriced": 0,
       "status": "ok",
       "warnings": []
     },
@@ -20533,6 +22234,10 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/444-alpinismo/377-scarponi-sci-alpinismo",
       "found": 61,
       "expected": 61,
+      "seen": 61,
+      "excluded": 0,
+      "pages": 2,
+      "unpriced": 0,
       "status": "ok",
       "warnings": []
     },
@@ -20543,10 +22248,14 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/620-usato/624-sci",
       "found": 0,
       "expected": null,
+      "seen": 0,
+      "excluded": 0,
+      "pages": 1,
+      "unpriced": 0,
       "status": "partial",
       "warnings": [
         "Totale dichiarato non rilevato",
-        "Nessun prezzo estratto"
+        "Nessun articolo idoneo estratto"
       ]
     },
     {
@@ -20556,6 +22265,10 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/815-luxury/816-sci-di-lusso",
       "found": 11,
       "expected": 11,
+      "seen": 11,
+      "excluded": 0,
+      "pages": 1,
+      "unpriced": 0,
       "status": "ok",
       "warnings": []
     },
@@ -20576,12 +22289,11 @@ window.SKI_DATA = {
       "kind": "Scarponi",
       "segment": "Alpino",
       "url": "https://www.nencinisport.it/it/sport/sci/scarponi/",
-      "found": 92,
+      "found": 0,
       "expected": null,
-      "status": "partial",
+      "status": "error",
       "warnings": [
-        "Destinazione Italia non confermata; verificare prezzi/IVA.",
-        "Totale dichiarato non rilevato"
+        "HTTP 403"
       ]
     },
     {
@@ -20601,11 +22313,16 @@ window.SKI_DATA = {
       "kind": "Scarponi",
       "segment": "Alpinismo",
       "url": "https://www.nencinisport.it/it/sport/sci-alpinismo-e-freeride/scarponi/",
-      "found": 0,
+      "found": 56,
       "expected": null,
-      "status": "error",
+      "seen": 56,
+      "excluded": 0,
+      "pages": 2,
+      "unpriced": 0,
+      "status": "partial",
       "warnings": [
-        "HTTP 403"
+        "Destinazione Italia non confermata; verificare prezzi/IVA.",
+        "Totale dichiarato non rilevato"
       ]
     },
     {
@@ -20621,5 +22338,347 @@ window.SKI_DATA = {
       ]
     }
   ],
-  "initial_sample": false
+  "initial_sample": false,
+  "excluded_archive": [
+    {
+      "id": "115107fd724e7e6da397",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/188-abbigliamento-sci/192-tute-gara-e-shorts/568291-tuta-discesa-intera-da-gara.html",
+      "name": "TUTA DISCESA INTERA DA GARA Sci Alpino",
+      "brand": "Non classificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 285.0,
+          "list_price": 356.5
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/63761-home_default/568291-tuta-discesa-intera-da-gara.jpg",
+      "image": "images/115107fd724e7e6da397.webp"
+    },
+    {
+      "id": "0da1e1bd133a0e3c7f8b",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/188-abbigliamento-sci/192-tute-gara-e-shorts/568292-tuta-discesa-intera-da-gara.html",
+      "name": "TUTA DISCESA INTERA DA GARA Sci Alpino",
+      "brand": "Non classificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 285.0,
+          "list_price": 356.5
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/63765-home_default/568292-tuta-discesa-intera-da-gara.jpg",
+      "image": "images/0da1e1bd133a0e3c7f8b.webp"
+    },
+    {
+      "id": "9f5baafd664dd93057ee",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/644-sci/531020-bc-80-positrack-bc-auto.html",
+      "name": "BC 80 POSITRACK - BC AUTO",
+      "brand": "Non classificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 299.0,
+          "list_price": 430.0
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/62854-home_default/531020-bc-80-positrack-bc-auto.jpg",
+      "image": "images/9f5baafd664dd93057ee.webp"
+    },
+    {
+      "id": "243eb29ca09482590880",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/644-sci/548323-delta-sport-r-skin-stiff-flat.html",
+      "name": "DELTA SPORT R-SKIN STIFF",
+      "brand": "Non classificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 196.0,
+          "list_price": 280.0
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/62839-home_default/548323-delta-sport-r-skin-stiff-flat.jpg",
+      "image": "images/243eb29ca09482590880.webp"
+    },
+    {
+      "id": "d146f0575e96d7a6552d",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/152-accessori-sci/384-sacche-portasci/572470-double-ski-bag.html",
+      "name": "Porta Sci DOUBLE SKI BAG Sci Alpino e Alpinismo",
+      "brand": "Non classificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 89.0,
+          "list_price": 99.99
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/72435-home_default/572470-double-ski-bag.jpg",
+      "image": "images/d146f0575e96d7a6552d.webp"
+    },
+    {
+      "id": "1153f7709b21d37f5401",
+      "store": "Bottero Ski",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531054-x-ium-carbon-premium-ska.html",
+      "name": "X-IUM CARBON PREMIUM+ SKATE",
+      "brand": "Non classificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 455.0,
+          "list_price": 700.0
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/109774-home_default/531054-x-ium-carbon-premium-ska.jpg",
+      "image": "images/1153f7709b21d37f5401.webp"
+    },
+    {
+      "id": "787a171a79a3f99baa96",
+      "store": "Bottero Ski",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531055-x-ium-carbon-premium-sc.html",
+      "name": "X-IUM CARBON PREMIUM+ SC",
+      "brand": "Non classificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 455.0,
+          "list_price": 700.0
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/111046-home_default/531055-x-ium-carbon-premium-sc.jpg",
+      "image": "images/787a171a79a3f99baa96.webp"
+    },
+    {
+      "id": "4394e11ea7e684c6802d",
+      "store": "Bottero Ski",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531056-x-ium-carbon-premium-clas.html",
+      "name": "X-IUM CARBON PREMIUM CLASSIC",
+      "brand": "Non classificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 239.0,
+          "list_price": 370.0
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/111600-home_default/531056-x-ium-carbon-premium-clas.jpg",
+      "image": "images/4394e11ea7e684c6802d.webp"
+    },
+    {
+      "id": "59777b724ad569a49c37",
+      "store": "Bottero Ski",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531057-x-ium-wcs-classic.html",
+      "name": "X-IUM WCS CLASSIC",
+      "brand": "Non classificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 195.0,
+          "list_price": 300.0
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/110183-home_default/531057-x-ium-wcs-classic.jpg",
+      "image": "images/59777b724ad569a49c37.webp"
+    },
+    {
+      "id": "d3410c04447da6d11cca",
+      "store": "Bottero Ski",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/531058-x-ium-wcs-classic-fw.html",
+      "name": "X-IUM WCS CLASSIC FW",
+      "brand": "Non classificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 195.0,
+          "list_price": 300.0
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/109853-home_default/531058-x-ium-wcs-classic-fw.jpg",
+      "image": "images/d3410c04447da6d11cca.webp"
+    },
+    {
+      "id": "1fe123d6aff0a9216b20",
+      "store": "Bottero Ski",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531059-x-ium-carbon-premium-cla.html",
+      "name": "X-IUM CARBON PREMIUM+ CLASSIC",
+      "brand": "Non classificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 309.0,
+          "list_price": 480.0
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/111618-home_default/531059-x-ium-carbon-premium-cla.jpg",
+      "image": "images/1fe123d6aff0a9216b20.webp"
+    },
+    {
+      "id": "c033f2794eb87d9a5b04",
+      "store": "Bottero Ski",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531060-x-ium-carbon-premium-skat.html",
+      "name": "X-IUM CARBON PREMIUM SKATE",
+      "brand": "Non classificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 383.0,
+          "list_price": 590.0
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/109765-home_default/531060-x-ium-carbon-premium-skat.jpg",
+      "image": "images/c033f2794eb87d9a5b04.webp"
+    },
+    {
+      "id": "eb38db6e8f823fddcf8e",
+      "store": "Bottero Ski",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/531061-x-ium-wcs-skate.html",
+      "name": "X-IUM WCS SKATE",
+      "brand": "Non classificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 259.0,
+          "list_price": 400.0
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/110276-home_default/531061-x-ium-wcs-skate.jpg",
+      "image": "images/eb38db6e8f823fddcf8e.webp"
+    },
+    {
+      "id": "3466c45514eca03d5ebd",
+      "store": "Bottero Ski",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna/531062-x-ium-wcs-skate-fw.html",
+      "name": "X-IUM WCS SKATE FW",
+      "brand": "Non classificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 259.0,
+          "list_price": 400.0
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/111585-home_default/531062-x-ium-wcs-skate-fw.jpg",
+      "image": "images/3466c45514eca03d5ebd.webp"
+    },
+    {
+      "id": "341618e788434ee81609",
+      "store": "Bottero Ski",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/531084-x-ium-junior-cl.html",
+      "name": "X-IUM JUNIOR CL",
+      "brand": "Non classificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 79.0,
+          "list_price": 125.0
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/109967-home_default/531084-x-ium-junior-cl.jpg",
+      "image": "images/341618e788434ee81609.webp"
+    },
+    {
+      "id": "bdf7313389b578c4ad78",
+      "store": "Bottero Ski",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior/531085-x-ium-junior-sc.html",
+      "name": "X-IUM JUNIOR SC",
+      "brand": "Non classificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 97.0,
+          "list_price": 150.0
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/111472-home_default/531085-x-ium-junior-sc.jpg",
+      "image": "images/bdf7313389b578c4ad78.webp"
+    },
+    {
+      "id": "c369ab1877fda87b596f",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpinismo",
+      "url": "https://www.botteroski.com/it/444-sci-alpinismo/465-sci-alpinismo/570545-jacket-ms-explorair-3l.html",
+      "name": "JACKET MS EXPLORAIR 3L",
+      "brand": "Non classificato",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 239.0,
+          "list_price": 299.9
+        }
+      ],
+      "last_seen": "2026-12-02",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/71187-home_default/570545-jacket-ms-explorair-3l.jpg",
+      "image": "images/c369ab1877fda87b596f.jpg"
+    }
+  ]
 };
