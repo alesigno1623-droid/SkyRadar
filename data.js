@@ -308,32 +308,6 @@ window.SKI_DATA = {
       "image": "images/837aaccaffb6a52562b6.webp"
     },
     {
-      "id": "797201ed1823413fb731",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/568755-porsche-8-series-sw-bb-pr-protector-evo-pr-13-gw.html",
-      "name": "Sci PORSCHE 8 SERIES + Attacchi PROTECTOR EVO PR 13 GW All Mountain | 2027",
-      "brand": "HEAD",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 1155.0,
-          "list_price": 1650.0
-        },
-        {
-          "date": "2026-12-03",
-          "price": 1155.0,
-          "list_price": 1650.0
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/62946-home_default/568755-porsche-8-series-sw-bb-pr-protector-evo-pr-13-gw.jpg",
-      "image": "images/797201ed1823413fb731.webp"
-    },
-    {
       "id": "1920028b87700dc07fb9",
       "store": "Bottero Ski",
       "kind": "Sci",
@@ -436,32 +410,6 @@ window.SKI_DATA = {
       "status": "observed",
       "image_url": "https://www.botteroski.com/62798-home_default/568776-shape-vx-r-lyt-pr-r-pr-11-gw.jpg",
       "image": "images/6f620fdefcc1384a18e2.webp"
-    },
-    {
-      "id": "241b91b883f59845e410",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/644-sci/507501-phoenix-72-ca-tpc11-demo-w.html",
-      "name": "Sci PHOENIX 72 CA + TPC11 DEMO W Donna",
-      "brand": "BLIZZARD",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 419.0,
-          "list_price": 600.0
-        },
-        {
-          "date": "2026-12-03",
-          "price": 419.0,
-          "list_price": 600.0
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/62698-home_default/507501-phoenix-72-ca-tpc11-demo-w.jpg",
-      "image": "images/241b91b883f59845e410.webp"
     },
     {
       "id": "3f4c10cfb508f4718c12",
@@ -670,58 +618,6 @@ window.SKI_DATA = {
       "status": "observed",
       "image_url": "https://www.botteroski.com/62190-home_default/507512-firebird-comp-jr-fdt-jr-45.jpg",
       "image": "images/ca8e010113c856a5b852.webp"
-    },
-    {
-      "id": "519a0acdd1eb49938a14",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/644-sci/507476-anomaly-94-flat.html",
-      "name": "Sci ANOMALY 94 (FLAT)",
-      "brand": "BLIZZARD",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 675.0,
-          "list_price": 750.0
-        },
-        {
-          "date": "2026-12-03",
-          "price": 675.0,
-          "list_price": 750.0
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/62528-home_default/507476-anomaly-94-flat.jpg",
-      "image": "images/519a0acdd1eb49938a14.webp"
-    },
-    {
-      "id": "c79b3ff8daa3ff85e3dd",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/644-sci/507478-stormbird-72-ca-tpc11-demo.html",
-      "name": "Sci STORMBIRD 72 CA + TPC11 DEMO All Montain",
-      "brand": "BLIZZARD",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 434.0,
-          "list_price": 620.0
-        },
-        {
-          "date": "2026-12-03",
-          "price": 434.0,
-          "list_price": 620.0
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/62687-home_default/507478-stormbird-72-ca-tpc11-demo.jpg",
-      "image": "images/c79b3ff8daa3ff85e3dd.webp"
     },
     {
       "id": "6f936f79d5d66daf6c99",
@@ -2102,32 +1998,6 @@ window.SKI_DATA = {
       "image": "images/4380365b1c7c794d3dc4.jpg"
     },
     {
-      "id": "e25c7ad65bf3dfe8adc6",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/454742-sci-bottero-ski-limonetto-con-v412-con-piastra-wc-race-duo-v10.html",
-      "name": "Sci Bottero Ski Limonetto con attacchi V412 con piastra WC Race Duo V10",
-      "brand": "BOTTERO SKI",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 556.0,
-          "list_price": 927.0
-        },
-        {
-          "date": "2026-12-03",
-          "price": 556.0,
-          "list_price": 927.0
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/38366-home_default/454742-sci-bottero-ski-limonetto-con-v412-con-piastra-wc-race-duo-v10.jpg",
-      "image": "images/e25c7ad65bf3dfe8adc6.webp"
-    },
-    {
       "id": "656c92f1640c1d7c2b7c",
       "store": "Bottero Ski",
       "kind": "Sci",
@@ -2152,32 +2022,6 @@ window.SKI_DATA = {
       "status": "observed",
       "image_url": "https://www.botteroski.com/47545-home_default/467383-sci-head-wc-rebels-e-race-rp-evo-14-con-attacchi-freeflex-st14.jpg",
       "image": "images/656c92f1640c1d7c2b7c.webp"
-    },
-    {
-      "id": "2863b6603b55f79da286",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/152-accessori-sci/179-bastoni/468616-bastoni-sci-leki-rider-jr.html",
-      "name": "RIDER",
-      "brand": "LEKI",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 16.0,
-          "list_price": 20.0
-        },
-        {
-          "date": "2026-12-03",
-          "price": 16.0,
-          "list_price": 20.0
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/59052-home_default/468616-bastoni-sci-leki-rider-jr.jpg",
-      "image": "images/2863b6603b55f79da286.webp"
     },
     {
       "id": "571a0e482e89e51b65f8",
@@ -3116,32 +2960,6 @@ window.SKI_DATA = {
       "image": "images/71b532f081bed3159df1.webp"
     },
     {
-      "id": "1957932651c58993550f",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/644-sci/495072-sci-rossignol-react-rtx-xpress-rtl-con-attacchi-xpress-10-gw-b83.html",
-      "name": "Sci REACT RTX XPRESS RTL + XPRESS 10 GW - 2026",
-      "brand": "ROSSIGNOL",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 243.0,
-          "list_price": 375.0
-        },
-        {
-          "date": "2026-12-03",
-          "price": 243.0,
-          "list_price": 375.0
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/64997-home_default/495072-sci-rossignol-react-rtx-xpress-rtl-con-attacchi-xpress-10-gw-b83.jpg",
-      "image": "images/1957932651c58993550f.webp"
-    },
-    {
       "id": "0bbb08d814a6884a5516",
       "store": "Bottero Ski",
       "kind": "Sci",
@@ -3454,32 +3272,6 @@ window.SKI_DATA = {
       "image": "images/5e58fb9a7381964d434f.webp"
     },
     {
-      "id": "cadea37d47c1db22e8fb",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/644-sci/495483-sci-fischer-rc4-noize-sl-jr-rc4-z11-ff.html",
-      "name": "Sci RC4 NOIZE SL JR + Attacco RC4 Z11 FREEFLEX",
-      "brand": "FISCHER",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 476.0,
-          "list_price": 680.0
-        },
-        {
-          "date": "2026-12-03",
-          "price": 476.0,
-          "list_price": 680.0
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/59089-home_default/495483-sci-fischer-rc4-noize-sl-jr-rc4-z11-ff.jpg",
-      "image": "images/cadea37d47c1db22e8fb.webp"
-    },
-    {
       "id": "63b2fc4593cc686b79a1",
       "store": "Bottero Ski",
       "kind": "Sci",
@@ -3532,32 +3324,6 @@ window.SKI_DATA = {
       "image": "images/23d180b6ce2e584ee269.webp"
     },
     {
-      "id": "dd806a7fcc284e1ab599",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/644-sci/496802-sci-atomic-redster-g7-rvsk-l.html",
-      "name": "SCI ATOMIC REDSTER G7 RVSK LCO",
-      "brand": "ATOMIC",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 559.0,
-          "list_price": 799.99
-        },
-        {
-          "date": "2026-12-03",
-          "price": 559.0,
-          "list_price": 799.99
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/64146-home_default/496802-sci-atomic-redster-g7-rvsk-l.jpg",
-      "image": "images/dd806a7fcc284e1ab599.webp"
-    },
-    {
       "id": "c7fd7eb70bbe86898bf3",
       "store": "Bottero Ski",
       "kind": "Sci",
@@ -3582,32 +3348,6 @@ window.SKI_DATA = {
       "status": "observed",
       "image_url": "https://www.botteroski.com/68128-home_default/496832-sci-head-wc-rebels-xr-lyt.jpg",
       "image": "images/c7fd7eb70bbe86898bf3.webp"
-    },
-    {
-      "id": "0e3e252703fdfa1d6ff9",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/496846-sci-head-supershape-e-magnum.html",
-      "name": "Sci SUPERSHAPE E-MAGNUM + Attacco PROTECTOR EVO 13 PR GW Race Carve | 2027",
-      "brand": "HEAD",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 665.0,
-          "list_price": 950.0
-        },
-        {
-          "date": "2026-12-03",
-          "price": 665.0,
-          "list_price": 950.0
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/67288-home_default/496846-sci-head-supershape-e-magnum.jpg",
-      "image": "images/0e3e252703fdfa1d6ff9.webp"
     },
     {
       "id": "da79826f4f884ad42850",
@@ -3842,32 +3582,6 @@ window.SKI_DATA = {
       "status": "observed",
       "image_url": "https://www.botteroski.com/73219-home_default/505727-hero-gs-pro-126-171-r21-pro-nx-10-gw-b73.jpg",
       "image": "images/6d32cad651d790018a93.webp"
-    },
-    {
-      "id": "dbccb2b01cc55671d04b",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/188-abbigliamento-sci/194-guanti-sci/505778-reusch-rampage-r-tex-xt.html",
-      "name": "REUSCH RAMPAGE R-TEX® XT",
-      "brand": "REUSCH",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 56.0,
-          "list_price": 70.0
-        },
-        {
-          "date": "2026-12-03",
-          "price": 56.0,
-          "list_price": 70.0
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/62307-home_default/505778-reusch-rampage-r-tex-xt.jpg",
-      "image": "images/dbccb2b01cc55671d04b.webp"
     },
     {
       "id": "5411a46b0ffe096353b2",
@@ -4234,32 +3948,6 @@ window.SKI_DATA = {
       "image": "images/b6b4f344c8dada6e3857.webp"
     },
     {
-      "id": "70a48feb00a5a0dd23c1",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/188-abbigliamento-sci/190-pantaloni-sci-uomo/507197-pantalon-de-ski.html",
-      "name": "PANTALON DE SKI",
-      "brand": "WATTS RIDE THE DIFFERENT",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 159.0,
-          "list_price": 199.99
-        },
-        {
-          "date": "2026-12-03",
-          "price": 159.0,
-          "list_price": 199.99
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/71261-home_default/507197-pantalon-de-ski.jpg",
-      "image": "images/70a48feb00a5a0dd23c1.webp"
-    },
-    {
       "id": "a0114a8f90a887b34a8e",
       "store": "Bottero Ski",
       "kind": "Sci",
@@ -4338,32 +4026,6 @@ window.SKI_DATA = {
       "image": "images/816870f4aa5f148ae2a7.webp"
     },
     {
-      "id": "9585490fac258d4c2a2a",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/644-sci/548249-arcade-94-open-flat-senza-att.html",
-      "name": "Sci ARCADE 94 OPEN",
-      "brand": "ROSSIGNOL",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 553.0,
-          "list_price": 790.0
-        },
-        {
-          "date": "2026-12-03",
-          "price": 553.0,
-          "list_price": 790.0
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/62847-home_default/548249-arcade-94-open-flat-senza-att.jpg",
-      "image": "images/9585490fac258d4c2a2a.jpg"
-    },
-    {
       "id": "4d0eac692ec8f9485add",
       "store": "Bottero Ski",
       "kind": "Sci",
@@ -4414,58 +4076,6 @@ window.SKI_DATA = {
       "status": "observed",
       "image_url": "https://www.botteroski.com/74742-home_default/549897-laser-sc-srt-speed-srt-12.jpg",
       "image": "images/fbe1fcc95472618ef755.webp"
-    },
-    {
-      "id": "7344df330ee4de90b467",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/144-caschi-da-sci/232-caschi-sci-senior/550289-revent-lite.html",
-      "name": "REVENT LITE+",
-      "brand": "ATOMIC",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 103.0,
-          "list_price": 129.99
-        },
-        {
-          "date": "2026-12-03",
-          "price": 103.0,
-          "list_price": 129.99
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/72422-home_default/550289-revent-lite.jpg",
-      "image": "images/7344df330ee4de90b467.webp"
-    },
-    {
-      "id": "21a3425ee844f3419917",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/144-caschi-da-sci/232-caschi-sci-senior/550290-revent-lite.html",
-      "name": "REVENT LITE+",
-      "brand": "ATOMIC",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 103.0,
-          "list_price": 129.99
-        },
-        {
-          "date": "2026-12-03",
-          "price": 103.0,
-          "list_price": 129.99
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/72426-home_default/550290-revent-lite.jpg",
-      "image": "images/21a3425ee844f3419917.webp"
     },
     {
       "id": "dc29896991c5d35403bb",
@@ -5040,32 +4650,6 @@ window.SKI_DATA = {
       "image": "images/989963cb594aabe0f525.jpg"
     },
     {
-      "id": "8aa290e12a34072bc6e1",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/143-occhiali-e-maschere-da-sci/242-maschere/568901-abyss-prizm-snow-sappire-iridium.html",
-      "name": "ABYSS PRIZM SNOW SAPPIRE IRIDIUM",
-      "brand": "OAKLEY",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 144.0,
-          "list_price": 181.0
-        },
-        {
-          "date": "2026-12-03",
-          "price": 144.0,
-          "list_price": 181.0
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/109560-home_default/568901-abyss-prizm-snow-sappire-iridium.jpg",
-      "image": "images/8aa290e12a34072bc6e1.jpg"
-    },
-    {
       "id": "74b0e37def9f3bc9ef18",
       "store": "Bottero Ski",
       "kind": "Sci",
@@ -5610,32 +5194,6 @@ window.SKI_DATA = {
       "status": "observed",
       "image_url": "https://www.botteroski.com/90654-home_default/572414-bent-chetler-mini-153-163.jpg",
       "image": "images/a161dde19a9b2e075318.webp"
-    },
-    {
-      "id": "0cfb22f6e7c4ec9b3376",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/572415-bent-chetler-mini-133-143.html",
-      "name": "Sci BENT CHETLER MINI 133-143 Freeride Junior",
-      "brand": "ATOMIC",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 216.0,
-          "list_price": 309.99
-        },
-        {
-          "date": "2026-12-03",
-          "price": 216.0,
-          "list_price": 309.99
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/90657-home_default/572415-bent-chetler-mini-133-143.jpg",
-      "image": "images/0cfb22f6e7c4ec9b3376.jpg"
     },
     {
       "id": "f6fee9549b19e12a4dfe",
@@ -13854,32 +13412,6 @@ window.SKI_DATA = {
       "image": "images/cf7c7f5c758519578e6e.webp"
     },
     {
-      "id": "14f8884d8e12486d52f4",
-      "store": "Bottero Ski",
-      "kind": "Scarponi",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/883-outlet-days-rossignol/530729-alltrack-el-130lt-lv-gw.html",
-      "name": "Scarponi scialpinismo ALLTRACK EL 130LT LV GW-M GREY - Inverno 2024 | 2025",
-      "brand": "ROSSIGNOL",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 518.0,
-          "list_price": 740.0
-        },
-        {
-          "date": "2026-12-03",
-          "price": 518.0,
-          "list_price": 740.0
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/144033-home_default/530729-alltrack-el-130lt-lv-gw.jpg",
-      "image": "images/14f8884d8e12486d52f4.webp"
-    },
-    {
       "id": "c41d8d545b922e2b49fe",
       "store": "Bottero Ski",
       "kind": "Scarponi",
@@ -17882,32 +17414,6 @@ window.SKI_DATA = {
       "status": "observed",
       "image_url": "https://www.botteroski.com/42127-home_default/459930-sci-alpinismo-kastle-tx87-up-inverno-2022.jpg",
       "image": "images/d5a3633f199e4a44e936.jpg"
-    },
-    {
-      "id": "db685d8273ade9d6c71e",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpinismo",
-      "url": "https://www.botteroski.com/it/823-botteroski/825-sci-botteroski/455091-sci-alpinismo-bottero-ski-xplorer-85.html",
-      "name": "Sci alpinismo Bottero Ski Xplorer 85",
-      "brand": "BOTTERO SKI",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 546.0,
-          "list_price": 780.0
-        },
-        {
-          "date": "2026-12-03",
-          "price": 546.0,
-          "list_price": 780.0
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/38651-home_default/455091-sci-alpinismo-bottero-ski-xplorer-85.jpg",
-      "image": "images/db685d8273ade9d6c71e.webp"
     },
     {
       "id": "48078850d128a277c319",
@@ -25003,32 +24509,6 @@ window.SKI_DATA = {
       "image": "images/52264a3115cf585a5757.png"
     },
     {
-      "id": "84bdf037e2b5807d4b47",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/152-accessori-sci/150-protezioni-sci-e-snowboard/484125-protezione-energiapura-long-back-protector-adj-genesis.html",
-      "name": "LONG BACK PROTECTOR",
-      "brand": "ENERGIAPURA",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-02",
-          "price": 98.0,
-          "list_price": 123.5
-        },
-        {
-          "date": "2026-12-03",
-          "price": 98.0,
-          "list_price": 123.5
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/54163-home_default/484125-protezione-energiapura-long-back-protector-adj-genesis.jpg",
-      "image": "images/84bdf037e2b5807d4b47.webp"
-    },
-    {
       "id": "cf1ddb423524b691f8e1",
       "store": "Nencini Sport",
       "kind": "Scarponi",
@@ -26261,27 +25741,6 @@ window.SKI_DATA = {
       "image": "images/425dff31955c1c456e50.png"
     },
     {
-      "id": "ccca822d0a1ea03cbf05",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/495474-sci-fischer-rc4-wc-noize-gs-m-plate-z18-w.html",
-      "name": "Sci Fischer RC4 WC NOIZE GS M-PLATE + Z18 W",
-      "brand": "FISCHER",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-03",
-          "price": 1005.5,
-          "list_price": 1470.0
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/59194-home_default/495474-sci-fischer-rc4-wc-noize-gs-m-plate-z18-w.jpg",
-      "image": "images/ccca822d0a1ea03cbf05.webp"
-    },
-    {
       "id": "d61e4df7fd44bae96e22",
       "store": "Bottero Ski",
       "kind": "Sci",
@@ -26702,27 +26161,6 @@ window.SKI_DATA = {
       "image": "images/34df8de4e71e3e1ea05f.jpg"
     },
     {
-      "id": "130beca1debc255ec38f",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/491121-scarpone-sci-head-kaliber-9-w-r-mv-gw-boa.html",
-      "name": "Scarpone Sci Head KALIBER 9 W R MV GW BOA",
-      "brand": "HEAD",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-03",
-          "price": 325.0,
-          "list_price": 500.0
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/59198-home_default/491121-scarpone-sci-head-kaliber-9-w-r-mv-gw-boa.jpg",
-      "image": "images/130beca1debc255ec38f.webp"
-    },
-    {
       "id": "d47a78159fc1f9b03e74",
       "store": "Bottero Ski",
       "kind": "Sci",
@@ -26889,27 +26327,6 @@ window.SKI_DATA = {
       "status": "observed",
       "image_url": "https://www.botteroski.com/75285-home_default/568761-discovery-74-sport-am-bb-pr-pr-11-gw.jpg",
       "image": "images/9c248f356ad28a8ac287.jpg"
-    },
-    {
-      "id": "0373f655ea8f2c8c9f2d",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/491415-sci-head-kore-x-74-r-lyt.html",
-      "name": "Sci Head Kore X 74 R + Lyt",
-      "brand": "HEAD",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-03",
-          "price": 309.0,
-          "list_price": 480.0
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/60713-home_default/491415-sci-head-kore-x-74-r-lyt.jpg",
-      "image": "images/0373f655ea8f2c8c9f2d.webp"
     },
     {
       "id": "1d7047953ea6dacb9461",
@@ -27395,27 +26812,6 @@ window.SKI_DATA = {
       "image": "images/0a6af4f0b673ea5a0a2c.webp"
     },
     {
-      "id": "f37bcaca96bcf68cf082",
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino",
-      "url": "https://www.botteroski.com/it/163-sci/160-donna/491333-sci-head-e-super-joy-sw-slr.html",
-      "name": "Sci Head Super Joy W + PROTECTOR SLR 11 GW",
-      "brand": "HEAD",
-      "brand_source": "scheda",
-      "history": [
-        {
-          "date": "2026-12-03",
-          "price": 519.0,
-          "list_price": 800.0
-        }
-      ],
-      "last_seen": "2026-12-03",
-      "status": "observed",
-      "image_url": "https://www.botteroski.com/59205-home_default/491333-sci-head-e-super-joy-sw-slr.jpg",
-      "image": "images/f37bcaca96bcf68cf082.webp"
-    },
-    {
       "id": "5289ccbfa1fea31a1967",
       "store": "Bottero Ski",
       "kind": "Sci",
@@ -27771,6 +27167,79 @@ window.SKI_DATA = {
       "status": "observed",
       "image_url": "https://www.botteroski.com/70990-home_default/572423-scarponi-redster-tj-60-race.jpg",
       "image": "images/76e4bd35a9a7385ecaa7.webp"
+    },
+    {
+      "id": "797201ed1823413fb731",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/543-All-mountain/568755-porsche-8-series-sw-bb-pr-protector-evo-pr-13-gw.html",
+      "name": "PORSCHE 8 SERIES + PROT. EVO PR 13 GW | 2027",
+      "brand": "HEAD",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 1155.0,
+          "list_price": 1650.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 1155.0,
+          "list_price": 1650.0
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/62946-home_default/568755-porsche-8-series-sw-bb-pr-protector-evo-pr-13-gw.jpg",
+      "image": "images/797201ed1823413fb731.webp"
+    },
+    {
+      "id": "0e3e252703fdfa1d6ff9",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs/496846-sci-head-supershape-e-magnum.html",
+      "name": "SUPERSHAPE E-MAGNUM + PROT. EVO 13 PR GW | 2027",
+      "brand": "HEAD",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 665.0,
+          "list_price": 950.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 665.0,
+          "list_price": 950.0
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/67288-home_default/496846-sci-head-supershape-e-magnum.jpg",
+      "image": "images/0e3e252703fdfa1d6ff9.webp"
+    },
+    {
+      "id": "f37bcaca96bcf68cf082",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/160-donna/491333-sci-head-e-super-joy-sw-slr.html",
+      "name": "azzurro",
+      "brand": "HEAD",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-03",
+          "price": 519.0,
+          "list_price": 800.0
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/59205-home_default/491333-sci-head-e-super-joy-sw-slr.jpg",
+      "image": "images/f37bcaca96bcf68cf082.webp"
     }
   ],
   "last_run": "2026-12-03",
@@ -27780,10 +27249,10 @@ window.SKI_DATA = {
       "kind": "Sci",
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/s/243/sci",
-      "found": 282,
+      "found": 266,
       "expected": 309,
       "seen": 287,
-      "excluded": 5,
+      "excluded": 21,
       "pages": 9,
       "unpriced": 0,
       "status": "partial",
@@ -27798,24 +27267,22 @@ window.SKI_DATA = {
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci",
       "found": 394,
       "expected": 406,
-      "seen": 405,
-      "excluded": 11,
+      "seen": 406,
+      "excluded": 12,
       "pages": 12,
       "unpriced": 0,
-      "status": "partial",
-      "warnings": [
-        "Schede con prezzo candidato 405/406; possibili schede non estratte"
-      ]
+      "status": "ok",
+      "warnings": []
     },
     {
       "store": "Bottero Ski",
       "kind": "Sci",
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-alpinismo/465-sci-alpinismo",
-      "found": 89,
+      "found": 88,
       "expected": 90,
       "seen": 90,
-      "excluded": 1,
+      "excluded": 2,
       "pages": 3,
       "unpriced": 0,
       "status": "ok",
@@ -27857,10 +27324,10 @@ window.SKI_DATA = {
       "kind": "Sci",
       "segment": "Luxury",
       "url": "https://www.botteroski.com/it/815-luxury/816-sci-di-lusso",
-      "found": 11,
+      "found": 9,
       "expected": 11,
       "seen": 11,
-      "excluded": 0,
+      "excluded": 2,
       "pages": 1,
       "unpriced": 0,
       "status": "ok",
@@ -27931,10 +27398,10 @@ window.SKI_DATA = {
       "kind": "Sci",
       "segment": "Alpino / Race-carve-sl-gs",
       "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs",
-      "found": 100,
+      "found": 99,
       "expected": 100,
       "seen": 100,
-      "excluded": 0,
+      "excluded": 1,
       "pages": 3,
       "unpriced": 0,
       "status": "ok",
@@ -27945,10 +27412,10 @@ window.SKI_DATA = {
       "kind": "Sci",
       "segment": "Alpino / All-mountain",
       "url": "https://www.botteroski.com/it/163-sci/543-All-mountain",
-      "found": 47,
+      "found": 46,
       "expected": 47,
       "seen": 47,
-      "excluded": 0,
+      "excluded": 1,
       "pages": 2,
       "unpriced": 0,
       "status": "ok",
@@ -27959,10 +27426,10 @@ window.SKI_DATA = {
       "kind": "Sci",
       "segment": "Alpino / Allround",
       "url": "https://www.botteroski.com/it/163-sci/155-Allround",
-      "found": 76,
+      "found": 75,
       "expected": 76,
       "seen": 76,
-      "excluded": 0,
+      "excluded": 1,
       "pages": 3,
       "unpriced": 0,
       "status": "ok",
@@ -27987,10 +27454,10 @@ window.SKI_DATA = {
       "kind": "Sci",
       "segment": "Alpino / Coppa-del-mondo",
       "url": "https://www.botteroski.com/it/163-sci/391-Coppa-del-mondo",
-      "found": 33,
+      "found": 32,
       "expected": 33,
       "seen": 33,
-      "excluded": 0,
+      "excluded": 1,
       "pages": 1,
       "unpriced": 0,
       "status": "ok",
@@ -28032,10 +27499,10 @@ window.SKI_DATA = {
       "kind": "Sci",
       "segment": "Alpino / donna",
       "url": "https://www.botteroski.com/it/163-sci/160-donna",
-      "found": 28,
+      "found": 26,
       "expected": 28,
       "seen": 28,
-      "excluded": 0,
+      "excluded": 2,
       "pages": 1,
       "unpriced": 0,
       "status": "ok",
@@ -28046,109 +27513,11 @@ window.SKI_DATA = {
       "kind": "Sci",
       "segment": "Alpino / Sci-junior",
       "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior",
-      "found": 86,
+      "found": 84,
       "expected": 90,
       "seen": 90,
-      "excluded": 4,
+      "excluded": 6,
       "pages": 3,
-      "unpriced": 0,
-      "status": "ok",
-      "warnings": []
-    },
-    {
-      "store": "Bottero Ski",
-      "kind": "Scarponi",
-      "segment": "Alpino / allround",
-      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/225-allround",
-      "found": 115,
-      "expected": 115,
-      "seen": 115,
-      "excluded": 0,
-      "pages": 4,
-      "unpriced": 0,
-      "status": "ok",
-      "warnings": []
-    },
-    {
-      "store": "Bottero Ski",
-      "kind": "Scarponi",
-      "segment": "Alpino / Top-racing",
-      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/227-Top-racing",
-      "found": 64,
-      "expected": 64,
-      "seen": 64,
-      "excluded": 0,
-      "pages": 2,
-      "unpriced": 0,
-      "status": "ok",
-      "warnings": []
-    },
-    {
-      "store": "Bottero Ski",
-      "kind": "Scarponi",
-      "segment": "Alpino / allround-top-level",
-      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level",
-      "found": 89,
-      "expected": 89,
-      "seen": 89,
-      "excluded": 0,
-      "pages": 3,
-      "unpriced": 0,
-      "status": "ok",
-      "warnings": []
-    },
-    {
-      "store": "Bottero Ski",
-      "kind": "Scarponi",
-      "segment": "Alpino / scarponi-donna",
-      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/228-scarponi-donna",
-      "found": 98,
-      "expected": 100,
-      "seen": 100,
-      "excluded": 2,
-      "pages": 3,
-      "unpriced": 0,
-      "status": "ok",
-      "warnings": []
-    },
-    {
-      "store": "Bottero Ski",
-      "kind": "Scarponi",
-      "segment": "Alpino / Freestyle-freeride",
-      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/471-Freestyle-freeride",
-      "found": 29,
-      "expected": 29,
-      "seen": 29,
-      "excluded": 0,
-      "pages": 1,
-      "unpriced": 0,
-      "status": "ok",
-      "warnings": []
-    },
-    {
-      "store": "Bottero Ski",
-      "kind": "Scarponi",
-      "segment": "Alpino / scarponi-junior",
-      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/229-scarponi-junior",
-      "found": 49,
-      "expected": 51,
-      "seen": 51,
-      "excluded": 2,
-      "pages": 2,
-      "unpriced": 0,
-      "status": "ok",
-      "warnings": []
-    },
-    {
-      "store": "Bottero Ski",
-      "kind": "Scarponi",
-      "segment": "Alpino / In-evoluzione",
-      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/224-In-evoluzione",
-      "found": 10,
-      "expected": 10,
-      "seen": 10,
-      "excluded": 0,
-      "pages": 1,
       "unpriced": 0,
       "status": "ok",
       "warnings": []
@@ -28495,6 +27864,537 @@ window.SKI_DATA = {
       "status": "observed",
       "image_url": "https://www.botteroski.com/71187-home_default/570545-jacket-ms-explorair-3l.jpg",
       "image": "images/c369ab1877fda87b596f.jpg"
+    },
+    {
+      "id": "241b91b883f59845e410",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/644-sci/507501-phoenix-72-ca-tpc11-demo-w.html",
+      "name": "Sci PHOENIX 72 CA + TPC11 DEMO W Donna",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 419.0,
+          "list_price": 600.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 419.0,
+          "list_price": 600.0
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/62698-home_default/507501-phoenix-72-ca-tpc11-demo-w.jpg",
+      "image": "images/241b91b883f59845e410.webp"
+    },
+    {
+      "id": "519a0acdd1eb49938a14",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/644-sci/507476-anomaly-94-flat.html",
+      "name": "Sci ANOMALY 94 (FLAT)",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 675.0,
+          "list_price": 750.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 675.0,
+          "list_price": 750.0
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/62528-home_default/507476-anomaly-94-flat.jpg",
+      "image": "images/519a0acdd1eb49938a14.webp"
+    },
+    {
+      "id": "c79b3ff8daa3ff85e3dd",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/644-sci/507478-stormbird-72-ca-tpc11-demo.html",
+      "name": "Sci STORMBIRD 72 CA + TPC11 DEMO All Montain",
+      "brand": "BLIZZARD",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 434.0,
+          "list_price": 620.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 434.0,
+          "list_price": 620.0
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/62687-home_default/507478-stormbird-72-ca-tpc11-demo.jpg",
+      "image": "images/c79b3ff8daa3ff85e3dd.webp"
+    },
+    {
+      "id": "e25c7ad65bf3dfe8adc6",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/454742-sci-bottero-ski-limonetto-con-v412-con-piastra-wc-race-duo-v10.html",
+      "name": "Sci Bottero Ski Limonetto con attacchi V412 con piastra WC Race Duo V10",
+      "brand": "BOTTERO SKI",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 556.0,
+          "list_price": 927.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 556.0,
+          "list_price": 927.0
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/38366-home_default/454742-sci-bottero-ski-limonetto-con-v412-con-piastra-wc-race-duo-v10.jpg",
+      "image": "images/e25c7ad65bf3dfe8adc6.webp"
+    },
+    {
+      "id": "2863b6603b55f79da286",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/152-accessori-sci/179-bastoni/468616-bastoni-sci-leki-rider-jr.html",
+      "name": "RIDER",
+      "brand": "LEKI",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 16.0,
+          "list_price": 20.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 16.0,
+          "list_price": 20.0
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/59052-home_default/468616-bastoni-sci-leki-rider-jr.jpg",
+      "image": "images/2863b6603b55f79da286.webp"
+    },
+    {
+      "id": "1957932651c58993550f",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/644-sci/495072-sci-rossignol-react-rtx-xpress-rtl-con-attacchi-xpress-10-gw-b83.html",
+      "name": "Sci REACT RTX XPRESS RTL + XPRESS 10 GW - 2026",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 243.0,
+          "list_price": 375.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 243.0,
+          "list_price": 375.0
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/64997-home_default/495072-sci-rossignol-react-rtx-xpress-rtl-con-attacchi-xpress-10-gw-b83.jpg",
+      "image": "images/1957932651c58993550f.webp"
+    },
+    {
+      "id": "cadea37d47c1db22e8fb",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/644-sci/495483-sci-fischer-rc4-noize-sl-jr-rc4-z11-ff.html",
+      "name": "Sci RC4 NOIZE SL JR + Attacco RC4 Z11 FREEFLEX",
+      "brand": "FISCHER",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 476.0,
+          "list_price": 680.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 476.0,
+          "list_price": 680.0
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/59089-home_default/495483-sci-fischer-rc4-noize-sl-jr-rc4-z11-ff.jpg",
+      "image": "images/cadea37d47c1db22e8fb.webp"
+    },
+    {
+      "id": "dd806a7fcc284e1ab599",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/644-sci/496802-sci-atomic-redster-g7-rvsk-l.html",
+      "name": "SCI ATOMIC REDSTER G7 RVSK LCO",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 559.0,
+          "list_price": 799.99
+        },
+        {
+          "date": "2026-12-03",
+          "price": 559.0,
+          "list_price": 799.99
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/64146-home_default/496802-sci-atomic-redster-g7-rvsk-l.jpg",
+      "image": "images/dd806a7fcc284e1ab599.webp"
+    },
+    {
+      "id": "dbccb2b01cc55671d04b",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/188-abbigliamento-sci/194-guanti-sci/505778-reusch-rampage-r-tex-xt.html",
+      "name": "REUSCH RAMPAGE R-TEX® XT",
+      "brand": "REUSCH",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 56.0,
+          "list_price": 70.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 56.0,
+          "list_price": 70.0
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/62307-home_default/505778-reusch-rampage-r-tex-xt.jpg",
+      "image": "images/dbccb2b01cc55671d04b.webp"
+    },
+    {
+      "id": "70a48feb00a5a0dd23c1",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/188-abbigliamento-sci/190-pantaloni-sci-uomo/507197-pantalon-de-ski.html",
+      "name": "PANTALON DE SKI",
+      "brand": "WATTS RIDE THE DIFFERENT",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 159.0,
+          "list_price": 199.99
+        },
+        {
+          "date": "2026-12-03",
+          "price": 159.0,
+          "list_price": 199.99
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/71261-home_default/507197-pantalon-de-ski.jpg",
+      "image": "images/70a48feb00a5a0dd23c1.webp"
+    },
+    {
+      "id": "9585490fac258d4c2a2a",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/644-sci/548249-arcade-94-open-flat-senza-att.html",
+      "name": "Sci ARCADE 94 OPEN",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 553.0,
+          "list_price": 790.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 553.0,
+          "list_price": 790.0
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/62847-home_default/548249-arcade-94-open-flat-senza-att.jpg",
+      "image": "images/9585490fac258d4c2a2a.jpg"
+    },
+    {
+      "id": "7344df330ee4de90b467",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/144-caschi-da-sci/232-caschi-sci-senior/550289-revent-lite.html",
+      "name": "REVENT LITE+",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 103.0,
+          "list_price": 129.99
+        },
+        {
+          "date": "2026-12-03",
+          "price": 103.0,
+          "list_price": 129.99
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/72422-home_default/550289-revent-lite.jpg",
+      "image": "images/7344df330ee4de90b467.webp"
+    },
+    {
+      "id": "21a3425ee844f3419917",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/144-caschi-da-sci/232-caschi-sci-senior/550290-revent-lite.html",
+      "name": "REVENT LITE+",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 103.0,
+          "list_price": 129.99
+        },
+        {
+          "date": "2026-12-03",
+          "price": 103.0,
+          "list_price": 129.99
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/72426-home_default/550290-revent-lite.jpg",
+      "image": "images/21a3425ee844f3419917.webp"
+    },
+    {
+      "id": "8aa290e12a34072bc6e1",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/143-occhiali-e-maschere-da-sci/242-maschere/568901-abyss-prizm-snow-sappire-iridium.html",
+      "name": "ABYSS PRIZM SNOW SAPPIRE IRIDIUM",
+      "brand": "OAKLEY",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 144.0,
+          "list_price": 181.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 144.0,
+          "list_price": 181.0
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/109560-home_default/568901-abyss-prizm-snow-sappire-iridium.jpg",
+      "image": "images/8aa290e12a34072bc6e1.jpg"
+    },
+    {
+      "id": "0cfb22f6e7c4ec9b3376",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/572415-bent-chetler-mini-133-143.html",
+      "name": "Sci BENT CHETLER MINI 133-143 Freeride Junior",
+      "brand": "ATOMIC",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 216.0,
+          "list_price": 309.99
+        },
+        {
+          "date": "2026-12-03",
+          "price": 216.0,
+          "list_price": 309.99
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/90657-home_default/572415-bent-chetler-mini-133-143.jpg",
+      "image": "images/0cfb22f6e7c4ec9b3376.jpg"
+    },
+    {
+      "id": "14f8884d8e12486d52f4",
+      "store": "Bottero Ski",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/883-outlet-days-rossignol/530729-alltrack-el-130lt-lv-gw.html",
+      "name": "Scarponi scialpinismo ALLTRACK EL 130LT LV GW-M GREY - Inverno 2024 | 2025",
+      "brand": "ROSSIGNOL",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 518.0,
+          "list_price": 740.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 518.0,
+          "list_price": 740.0
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/144033-home_default/530729-alltrack-el-130lt-lv-gw.jpg",
+      "image": "images/14f8884d8e12486d52f4.webp"
+    },
+    {
+      "id": "db685d8273ade9d6c71e",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpinismo",
+      "url": "https://www.botteroski.com/it/823-botteroski/825-sci-botteroski/455091-sci-alpinismo-bottero-ski-xplorer-85.html",
+      "name": "Sci alpinismo Bottero Ski Xplorer 85",
+      "brand": "BOTTERO SKI",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 546.0,
+          "list_price": 780.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 546.0,
+          "list_price": 780.0
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/38651-home_default/455091-sci-alpinismo-bottero-ski-xplorer-85.jpg",
+      "image": "images/db685d8273ade9d6c71e.webp"
+    },
+    {
+      "id": "84bdf037e2b5807d4b47",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/152-accessori-sci/150-protezioni-sci-e-snowboard/484125-protezione-energiapura-long-back-protector-adj-genesis.html",
+      "name": "LONG BACK PROTECTOR",
+      "brand": "ENERGIAPURA",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 98.0,
+          "list_price": 123.5
+        },
+        {
+          "date": "2026-12-03",
+          "price": 98.0,
+          "list_price": 123.5
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/54163-home_default/484125-protezione-energiapura-long-back-protector-adj-genesis.jpg",
+      "image": "images/84bdf037e2b5807d4b47.webp"
+    },
+    {
+      "id": "ccca822d0a1ea03cbf05",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/495474-sci-fischer-rc4-wc-noize-gs-m-plate-z18-w.html",
+      "name": "Sci Fischer RC4 WC NOIZE GS M-PLATE + Z18 W",
+      "brand": "FISCHER",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-03",
+          "price": 1005.5,
+          "list_price": 1470.0
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/59194-home_default/495474-sci-fischer-rc4-wc-noize-gs-m-plate-z18-w.jpg",
+      "image": "images/ccca822d0a1ea03cbf05.webp"
+    },
+    {
+      "id": "130beca1debc255ec38f",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/491121-scarpone-sci-head-kaliber-9-w-r-mv-gw-boa.html",
+      "name": "Scarpone Sci Head KALIBER 9 W R MV GW BOA",
+      "brand": "HEAD",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-03",
+          "price": 325.0,
+          "list_price": 500.0
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/59198-home_default/491121-scarpone-sci-head-kaliber-9-w-r-mv-gw-boa.jpg",
+      "image": "images/130beca1debc255ec38f.webp"
+    },
+    {
+      "id": "0373f655ea8f2c8c9f2d",
+      "store": "Bottero Ski",
+      "kind": "Sci",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/491415-sci-head-kore-x-74-r-lyt.html",
+      "name": "Sci Head Kore X 74 R + Lyt",
+      "brand": "HEAD",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-03",
+          "price": 309.0,
+          "list_price": 480.0
+        }
+      ],
+      "last_seen": "2026-12-03",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/60713-home_default/491415-sci-head-kore-x-74-r-lyt.jpg",
+      "image": "images/0373f655ea8f2c8c9f2d.webp"
     }
   ]
 };
