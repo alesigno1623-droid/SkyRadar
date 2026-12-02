@@ -33,9 +33,57 @@ def slug_text(url):
     return re.sub(r'[-_/]+',' ',unquote(urlsplit(url).path))
 def is_nordic(name, url='', segment=''):
     return segment.lower() in ('fondo','sci di fondo','nordico') or bool(NORDIC.search(name+' '+slug_text(url)))
-def excluded(name,url='',segment=''):
-    text=' '.join(name.split())
-    return is_nordic(name,url,segment) or bool(EXCLUDE.search(text)) or bool(re.match(r'^(?:attacchi?|bindings?)\b',text,re.I))
+def excluded(name, url='', segment=''):
+    text = ' '.join(name.split())
+    path = unquote(urlsplit(url).path).lower()
+    category = path.rsplit('/', 1)[0]
+
+    if is_nordic(name, url, segment):
+        return True
+
+    if EXCLUDE.search(text):
+        return True
+
+    if re.match(r'^(?:attacchi?|bindings?)\b', text, re.I):
+        return True
+
+    if re.search(
+        r'\b(?:bastoncini|bastoni|portasci|'
+        r'protector|ramponi|pantalon|'
+        r'ski poles|crampons)\b',
+        text, re.I
+    ):
+        return True
+
+    if 'botteroski.com' in urlsplit(url).netloc:
+        if re.search(
+            r'accessori|abbigliamento|protezioni|'
+            r'guanti|snowboard|caschi|fondo|/644-sci',
+            category
+        ):
+            return True
+
+        allowed = (
+            '/387-race-carve-sl-gs',
+            '/543-all-mountain',
+            '/155-allround',
+            '/158-freeride-freestyle',
+            '/391-coppa-del-mondo',
+            '/153-easy-carving',
+            '/693-telemark',
+            '/160-donna',
+            '/435-sci-junior',
+            '/196-scarponi-sci',
+            '/465-sci-alpinismo',
+            '/377-scarponi-sci-alpinismo',
+            '/624-sci',
+            '/816-sci-di-lusso'
+        )
+
+        if not any(x in category for x in allowed):
+            return True
+
+    return False
 BRAND_RE=re.compile(r'(?<![\w])('+BRANDS+r')(?![\w])',re.I)
 ALIASES={'VOLKL':'VÖLKL','STOCKLI':'STÖCKLI','KASTLE':'KÄSTLE'}
 FAMILIES=[(r'\b(?:speedmachine|promachine|pro machine|sportmachine|dobermann|hf elite|unlimited lt|enforcer|santa ana|spitfire|multigara)\b','NORDICA'),(r'\b(?:hero (?:fis|elite|master|athlete|world cup|jr|gs|sl)|alltrack|experience (?:7[0-9]|8[0-9])|forza [0-9]|sender soul)\b','ROSSIGNOL'),(r'\b(?:drs|ds ax|cabrio lv|panterra|il moro|lupo ax|quantum free)\b','DALBELLO'),(r'\b(?:mach1|mach boa|cochise|zero g tour)\b','TECNICA'),(r'\b(?:redster|hawx|backland)\b','ATOMIC'),(r'\b(?:racetiger|deacon|peregrine|mantra)\b','VÖLKL'),(r'\b(?:supershape|raptor wcr|wcr e-|kore|formula rs)\b','HEAD'),(r'\b(?:firebird|rustler|black pearl|anomaly)\b','BLIZZARD'),(r'\b(?:the curv|rc4|transalp)\b','FISCHER'),(r'\b(?:s/pro|s/max|addikt|stance|qst)\b','SALOMON')]
