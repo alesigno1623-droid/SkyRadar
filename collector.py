@@ -61,7 +61,11 @@ def canonical(u):
     p=urlsplit(u); return urlunsplit((p.scheme,p.netloc,p.path,'',''))
 def key(store,u): return hashlib.sha256((store+'|'+canonical(u)).encode()).hexdigest()[:20]
 def item(store,kind,segment,url,name,price,list_price,day):
-    brand=re.search(r'\b('+BRANDS+r')\b',name,re.I)
+        slug = urlsplit(url).path.rsplit('/', 1)[-1]
+        slug = slug.replace('-', ' ').replace('_', ' ')
+        brand = re.search(r'\b('+BRANDS+r')\b', name, re.I)
+        if not brand:
+            brand = re.search(r'\b('+BRANDS+r')\b', slug, re.I)
     return dict(id=key(store,url),store=store,kind=kind,segment=segment,url=canonical(url),name=name,brand=brand.group(0).upper() if brand else 'Non classificato',history=[dict(date=day,price=price,list_price=list_price)],last_seen=day,status='observed')
 
 def robots(base):
