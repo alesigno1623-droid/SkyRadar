@@ -1,54 +1,45 @@
 name: Aggiornamento settimanale prezzi
-
 on:
   schedule:
     - cron: '17 7 * * 5'
   workflow_dispatch:
-
 permissions:
   contents: write
   pages: write
   id-token: write
-
 concurrency:
   group: ski-radar-update
   cancel-in-progress: false
-
 jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 45
-
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
       - name: Installa librerie
         run: pip install -r requirements.txt
-
+      - name: Test del raccoglitore
+        run: python -m unittest -v test_collector
       - name: Installa Chromium
         run: python -m playwright install --with-deps chromium
-
       - name: Raccogli prezzi e immagini
         run: python collector.py
-
-      - name: Verifica raccolta
+      - name: Verifica raccolta e copertura
         run: |
           python - <<'PY'
           import json
           with open('data.json', encoding='utf-8') as f:
               data = json.load(f)
-          for store in ['Bottero Ski', 'Nencini Sport']:
-              count = sum(r.get('found', 0) for r in data['reports']
-                          if r['store'] == store)
-              print(store, count)
-              if count == 0:
-                  raise SystemExit(f'Nessun prodotto rilevato: {store}')
+          if not data.get('products'):
+              raise SystemExit('Nessun prodotto nel database: pubblicazione annullata')
+          for r in data['reports']:
+              print(r['store'], r['kind'], r['segment'], r['status'], r['found'], '/', r.get('expected'))
+              if r['status'] != 'ok':
+                  print('::warning::Copertura parziale: '+r['store']+' '+r['kind']+' '+r['segment'])
           PY
-
       - name: Salva archivio
         run: |
           git config user.name 'ski-radar-bot'
@@ -58,28 +49,23 @@ jobs:
             git commit -m 'Aggiornamento prezzi settimanale'
             git push
           fi
-
       - name: Configura Pages
         uses: actions/configure-pages@v5
-
       - name: Prepara sito
         run: |
           mkdir -p _site
           cp index.html data.js data.json _site/
           cp -r images _site/
-
       - name: Carica sito
         uses: actions/upload-pages-artifact@v4
         with:
           path: _site
-
   deploy:
     needs: collect
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-
     steps:
       - name: Pubblica sito
         id: deployment
