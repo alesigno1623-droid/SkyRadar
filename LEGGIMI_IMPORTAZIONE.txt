@@ -1,0 +1,56 @@
+SKI RADAR - IMPORTAZIONE MANUALE NENCINI
+=======================================
+Aggiornamento per versione 5.0. Non sostituisce collector.py, data.json,
+data.js, images o .git. Usa il collector.py gia presente nel repository.
+
+INSTALLAZIONE UNA TANTUM
+1. GitHub Desktop: Fetch origin, Pull origin (se presente), Show in Explorer.
+2. Estrai questo ZIP e copia tutto nella cartella del repository (es. D:\SkyRadar).
+   Conferma la sostituzione di index.html e .github/workflows/weekly.yml.
+3. Commit to main, Push origin. Non serve cambiare GitHub Pages.
+4. Fai doppio clic su IMPORTA_NENCINI.bat. Si apre automaticamente la cartella
+   Nencini_import, accanto a quella del repository (es. D:\Nencini_import).
+
+RACCOLTA SETTIMANALE
+1. Prima di importare: Fetch/Pull origin per non perdere la raccolta Bottero.
+   Verifica che non ci siano workflow in esecuzione.
+2. Da Chrome, apri le categorie seguenti e imposta destinazione Italia:
+   sci: https://www.nencinisport.it/it/sport/sci/sci/
+   scarponi: https://www.nencinisport.it/it/sport/sci/scarponi/
+   sci_alpinismo: https://www.nencinisport.it/it/sport/sci-alpinismo-e-freeride/sci/
+   scarponi_alpinismo: https://www.nencinisport.it/it/sport/sci-alpinismo-e-freeride/scarponi/
+   kit: https://www.nencinisport.it/it/sport/sci-alpinismo-e-freeride/kit-sci-e-attacchi/
+3. Carica manualmente tutti i risultati con Mostra piu risultati, se presente,
+   oppure salva ogni pagina numerata separatamente. Scorri per caricare le foto.
+4. Ctrl+S > Pagina web, completa (*.htm;*.html). Salva i file nella sottocartella
+   corrispondente; lascia insieme la cartella *_files o *_file creata da Chrome.
+   Salva tutte le pagine lo stesso giorno dell'importazione. Le vecchie pagine
+   vengono ignorate in base alla data di modifica: non riusarle come dati nuovi.
+5. Torna nella finestra del BAT e premi un tasto. Il programma installa solo
+   BeautifulSoup e analizza i file locali; non scarica pagine o foto da Nencini.
+   Controlla i conteggi, poi digita s per confermare. Si crea un backup del JSON
+   fuori dal repository. Nessun prodotto valido => nessuna modifica al DB.
+6. Se REVISIONE_NENCINI.csv contiene schede ambigue, aprilo con Excel usando
+   separatore punto e virgola. Verifica le schede nel browser. Solo per veri
+   sci/scarponi, inserisci Prezzo (attuale), Listino (solo se indicato), Marca
+   e SI nella colonna Conferma. Conserva URL, Cartella e Data invariati. Salva
+   come CSV UTF-8 con separatore punto e virgola e rilancia il BAT nello stesso
+   giorno. Le schede esplicitamente escluse non possono essere approvate qui.
+7. Apri index.html per controllare i prodotti e le date di rilevazione.
+8. GitHub Desktop: Commit to main, Push origin (data.json, data.js e images).
+9. GitHub Actions > Aggiornamento settimanale prezzi > Run workflow > main.
+   Seleziona solo_pubblicazione, quindi Run workflow. Questo pubblica i dati
+   senza nuova scansione. Controlla il sito e premi Ctrl+F5.
+
+Bottero resta automatico ogni venerdi. Nencini non viene piu richiesto
+automaticamente e le sue rilevazioni non vengono sovrascritte dalla raccolta
+Bottero. Le date sulle schede distinguono prezzi vecchi e nuovi; i prodotti
+assenti dalle categorie importate sono marcati non rilevati, non eliminati.
+
+LIMITI: test su HTML sintetico e schema della versione 5.0, non su HTML reale
+salvato da Chrome. La struttura del sito, il salvataggio delle card dinamiche,
+i prezzi multipli e le immagini possono richiedere adattamenti. Non garantisce
+copertura completa. Foto copiate solo dai file effettivamente salvati; nessuna
+richiesta remota di recupero. Prezzo di listino solo se identificato o confermato
+manualmente; mercato Italia solo se confermato nel testo salvato. Rispetta le
+condizioni d'uso e i diritti dei dati e delle foto prima di pubblicarli online.

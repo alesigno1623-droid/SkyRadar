@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: '17 7 * * 5'
   workflow_dispatch:
+    inputs:
+      solo_pubblicazione:
+        description: Pubblica database gia importato (senza scansione)
+        type: boolean
+        default: false
 permissions:
   contents: write
   pages: write
@@ -17,16 +22,21 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
+        if: ${{ !inputs.solo_pubblicazione }}
         with:
           python-version: '3.12'
       - name: Installa librerie
-        run: pip install -r requirements.txt
+        if: ${{ !inputs.solo_pubblicazione }}
+        run: pip install -r requirements.txt beautifulsoup4
       - name: Installa Chromium
+        if: ${{ !inputs.solo_pubblicazione }}
         run: python -m playwright install --with-deps chromium
       - name: Test del raccoglitore
-        run: python -m unittest -v test_collector
+        if: ${{ !inputs.solo_pubblicazione }}
+        run: python -m unittest -v test_collector test_importa_nencini
       - name: Raccogli prezzi e immagini
-        run: python collector.py
+        if: ${{ !inputs.solo_pubblicazione }}
+        run: python aggiorna_bottero.py
       - name: Verifica raccolta e copertura
         run: |
           python - <<'PY'
@@ -41,6 +51,7 @@ jobs:
                   print('::warning::Copertura parziale: '+r['store']+' '+r['kind']+' '+r['segment'])
           PY
       - name: Salva archivio
+        if: ${{ !inputs.solo_pubblicazione }}
         run: |
           git config user.name 'ski-radar-bot'
           git config user.email 'ski-radar-bot@users.noreply.github.com'

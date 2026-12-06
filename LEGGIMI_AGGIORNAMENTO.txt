@@ -1,0 +1,30 @@
+SKI RADAR 5.0 — Completezza del catalogo
+
+Aggiornamento per il repository SkyRadar esistente, partendo dalla versione 4.0.
+1. GitHub Desktop: Fetch origin, poi Pull origin se compare.
+2. Estrai questo ZIP. Repository > Show in Explorer.
+3. Copia collector.py, test_collector.py, index.html e la cartella .github
+   (mantieni .github/workflows/weekly.yml) nella radice del repository.
+   NON sostituire data.json, data.js, images, .git, requirements.txt.
+4. Commit to main, Push origin.
+5. GitHub > Actions > Aggiornamento settimanale prezzi > Run workflow > main.
+   Non usare Re-run su una vecchia esecuzione.
+6. Dopo l'esecuzione, ricarica il sito con Ctrl+F5 e apri Stato raccolta.
+
+Correzioni:
+- Nencini: URL prodotto senza cifre inclusi; attesa di nuovi URL dopo il pulsante
+  Mostra più risultati; conteggio anche in filtri chiusi; segnalazione HTTP 403.
+- Bottero: recupero attraverso 9 sottocategorie sci e 7 scarponi, solo se la
+  categoria principale accessibile mostra lacune. Deduplicazione tramite URL.
+  Le sottocategorie si sovrappongono: non sommare i loro totali.
+- Marchi non presenti nella lista: acquisizione dal campo produttore esplicito;
+  nessun filtro di inclusione per marca. Gli sconosciuti rimangono nel catalogo.
+- Conservati prezzi, storico, foto, ordinamento, esclusione fondo e accessori.
+- Test: 14 unitari, 1 test di estrazione su HTML sintetico con Chromium e 1 test
+  di rifiuto HTTP simulato. Tutti eseguiti localmente; non sono scansioni reali.
+
+Limiti: la raccolta integrale non è verificata. Se Nencini restituisce HTTP 403,
+la categoria viene segnalata e i dati precedenti rimangono nello storico.
+Non vengono aggirati blocchi, né usate fonti non autorizzate. Il mercato italiano
+non è garantito se non confermato dalla pagina. Verificare anche i diritti di
+riutilizzo prima della pubblicazione delle fotografie e dei dati.
