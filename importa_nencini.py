@@ -1,10 +1,11 @@
 """Import user-saved catalogue HTML only. No HTTP, no browser automation."""
-import argparse, csv, json, re, shutil
+import argparse, csv, json, re, shutil, math
 from pathlib import Path
 from datetime import date
 from urllib.parse import urljoin, urlsplit, unquote
 from bs4 import BeautifulSoup
 import collector as c
+from price_guard import guarded_merge
 
 STORE='Nencini Sport'
 CATEGORIES={
@@ -46,8 +47,8 @@ def prices(card):
         vv=set(values(text(card)))-refs
         if len(vv)!=1: return None,None
         p=vv.pop()
-    if p<=0: return None,None
-    rr={x for x in refs if x>=p and x>0}
+    if not math.isfinite(p) or p<=0: return None,None
+    rr={x for x in refs}
     return p,next(iter(rr)) if len(rr)==1 else None
 
 def classify(name,url,kind,card):
@@ -140,7 +141,7 @@ def combine(db,found,reports,day,selected):
         else:keep.append(p)
     # Existing rows may have a different segment; reconcile by canonical product ID.
     keys=set(found); current+= [p for p in keep if p['id'] in keys];keep=[p for p in keep if p['id'] not in keys]
-    result=c.merge(dict(db,products=current,excluded_archive=list(archive.values())),found,reports,day)
+    result=guarded_merge(c.merge,dict(db,products=current,excluded_archive=list(archive.values())),found,reports,day)
     result['products']=keep+result['products']
     return result
 

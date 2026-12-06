@@ -1,0 +1,61 @@
+SKI RADAR 6.0 — aggiornamento del progetto 5.1
+
+INSTALLAZIONE (Windows + GitHub Desktop)
+1. Accertati che nessun workflow stia girando. Apri SkyRadar in GitHub Desktop.
+   Fetch origin, poi Pull origin se disponibile. Se hai modifiche non pubblicate,
+   salvale prima. Fai una copia di sicurezza del database e delle immagini.
+2. Estrai questo ZIP in una cartella temporanea. In GitHub Desktop premi Show in
+   Explorer per aprire la cartella del repository (D:\SkyRadar nel setup precedente).
+   Copia tutti i file dello ZIP e la cartella .github mantenendo i percorsi;
+   conferma la sostituzione. Non cancellare .git, data.json, data.js, images,
+   collector.py, IMPORTA_NENCINI.bat o il resto del progetto. Lo ZIP non li contiene.
+3. GitHub Desktop: Commit to main (Summary: Ski Radar 6.0), poi Push origin.
+4. Apri https://github.com/alesigno1623-droid/SkyRadar/actions e scegli
+   Aggiornamento giornaliero prezzi. Run workflow, branch main.
+   Lascia solo_pubblicazione NON selezionato per una scansione Bottero di prova.
+   Selezionalo solo per pubblicare il database esistente (nessuna scansione).
+5. Dopo successo apri https://alesigno1623-droid.github.io/SkyRadar/ e Ctrl+F5.
+   Controlla il catalogo, la sezione Controllo prezzi e Stato raccolta.
+
+ORARI
+Bottero: ogni giorno alle 07:15 Europe/Rome, inclusi weekend. GitHub gestisce
+l'ora legale; l'avvio effettivo puo' essere ritardato. Il file weekly.yml mantiene
+il nome originale per evitare doppie automazioni. Una scansione giornaliera
+resta subordinata all'accessibilita' e alle condizioni d'uso della fonte.
+Nencini: rimane importazione locale da HTML salvati; nessuna richiesta automatica.
+Promemoria del giovedi' sera: separato dal sito (ChatGPT).
+
+CONTROLLO PREZZI (entrambi i negozi, nuove osservazioni)
+Prezzo non positivo/non finito e listino esplicito inferiore al prezzo: errore.
+Se il listino manca, non viene inventato e lo sconto resta N.D.
+Soglie prudenziali, modificabili in price_guard.py: prezzo <20 o >5000 EUR;
+sconto >=80%; variazione rispetto all'ultimo prezzo accettato >=40% E >=40 EUR;
+variazione listino >=50% E >=100 EUR. Queste soglie non dimostrano un errore.
+Una rilevazione sospetta non entra nello storico. Per articoli gia' noti resta
+l'ultima rilevazione accettata, marcata come da verificare. Nuovi articoli
+sospesi compaiono solo nella sezione Controllo prezzi. Una rilevazione successiva
+non anomala puo' chiudere la segnalazione; le anomalie persistenti restano aperte.
+I prezzi non estraibili sono gestiti come prima: non pubblicati, riportati nei
+report di copertura o nel CSV di revisione Nencini. Non si verifica retroattivamente
+lo storico: non possiamo garantire di individuare ogni errore di estrazione.
+
+REVISIONE
+1. Fetch/Pull origin prima di cambiare il database.
+2. Apri REVISIONA_PREZZI.bat. Verifica gli articoli direttamente nel negozio,
+   stesso prodotto, mercato e variante. Se un prezzo e' realmente corretto,
+   digita il numero e conferma con s. Prezzi/listini incoerenti non approvabili:
+   occorre una nuova rilevazione corretta. Un backup viene salvato in
+   SkyRadar_backup, fuori dal repository.
+3. Commit, Push, Run workflow con solo_pubblicazione selezionato.
+
+NENCINI
+Continua a usare IMPORTA_NENCINI.bat come prima: salva le pagine HTML complete
+nella cartella Nencini_import e avvia l'importazione. Il controllo prezzi opera
+anche su questi dati. La revisione del tipo/prezzo ambiguo via REVISIONE_NENCINI.csv
+resta disponibile. Verifica diritti di riutilizzo dati/foto prima di pubblicare.
+
+TEST
+Patch basata sui pacchetti 5.0 e 5.1 precedentemente forniti, non sullo stato live
+attuale del repository. Test offline con dati sintetici e Chromium desktop/mobile.
+La scansione reale, il deployment GitHub e le condizioni del catalogo corrente
+vanno verificati dopo l'installazione. Nessuna modifica diretta al repository.

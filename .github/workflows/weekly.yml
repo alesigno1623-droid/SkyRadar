@@ -1,7 +1,8 @@
-name: Aggiornamento settimanale prezzi
+name: Aggiornamento giornaliero prezzi
 on:
   schedule:
-    - cron: '17 7 * * 5'
+    - cron: '15 7 * * *'
+      timezone: Europe/Rome
   workflow_dispatch:
     inputs:
       solo_pubblicazione:
@@ -33,7 +34,7 @@ jobs:
         run: python -m playwright install --with-deps chromium
       - name: Test del raccoglitore
         if: ${{ !inputs.solo_pubblicazione }}
-        run: python -m unittest -v test_collector test_importa_nencini
+        run: python -m unittest -v test_collector test_importa_nencini test_price_guard test_layout
       - name: Raccogli prezzi e immagini
         if: ${{ !inputs.solo_pubblicazione }}
         run: python aggiorna_bottero.py
@@ -57,7 +58,7 @@ jobs:
           git config user.email 'ski-radar-bot@users.noreply.github.com'
           git add data.json data.js images
           if ! git diff --cached --quiet; then
-            git commit -m 'Aggiornamento prezzi settimanale'
+            git commit -m 'Aggiornamento prezzi giornaliero'
             git push
           fi
       - name: Configura Pages
