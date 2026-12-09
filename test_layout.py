@@ -7,7 +7,7 @@ from price_guard import guarded_merge
 class LayoutTest(unittest.TestCase):
     def test_quality_and_catalog(self):
         def product(store,url,p,lp,day):return c.item(store,'Sci','Alpino',url,'Sci Nordica Multigara',p,lp,day)
-        bot=product('Bottero Ski',c.BOT+'/it/1-sci.html',400,800,'2026-12-05')
+        bot=product('Bottero Ski',c.BOT+'/it/163-sci/387-Race-carve-sl-gs/1-sci.html',400,800,'2026-12-05')
         nen=product('Nencini Sport',c.NEN+'/it/sci-test.html',500,750,'2026-12-05')
         bad=product('Bottero Ski',bot['url'],150,800,'2026-12-06')
         db=guarded_merge(c.merge,{'products':[bot,nen]},{bot['id']:bad},[],'2026-12-06')
