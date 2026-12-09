@@ -7,7 +7,7 @@ from importa_nencini import combine,prices
 from bs4 import BeautifulSoup
 
 class PriceTests(unittest.TestCase):
-    def p(self,price,lp=600,day='2026-12-06',store='Bottero Ski',suffix='1-sci.html'):
+    def p(self,price,lp=600,day='2026-12-06',store='Bottero Ski',suffix='163-sci/387-Race-carve-sl-gs/1-sci.html'):
         base=c.BOT if store=='Bottero Ski' else c.NEN
         return c.item(store,'Sci','Alpino',base+'/it/'+suffix,'Sci Nordica Multigara',price,lp,day)
     def test_bad_values(self):
