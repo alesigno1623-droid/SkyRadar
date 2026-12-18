@@ -64,9 +64,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 359.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 359.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/76210-home_default/466284-scarponi-sci-nordica-speedmachine-3-110-gw.jpg",
       "image": "images/456735f6d44077cf3adf.webp"
@@ -135,9 +140,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57116-home_default/491664-scarponi-sci-dalbello-drs-130.jpg",
       "image": "images/5918567dd489a80b8a28.webp"
@@ -206,9 +216,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1078.0,
           "list_price": 1540.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1078.0,
+          "list_price": 1540.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63391-home_default/505715-hero-fis-sl-fac-165-r22-px-18-wc-rockerace.jpg",
       "image": "images/f456010bc0eccc431bc9.webp"
@@ -277,9 +292,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1078.0,
           "list_price": 1540.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1078.0,
+          "list_price": 1540.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63399-home_default/505717-hero-fis-gs-fac-193-r22-px-18-wc-rockerace.jpg",
       "image": "images/79749c40a5aadb3fdab2.webp"
@@ -348,9 +368,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 168.0,
           "list_price": 240.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 168.0,
+          "list_price": 240.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62778-home_default/568770-supershape-team-easy-jrs-jrs-45-gw-ca.jpg",
       "image": "images/cb10212d0b7456491ca3.webp"
@@ -419,9 +444,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 370.0,
           "list_price": 489.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 370.0,
+          "list_price": 489.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63417-home_default/497039-sci-atomic-nyi-redter-g9.jpg",
       "image": "images/36ab0d0d59e35867e3ff.webp"
@@ -531,9 +561,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 378.0,
           "list_price": 540.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 378.0,
+          "list_price": 540.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63225-home_default/505725-hero-gs-pro-126-171-r21-pro-nx-7-gw-b73.jpg",
       "image": "images/32a293b8ca8591069cb5.jpg"
@@ -602,9 +637,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 279.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 279.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62815-home_default/568780-easy-joy-r-slr-pro-r-joy-9-gw-slr.jpg",
       "image": "images/e3fa9b8423f6b5533f10.webp"
@@ -673,9 +713,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 156.0,
           "list_price": 195.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 156.0,
+          "list_price": 195.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62204-home_default/507516-firebird-jr-100-140fdtjr45.jpg",
       "image": "images/d0824667f8560ea329b0.webp"
@@ -744,9 +789,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 719.0,
           "list_price": 900.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 719.0,
+          "list_price": 900.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62175-home_default/507511-firebird-70-rsti-xcell12-demo.jpg",
       "image": "images/837aaccaffb6a52562b6.webp"
@@ -815,9 +865,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1649.0,
           "list_price": null
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1649.0,
+          "list_price": null
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58679-home_default/495919-sci-van-deer-pro-rs-con-attacchi-comp-16.jpg",
       "image": "images/1920028b87700dc07fb9.webp"
@@ -886,9 +941,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 476.0,
           "list_price": 680.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 476.0,
+          "list_price": 680.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63377-home_default/496698-sci-salomon-e-stance-84-r-con.jpg",
       "image": "images/9dbcc74d979942912a2e.webp"
@@ -957,9 +1017,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 269.0,
           "list_price": 340.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 269.0,
+          "list_price": 340.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62167-home_default/507510-firebird-comp-jr-fdt-jr-7.jpg",
       "image": "images/c852f07860083fe55642.webp"
@@ -1069,9 +1134,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 148.0,
           "list_price": 185.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 148.0,
+          "list_price": 185.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62199-home_default/507513-firebird-jr-70-90-fdtjr45.jpg",
       "image": "images/3f4c10cfb508f4718c12.webp"
@@ -1140,9 +1210,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62792-home_default/568774-shape-sx-r-sw-lyt-pr-r-pr-11-gw.jpg",
       "image": "images/a62421f0ef798c68428e.webp"
@@ -1211,9 +1286,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63361-home_default/568856-the-curv-ti-rs-10-pr.jpg",
       "image": "images/35e7540f6faa1f31c254.webp"
@@ -1282,9 +1362,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 949.0,
           "list_price": 1360.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 949.0,
+          "list_price": 1360.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57915-home_default/490687-sci-head-wcr-e-sl-rebel-fis-sw-rp-wcr14-rp-con-attacchi-freeflex-st-16x.jpg",
       "image": "images/f21e8322b3334979a334.webp"
@@ -1379,9 +1464,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 994.0,
           "list_price": 1420.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 994.0,
+          "list_price": 1420.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63137-home_default/506523-speed-omg-fis-sl-fac-157-r22-spx-15-rockerace.jpg",
       "image": "images/63385af89f85436bb90e.webp"
@@ -1450,9 +1540,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 629.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 629.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62134-home_default/507488-anomaly-88-flat.jpg",
       "image": "images/b0ef41508a8950dd6722.jpg"
@@ -1521,9 +1616,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 256.0,
           "list_price": 320.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 256.0,
+          "list_price": 320.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62190-home_default/507512-firebird-comp-jr-fdt-jr-45.jpg",
       "image": "images/ca8e010113c856a5b852.webp"
@@ -1592,9 +1692,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1599.0,
           "list_price": null
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1599.0,
+          "list_price": null
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58681-home_default/495921-sci-van-deer-sl-con-attacchi-comp-13-fdt-gw.jpg",
       "image": "images/6f936f79d5d66daf6c99.jpg"
@@ -1663,9 +1768,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 455.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 455.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63014-home_default/569160-sci-discovery-74-pro-piastra-am-bb-pr-attacchi-pr-11-gw-all-mountain-2027.jpg",
       "image": "images/e0e2c7a2da6921e9e91a.webp"
@@ -1734,9 +1844,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 2350.0,
           "list_price": null
+        },
+        {
+          "date": "2026-12-18",
+          "price": 2350.0,
+          "list_price": null
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58684-home_default/495264-sci-stockli-laser-wrt-pro-odermatt-wrtd20-con-attacchi-wrt12.jpg",
       "image": "images/1d32b14d0438f0cdfc3c.webp"
@@ -1805,9 +1920,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 559.0,
           "list_price": 799.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 559.0,
+          "list_price": 799.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62993-home_default/496803-sci-atomic-redster-s7-rvsk-l.jpg",
       "image": "images/d375b333731fe89e9219.webp"
@@ -1876,9 +1996,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 487.0,
           "list_price": 749.9
+        },
+        {
+          "date": "2026-12-18",
+          "price": 487.0,
+          "list_price": 749.9
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63803-home_default/497047-sco-ski-sea-108.jpg",
       "image": "images/d71cfd1b1908c548c8c4.webp"
@@ -1947,9 +2072,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 639.0,
           "list_price": 800.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 639.0,
+          "list_price": 800.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63356-home_default/568855-rc4-lt-rc4-z11-pr.jpg",
       "image": "images/f70480830a88ff9db468.webp"
@@ -2018,9 +2148,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 629.0,
           "list_price": 900.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 629.0,
+          "list_price": 900.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63423-home_default/569398-sci-multipista-dc-74ti-attacchi-tpx-12-fdt-all-round-2027.jpg",
       "image": "images/26f87c61bda4d6c05c40.jpg"
@@ -2135,9 +2270,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 175.0,
           "list_price": 270.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 175.0,
+          "list_price": 270.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57941-home_default/491325-sci-head-supershape-team-easy-jrs-con-attacchi-jrs-7-5-gw-ca-br-78.jpg",
       "image": "images/e8cf55c77f82976deccd.webp"
@@ -2206,9 +2346,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 229.0,
           "list_price": 330.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 229.0,
+          "list_price": 330.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57319-home_default/492490-sci-fischer-rc4-pro-jrs-con-attacchi-fs-7-ca-jrs.jpg",
       "image": "images/02f88e32d2cf2974af1a.webp"
@@ -2308,9 +2453,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 784.0,
           "list_price": 1120.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 784.0,
+          "list_price": 1120.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63266-home_default/505721-hero-athlete-gs-170-182-r22-spx-12-rockerace-gw.jpg",
       "image": "images/7fccfdbff85918df21b1.webp"
@@ -2379,9 +2529,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 719.0,
           "list_price": 1200.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 719.0,
+          "list_price": 1200.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/54380-home_default/478214-sci-bottero-ski-myski-carbon.jpg",
       "image": "images/8fa1ad8b73769878c34d.webp"
@@ -2450,9 +2605,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 839.0,
           "list_price": 1200.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 839.0,
+          "list_price": 1200.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63430-home_default/496600-sci-nordica-doberman-multigara.jpg",
       "image": "images/afcc550ba5d6d76f8ab0.webp"
@@ -2521,9 +2681,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 839.0,
           "list_price": 1200.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 839.0,
+          "list_price": 1200.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62716-home_default/496870-sci-head-wc-rebels-e-speed-rp.jpg",
       "image": "images/32d7cf41fd35f39e5086.webp"
@@ -2592,9 +2757,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 839.0,
           "list_price": 1200.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 839.0,
+          "list_price": 1200.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62724-home_default/496871-sci-head-wc-rebels-e-race-rp.jpg",
       "image": "images/ff8825cebc681508b948.webp"
@@ -2663,9 +2833,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 839.0,
           "list_price": 1200.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 839.0,
+          "list_price": 1200.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63312-home_default/568849-rc4-noize-lt-prorc4-z13-gw-ff.jpg",
       "image": "images/9c86dee36f12741d3934.webp"
@@ -2734,9 +2909,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 839.0,
           "list_price": 1200.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 839.0,
+          "list_price": 1200.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63342-home_default/568852-rc4-noize-st-prorc4-z13gw-ff.jpg",
       "image": "images/df3640174eb975b95942.jpg"
@@ -2805,9 +2985,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 839.0,
           "list_price": 1200.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 839.0,
+          "list_price": 1200.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63422-home_default/569397-sci-dobmultigara-dc-attacchi-comp13-fdt-top-all-round-2027.jpg",
       "image": "images/ea84e7123e72d61ce4a7.webp"
@@ -2876,9 +3061,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 875.0,
           "list_price": 1250.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 875.0,
+          "list_price": 1250.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63295-home_default/496904-sci-rossignol-hero-st-ti-konec.jpg",
       "image": "images/798defca240471672b48.webp"
@@ -2947,9 +3137,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 779.0,
           "list_price": 1300.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 779.0,
+          "list_price": 1300.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/54379-home_default/478216-sci-bottero-ski-myski-pro.jpg",
       "image": "images/d7396e259efd72c18f78.webp"
@@ -3018,9 +3213,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 336.0,
           "list_price": 480.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 336.0,
+          "list_price": 480.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62794-home_default/568775-shape-nx-r-lyt-pr-r-pr-11-gw.jpg",
       "image": "images/34dc92a6d53f22484479.webp"
@@ -3089,9 +3289,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 299.0,
           "list_price": 430.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 299.0,
+          "list_price": 430.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62802-home_default/568777-shape-cx-r-lyt-pr-r-pr-11-gw.jpg",
       "image": "images/6c2bbdf0c27525f1d45f.webp"
@@ -3191,9 +3396,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 156.0,
           "list_price": 260.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 156.0,
+          "list_price": 260.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/54334-home_default/484318-sci-head-supershape-team-easy-con-attacchi-jrs-4-5.jpg",
       "image": "images/9e21ed83740b318e0f48.webp"
@@ -3262,9 +3472,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 909.0,
           "list_price": 1300.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 909.0,
+          "list_price": 1300.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63354-home_default/568853-rc4-noize-rc4-z13-gw-ff.jpg",
       "image": "images/426d9d3cbae463cbf21c.webp"
@@ -3333,9 +3548,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 855.0,
           "list_price": 950.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 855.0,
+          "list_price": 950.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57300-home_default/492714-sci-k2-blur-xt-con-attacchi-mxc-12-tcx-light-quickclick.jpg",
       "image": "images/04cccd498b9ec1ed1367.webp"
@@ -3404,9 +3624,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 279.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 279.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63029-home_default/569952-sci-wc-erace-team-jrs-attacchi-jrs-75-gw-ca-race-carve-junior-2027.jpg",
       "image": "images/d7777175d30e79bc20bc.webp"
@@ -3475,9 +3700,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1085.0,
           "list_price": 1550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1085.0,
+          "list_price": 1550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63250-home_default/496903-sci-rossignol-hero-master-lt.jpg",
       "image": "images/466109f7ff104b72c6d3.webp"
@@ -3546,9 +3776,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 349.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 349.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62269-home_default/507480-phoenix-77-tpc10-demo-w.jpg",
       "image": "images/c07e2d8d34e20a9e7bd8.webp"
@@ -3617,9 +3852,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 917.0,
           "list_price": 1310.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 917.0,
+          "list_price": 1310.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62710-home_default/496783-sci-head-wc-rebels-e-speed-pro.jpg",
       "image": "images/4a12d397fdc50285126d.webp"
@@ -3688,9 +3928,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 917.0,
           "list_price": 1310.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 917.0,
+          "list_price": 1310.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62702-home_default/496784-sci-head-wc-rebels-e-sl-pro.jpg",
       "image": "images/20b4b7c5cea9aaa18d69.webp"
@@ -3759,9 +4004,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 719.0,
           "list_price": 900.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 719.0,
+          "list_price": 900.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62283-home_default/569826-sci-firebird-76-rsti-attacchi-comp-12-demo-all-round-2027.jpg",
       "image": "images/af9832b591787142c1fd.jpg"
@@ -3861,9 +4111,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1079.0,
           "list_price": 1200.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1079.0,
+          "list_price": 1200.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62090-home_default/559300-firebird-race-type-lt-flatpl.jpg",
       "image": "images/72ee895aae4caf39bf4c.webp"
@@ -3932,9 +4187,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 599.0,
           "list_price": 750.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 599.0,
+          "list_price": 750.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62128-home_default/507412-firebird-ti-tp11-light-demo.jpg",
       "image": "images/7b01d5873c468001eb6a.webp"
@@ -4003,9 +4263,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 855.0,
           "list_price": 950.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 855.0,
+          "list_price": 950.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62096-home_default/507490-phoenix-r14-pro-tpx12-w-demo.jpg",
       "image": "images/97c8ae1725ceb73e0154.webp"
@@ -4074,9 +4339,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 239.0,
           "list_price": 399.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 239.0,
+          "list_price": 399.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/49055-home_default/472270-sci-head-easy-joy-con-attacchi-joy-9.jpg",
       "image": "images/a94ac471f6ac8d283ea2.webp"
@@ -4145,9 +4415,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 489.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 489.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63021-home_default/569161-sci-super-joy-attacchi-slr-11-gw-all-round-donna-2027.jpg",
       "image": "images/1929a3325ca2690c428e.webp"
@@ -4247,9 +4522,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 945.0,
           "list_price": 1050.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 945.0,
+          "list_price": 1050.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62263-home_default/559301-firebird-race-type-lt-flat.jpg",
       "image": "images/fb0018b7be71c765f06c.jpg"
@@ -4318,9 +4598,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 839.0,
           "list_price": 1200.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 839.0,
+          "list_price": 1200.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63008-home_default/569159-sci-wc-rebels-e-sl-attacchi-prot-ff-14-gw-slalom-2027.jpg",
       "image": "images/757816aa60f58a3548f0.jpg"
@@ -4389,9 +4674,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 377.0,
           "list_price": 629.98
+        },
+        {
+          "date": "2026-12-18",
+          "price": 377.0,
+          "list_price": 629.98
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53717-home_default/477199-sci-nordica-dobermann-slj-plate-con-attacchi-comp-10.jpg",
       "image": "images/8606242c538b0d28984c.webp"
@@ -4460,9 +4750,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 999.0,
           "list_price": 1540.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 999.0,
+          "list_price": 1540.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57872-home_default/494553-sci-dynastar-speed-course-wc-fis-gs-factory-193-r22-con-attacchi-px-18-wc-rockerace.jpg",
       "image": "images/5691903dfba0d5d185ce.webp"
@@ -4562,9 +4857,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1089.0,
           "list_price": 1556.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1089.0,
+          "list_price": 1556.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53709-home_default/483502-sci-fischer-rc4-wc-gs-woman-plate-con-attacchi-rc4-z.jpg",
       "image": "images/cc4f39404d01ff3afbd9.webp"
@@ -4633,9 +4933,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 585.0,
           "list_price": 900.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 585.0,
+          "list_price": 900.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57876-home_default/566792-speed-race-konect-nx-12-kone.jpg",
       "image": "images/65db9f71ae95e761d416.webp"
@@ -4704,9 +5009,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 348.0,
           "list_price": 580.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 348.0,
+          "list_price": 580.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/40808-home_default/457290-sci-nordica-dobermann-gsj-plate-con-attacchi-race-10.jpg",
       "image": "images/8124fbd5603b134b964f.webp"
@@ -4775,9 +5085,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 670.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 670.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/41316-home_default/457421-sci-atomic-redster-g9-fis-revo-s-j-con-attacchi-x12-gw.jpg",
       "image": "images/2f7375a37e593332a063.webp"
@@ -4846,9 +5161,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1089.0,
           "list_price": 1556.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1089.0,
+          "list_price": 1556.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/49097-home_default/469268-sci-fischer-rc4-wc-sl-con-attacchi-rc4-z17-st.jpg",
       "image": "images/92204a9e4df76a8a7f7e.webp"
@@ -4917,9 +5237,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 699.0,
           "list_price": 1170.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 699.0,
+          "list_price": 1170.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/32491-home_default/443420-sci-bottero-ski-prestige-piastra-vist-x-step-vist-vsp412.jpg",
       "image": "images/0f707670f1b7a2adb306.webp"
@@ -4988,9 +5313,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 659.0,
           "list_price": 1100.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 659.0,
+          "list_price": 1100.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/26557-home_default/439922-sci-bottero-ski-swarovski-x-step-plate-vm412.jpg",
       "image": "images/f046593b88ded6a0ccb1.webp"
@@ -5059,9 +5389,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 648.0,
           "list_price": 1080.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 648.0,
+          "list_price": 1080.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/43096-home_default/461838-sci-rossignol-hero-athlete-gs-fis-r22-coppa-del-mondo-inverno-2023.jpg",
       "image": "images/4380365b1c7c794d3dc4.jpg"
@@ -5130,9 +5465,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 699.0,
           "list_price": 1220.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 699.0,
+          "list_price": 1220.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/47545-home_default/467383-sci-head-wc-rebels-e-race-rp-evo-14-con-attacchi-freeflex-st14.jpg",
       "image": "images/656c92f1640c1d7c2b7c.webp"
@@ -5201,9 +5541,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 204.0,
           "list_price": 340.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 204.0,
+          "list_price": 340.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/49730-home_default/475117-sci-dynastar-team-comp-con-att.jpg",
       "image": "images/571a0e482e89e51b65f8.webp"
@@ -5272,9 +5617,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 174.0,
           "list_price": 290.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 174.0,
+          "list_price": 290.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/49731-home_default/475118-sci-dynastar-team-comp-con-att.jpg",
       "image": "images/a4572186c1baa2d1194a.webp"
@@ -5343,9 +5693,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 149.0,
           "list_price": 250.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 149.0,
+          "list_price": 250.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/49733-home_default/475123-sci-dynastar-team-speed-100-13.jpg",
       "image": "images/41bc02c3ec6506cf3b02.webp"
@@ -5453,7 +5808,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/53016-home_default/477151-sci-rossignol-hero-athlete-fis-gs-factory-con-attacchis-px-15.jpg",
       "image": "images/056edcebeba7ee899008.jpg"
     },
@@ -5521,9 +5876,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 383.0,
           "list_price": 590.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 383.0,
+          "list_price": 590.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53024-home_default/477172-sci-rossignol-hero-athlete-gs-pro-con-attacchi-nx-10.jpg",
       "image": "images/898d051d8a896bb3c51a.webp"
@@ -5592,9 +5952,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 349.0,
           "list_price": 540.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 349.0,
+          "list_price": 540.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53025-home_default/477173-sci-rossignol-hero-athlete-gs-pro-con-attacchi-nx-7.jpg",
       "image": "images/edd455ccaa9828721ef6.webp"
@@ -5663,9 +6028,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 377.0,
           "list_price": 629.98
+        },
+        {
+          "date": "2026-12-18",
+          "price": 377.0,
+          "list_price": 629.98
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53716-home_default/477197-sci-nordica-dobermann-gsj-plate-con-attacchi-comp-10.jpg",
       "image": "images/796d2069e1e1ac6657de.webp"
@@ -5734,9 +6104,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 879.0,
           "list_price": 1260.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 879.0,
+          "list_price": 1260.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53237-home_default/477654-sci-head-wc-rebels-e-sl-pro-sw-con-attacch-freeflex-st-16.jpg",
       "image": "images/9fbd4c087e0ee31a8b0a.webp"
@@ -5851,9 +6226,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 146.0,
           "list_price": 225.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 146.0,
+          "list_price": 225.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/54515-home_default/483934-sci-rossignol-hero-pro-con-attacchi-team-4.jpg",
       "image": "images/658821a62165a5f6f4b7.webp"
@@ -5922,9 +6302,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 499.0,
           "list_price": 950.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 499.0,
+          "list_price": 950.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55153-home_default/484980-sci-rossignol-hero-elite-mt-ti-con-attacchi-nx-12-konect-gw.jpg",
       "image": "images/43d63d287e18bf64aa7d.webp"
@@ -5993,9 +6378,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 299.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 299.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55048-home_default/485480-snowblade-head-razzle-dazzle.jpg",
       "image": "images/bf41f7bbaa3b6610059d.webp"
@@ -6064,9 +6454,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 595.0,
           "list_price": 850.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 595.0,
+          "list_price": 850.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55616-home_default/487228-sci-rossignol-arcade-84-konect-con-attacchi-spx12.jpg",
       "image": "images/6f09967471a67d17edef.webp"
@@ -6135,9 +6530,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 665.0,
           "list_price": 950.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 665.0,
+          "list_price": 950.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55617-home_default/487229-sci-rossignol-arcade-88-konect-con-attacchi-spx12.jpg",
       "image": "images/d5cc3786d8f8c80c7630.jpg"
@@ -6206,9 +6606,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 875.0,
           "list_price": 1250.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 875.0,
+          "list_price": 1250.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55618-home_default/487230-sci-rossignol-forza-70-ti-master-r22-con-attacchi-spx14-rockerace.jpg",
       "image": "images/5536fd6984ca20b452d7.webp"
@@ -6277,9 +6682,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 769.0,
           "list_price": 1100.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 769.0,
+          "list_price": 1100.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55619-home_default/487231-sci-rossignol-forza-70-ti-konect-con-attacchi-spx14.jpg",
       "image": "images/aa1076eeb9d822b2bb68.webp"
@@ -6374,9 +6784,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 857.0,
           "list_price": 1225.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 857.0,
+          "list_price": 1225.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55622-home_default/487526-sci-dynastar-speed-omeglass-master-sl-konect-con-attacchi-spx14.jpg",
       "image": "images/971d6e686e6de7534c4f.webp"
@@ -6445,9 +6860,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 699.0,
           "list_price": 1000.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 699.0,
+          "list_price": 1000.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57317-home_default/492487-sci-fischer-rc4-noize-st-yellow-con-attacchi-z12-gw-powerrail.jpg",
       "image": "images/cdc6880928ab4b24c06c.webp"
@@ -6516,9 +6936,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 479.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 479.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57302-home_default/492716-sci-k2-reckoner-102.jpg",
       "image": "images/bc075f0ae79345feea4d.webp"
@@ -6587,9 +7012,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 423.0,
           "list_price": 605.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 423.0,
+          "list_price": 605.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57978-home_default/492822-sci-head-wcr-egs-rebel-team-sw-rp-wcrt-con-attacchi-evo-9-gw-ca-85.jpg",
       "image": "images/a6f6f4e1458c6e3ddf0a.webp"
@@ -6658,9 +7088,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 489.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 489.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57979-home_default/492823-sci-head-e-super-joy-sw-slr-bb-joy-pro-con-attacchi-joy-11-gw-slr-br.jpg",
       "image": "images/5ccc5c6398ca564da093.webp"
@@ -6729,9 +7164,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 169.0,
           "list_price": 260.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 169.0,
+          "list_price": 260.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57980-home_default/493028-sci-head-supershape-team-easy-jrs-con-attacchi-jrs-4-5-gw-ca-br-80.jpg",
       "image": "images/e4fd385e389b5f2bb128.webp"
@@ -6800,9 +7240,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 290.0,
           "list_price": 369.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 290.0,
+          "list_price": 369.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62997-home_default/493521-sci-atomic-redster-j9-rs-con-attacchi-colt-7-c.jpg",
       "image": "images/a4e9b04e61b17c0ef42b.jpg"
@@ -6871,9 +7316,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 979.0,
           "list_price": 1399.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 979.0,
+          "list_price": 1399.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/59615-home_default/493732-sci-atomic-redster-x9rs-revoshock-s-icon-16.jpg",
       "image": "images/18257ff478d020c27a01.webp"
@@ -7034,9 +7484,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 238.0,
           "list_price": 340.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 238.0,
+          "list_price": 340.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57869-home_default/494550-sci-dynastar-team-comp-xpress-jr-con-attacchi-xpress-7.jpg",
       "image": "images/1e5e892135bc5e84b21e.webp"
@@ -7105,9 +7560,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 203.0,
           "list_price": 290.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 203.0,
+          "list_price": 290.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57870-home_default/494551-sci-dynastar-team-comp-kid-x-con-attacchi-kid-4-gw-b76.jpg",
       "image": "images/214ff78ebbfd950c0b39.webp"
@@ -7176,9 +7636,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 243.0,
           "list_price": 375.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 243.0,
+          "list_price": 375.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57874-home_default/494555-sci-dynastar-elite-2-smu-italy-xpress-con-attacchi-xpress-w-10-gw-b83.jpg",
       "image": "images/bedee254e3c97cf056cd.webp"
@@ -7247,9 +7712,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 175.0,
           "list_price": 250.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 175.0,
+          "list_price": 250.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/75454-home_default/494557-team-speed-100-130-kid-x-kid.jpg",
       "image": "images/06cf36238c5238595303.webp"
@@ -7318,9 +7788,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 559.0,
           "list_price": 800.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 559.0,
+          "list_price": 800.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57877-home_default/494559-sci-dynastar-speed-550-konect-con-attacchi-nx-12-konect.jpg",
       "image": "images/9bf0284397926a80076b.webp"
@@ -7389,9 +7864,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 349.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 349.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57878-home_default/494560-sci-dynastar-speed-350-xpress-con-attacchi-xpress-11-gw-b83.jpg",
       "image": "images/ff159fb1876854e1d6a8.webp"
@@ -7460,9 +7940,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 489.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 489.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/95391-home_default/494995-ranger-96.jpg",
       "image": "images/776fa962eae0ca5e0ab3.webp"
@@ -7531,9 +8016,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 617.0,
           "list_price": 950.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 617.0,
+          "list_price": 950.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58226-home_default/495070-sci-rossignol-sender-soul-102-konect-con-attacchi-nx-12-konect-gw-b110.jpg",
       "image": "images/71b532f081bed3159df1.webp"
@@ -7602,9 +8092,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 455.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 455.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58229-home_default/495073-sci-rossignol-arcade-82-xpress-con-attacchi-xpress-11-g.jpg",
       "image": "images/0bbb08d814a6884a5516.webp"
@@ -7673,9 +8168,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 315.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 315.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58230-home_default/495074-sci-rossignol-arcade-78-xpress-con-attacchi-xpress-10-g.jpg",
       "image": "images/fc283f2f2833bef8ad6d.webp"
@@ -7744,9 +8244,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 315.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 315.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58231-home_default/495075-sci-rossignol-arcade-w-78-xpress-con-attacchi-xpress-w10-gw-b83.jpg",
       "image": "images/8f99720d689b29c715db.webp"
@@ -7815,9 +8320,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 595.0,
           "list_price": 850.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 595.0,
+          "list_price": 850.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58233-home_default/495077-sci-rossignol-forza-60-ti-konect-con-attacchi-nx-12-konect-gw-b80.jpg",
       "image": "images/5a3ac495d4a455cb95fc.webp"
@@ -7886,9 +8396,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 525.0,
           "list_price": 750.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 525.0,
+          "list_price": 750.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58234-home_default/495078-sci-rossignol-forza-50-cam-konect-con-attacchi-nx-12-konect-gw-b80.jpg",
       "image": "images/e62ad9d4b87fb9158795.webp"
@@ -7957,9 +8472,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 349.0,
           "list_price": 625.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 349.0,
+          "list_price": 625.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58235-home_default/495079-sci-rossignol-forza-40-ca-xpress-con-attacchi-xpress-11-gw-b83.jpg",
       "image": "images/e9215b0a917d4666013e.webp"
@@ -8059,9 +8579,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1599.0,
           "list_price": null
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1599.0,
+          "list_price": null
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58682-home_default/495262-sci-stockli-laser-gs-srt-speed-con-attacchi-srt12.jpg",
       "image": "images/8b3dfe92a41dd3a47e35.webp"
@@ -8130,9 +8655,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 599.9
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 599.9
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63563-home_default/495423-sci-scott-explorair-88.jpg",
       "image": "images/ca4d1a88bb388d81c6ae.webp"
@@ -8201,9 +8731,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 735.0,
           "list_price": 1050.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 735.0,
+          "list_price": 1050.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/59074-home_default/495479-sci-fischer-rc4-noize-gs-jr-rc4-z11-ff.jpg",
       "image": "images/c0a2bbd7efa983ad94e7.webp"
@@ -8272,9 +8807,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 442.0,
           "list_price": 680.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 442.0,
+          "list_price": 680.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/59088-home_default/495481-sci-fischer-rc4-noize-gs-jr-rc4-z11-ff.jpg",
       "image": "images/22c5834ff28e6cf10abb.webp"
@@ -8343,9 +8883,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 380.25,
           "list_price": 585.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 380.25,
+          "list_price": 585.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/141569-home_default/495482-sci-fischer-rc4-noize-gs-jrm.jpg",
       "image": "images/5e58fb9a7381964d434f.webp"
@@ -8414,9 +8959,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 374.0,
           "list_price": 535.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 374.0,
+          "list_price": 535.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/59081-home_default/495484-sci-fischer-rc4-noize-sl-jr-rc4-z9.jpg",
       "image": "images/63b2fc4593cc686b79a1.webp"
@@ -8485,9 +9035,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 353.0,
           "list_price": 505.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 353.0,
+          "list_price": 505.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58978-home_default/495485-sci-fischer-rc4-noize-sl-jrm.jpg",
       "image": "images/23d180b6ce2e584ee269.webp"
@@ -8556,9 +9111,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 325.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 325.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/68128-home_default/496832-sci-head-wc-rebels-xr-lyt.jpg",
       "image": "images/c7fd7eb70bbe86898bf3.webp"
@@ -8627,9 +9187,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1085.0,
           "list_price": 1550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1085.0,
+          "list_price": 1550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/66581-home_default/496906-sci-rossignol-hero-master-st.jpg",
       "image": "images/da79826f4f884ad42850.webp"
@@ -8698,9 +9263,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 530.0,
           "list_price": 719.98
+        },
+        {
+          "date": "2026-12-18",
+          "price": 530.0,
+          "list_price": 719.98
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63433-home_default/497038-sci-atomic-nyi-redter-g9.jpg",
       "image": "images/340f656d620eada6442e.webp"
@@ -8769,9 +9339,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 859.0,
           "list_price": 1230.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 859.0,
+          "list_price": 1230.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/72281-home_default/498326-wc-rebels-e-sl-pro-rp-wcr-14.jpg",
       "image": "images/2c95f5ad0b65ba0c04cb.webp"
@@ -8840,9 +9415,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 924.0,
           "list_price": 1320.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 924.0,
+          "list_price": 1320.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70635-home_default/505719-hero-athlete-gs-185-r22-spx-15-rockerace.jpg",
       "image": "images/8b655167abb870abd98a.webp"
@@ -8911,9 +9491,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 630.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 630.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/73232-home_default/505722-hero-sl-pro-128-149-r21-pro-spx-11-gw-b73.jpg",
       "image": "images/5afcb1a0f7add6c91bf8.webp"
@@ -8982,9 +9567,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 413.0,
           "list_price": 590.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 413.0,
+          "list_price": 590.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/73256-home_default/505723-hero-sl-pro-128-149-r21-pro-nx-10-gw-b73.jpg",
       "image": "images/d88ae28f80bb6a429372.webp"
@@ -9072,7 +9662,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/73246-home_default/505726-hero-gs-pro-126-171-r21-pro-spx-11-gw-b73.jpg",
       "image": "images/d98dcdf85a4bcf4e70e8.webp"
     },
@@ -9140,9 +9730,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 413.0,
           "list_price": 590.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 413.0,
+          "list_price": 590.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/73219-home_default/505727-hero-gs-pro-126-171-r21-pro-nx-10-gw-b73.jpg",
       "image": "images/6d32cad651d790018a93.webp"
@@ -9211,9 +9806,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 393.0,
           "list_price": 605.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 393.0,
+          "list_price": 605.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62934-home_default/506362-wcr-egs-rebel-team-sw-rp-wcr-t-evo-9-gw-ca.jpg",
       "image": "images/5411a46b0ffe096353b2.jpg"
@@ -9282,9 +9882,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 945.0,
           "list_price": 1320.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 945.0,
+          "list_price": 1320.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63118-home_default/506366-speed-course-wc-gs-185-r22-spx-15-rockerace.jpg",
       "image": "images/9d7564716b497e0d3ff5.webp"
@@ -9353,9 +9958,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 784.0,
           "list_price": 1120.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 784.0,
+          "list_price": 1120.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63077-home_default/506367-speed-course-wc-gs-170-182-r22-spx-12-rockerace-gw.jpg",
       "image": "images/f6749e682cae035a0e5d.webp"
@@ -9424,9 +10034,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 378.0,
           "list_price": 540.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 378.0,
+          "list_price": 540.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63090-home_default/506368-speed-omg-team-sl-r21-pro-nx-7-gw-b73.jpg",
       "image": "images/a9120a6917cf39a14543.webp"
@@ -9495,9 +10110,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 413.0,
           "list_price": 590.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 413.0,
+          "list_price": 590.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63106-home_default/506369-speed-omg-team-sl-r21-pro-nx-10-gw-b73.jpg",
       "image": "images/1fed89c75868e69add15.webp"
@@ -9566,9 +10186,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 630.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 630.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63068-home_default/506370-speed-omg-team-sl-r21-pro-spx-11-gw-b73.jpg",
       "image": "images/1d8ba18837f30b9a9ae4.webp"
@@ -9637,9 +10262,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 385.0,
           "list_price": 540.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 385.0,
+          "list_price": 540.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63098-home_default/506371-speed-team-gs-126-171-r21-pro-nx-7-gw-b73.jpg",
       "image": "images/3ef0d48d9fe74811fbda.webp"
@@ -9708,9 +10338,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 420.0,
           "list_price": 590.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 420.0,
+          "list_price": 590.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63057-home_default/506373-speed-team-gs-126-171-r21-pro-nx-10-gw-b73.jpg",
       "image": "images/6951bcce7a33064cf5f5.webp"
@@ -9779,9 +10414,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 450.0,
           "list_price": 630.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 450.0,
+          "list_price": 630.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63112-home_default/506374-speed-team-gs-126-171-r21-pro-spx-11-gw-b73.jpg",
       "image": "images/0888aa6fb20f05c9fd83.webp"
@@ -9850,9 +10490,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1050.0,
           "list_price": 1540.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1050.0,
+          "list_price": 1540.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/73842-home_default/506398-hero-fis-sl-157-r22-px-18-wc-rockerace.jpg",
       "image": "images/7e787bc68b8b42fffc94.webp"
@@ -9921,9 +10566,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1100.0,
           "list_price": 1540.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1100.0,
+          "list_price": 1540.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/73870-home_default/506399-hero-a-fis-gs-fac-188-r22-px-18-wc-rockerace.jpg",
       "image": "images/addec39e7027805036bc.webp"
@@ -9992,9 +10642,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1078.0,
           "list_price": 1540.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1078.0,
+          "list_price": 1540.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63147-home_default/506522-speed-omg-fis-sl-fac-165-r22-px-18-wc-rockerace.jpg",
       "image": "images/8b8892f7c338f556f67b.webp"
@@ -10063,9 +10718,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1078.0,
           "list_price": 1540.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1078.0,
+          "list_price": 1540.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63157-home_default/506525-speed-wc-fis-gs-fac-193-r22-px-18-wc-rockerac.jpg",
       "image": "images/35a9a7f1ab56d0e40198.webp"
@@ -10134,9 +10794,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 994.0,
           "list_price": 1420.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 994.0,
+          "list_price": 1420.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/75427-home_default/506526-speed-crs-fis-gs-fac-188-r22-spx-15-rockerace.jpg",
       "image": "images/b6b4f344c8dada6e3857.webp"
@@ -10205,9 +10870,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 349.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 349.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108010-home_default/507492-stormbird-72-tpc-10-demo.jpg",
       "image": "images/a0114a8f90a887b34a8e.webp"
@@ -10276,9 +10946,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 168.0,
           "list_price": 210.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 168.0,
+          "list_price": 210.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62181-home_default/507509-firebird-jr-110-150fdt-jr-7.jpg",
       "image": "images/843f16a8e7bf3d5f9604.webp"
@@ -10347,9 +11022,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 164.0,
           "list_price": 235.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 164.0,
+          "list_price": 235.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/124845-home_default/547938-my-first-ski-pre-drilled-tea.jpg",
       "image": "images/816870f4aa5f148ae2a7.webp"
@@ -10421,7 +11101,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/94387-home_default/548269-arcade-w-84-konect-flat-senza.jpg",
       "image": "images/4d0eac692ec8f9485add.jpg"
     },
@@ -10489,9 +11169,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1599.0,
           "list_price": null
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1599.0,
+          "list_price": null
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/74742-home_default/549897-laser-sc-srt-speed-srt-12.jpg",
       "image": "images/fbe1fcc95472618ef755.webp"
@@ -10560,9 +11245,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 617.0,
           "list_price": 950.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 617.0,
+          "list_price": 950.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/79881-home_default/552539-kore-94-ti-attack-14-gw-brak.jpg",
       "image": "images/dc29896991c5d35403bb.jpg"
@@ -10631,9 +11321,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 879.0,
           "list_price": 1100.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 879.0,
+          "list_price": 1100.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62796-home_default/555505-firebird-hrc-comp13-demo.jpg",
       "image": "images/31f3ea4ba3ee6346dd38.webp"
@@ -10702,9 +11397,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 175.0,
           "list_price": 270.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 175.0,
+          "list_price": 270.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/141556-home_default/556555-supershape-t-easy-rjrs-75-gw.jpg",
       "image": "images/8124195203fbe6ad92b3.jpg"
@@ -10773,9 +11473,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 169.0,
           "list_price": 260.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 169.0,
+          "list_price": 260.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/141518-home_default/556556-supershape-t-easy-rjrs-45-gw.jpg",
       "image": "images/f0336c879a9e6ce619ac.webp"
@@ -10844,9 +11549,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 565.0,
           "list_price": 870.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 565.0,
+          "list_price": 870.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/77388-home_default/558503-power-joy-joy-12-prd.jpg",
       "image": "images/980d4b4fc800b42dba55.webp"
@@ -10915,9 +11625,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 599.0,
           "list_price": 750.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 599.0,
+          "list_price": 750.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/67046-home_default/568082-mantra-88-flat.jpg",
       "image": "images/f70c890a39579389d0f1.webp"
@@ -10986,9 +11701,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/67058-home_default/568084-revolt-90-flat.jpg",
       "image": "images/89f7f0a25d7900bbae08.webp"
@@ -11057,9 +11777,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1039.0,
           "list_price": 1300.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1039.0,
+          "list_price": 1300.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/66836-home_default/568085-racetiger-gs-master-comp16-gw-red.jpg",
       "image": "images/7233d80e2c7e42b2e4c3.webp"
@@ -11128,9 +11853,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 879.0,
           "list_price": 1100.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 879.0,
+          "list_price": 1100.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108011-home_default/568086-racetiger-gs-rmot-t-12-red.jpg",
       "image": "images/e1e668ab2ebb9b83f172.webp"
@@ -11199,9 +11929,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1039.0,
           "list_price": 1300.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1039.0,
+          "list_price": 1300.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/66889-home_default/568087-racetiger-sl-master-comp16-gw-red.jpg",
       "image": "images/23953c588f3f1ed1c3e0.webp"
@@ -11270,9 +12005,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 879.0,
           "list_price": 1100.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 879.0,
+          "list_price": 1100.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/66903-home_default/568088-racetiger-sl-rmot-t-12-red.jpg",
       "image": "images/aeb07492e7d1f1a701a3.webp"
@@ -11341,9 +12081,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 744.0,
           "list_price": 930.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 744.0,
+          "list_price": 930.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/67073-home_default/568089-racetiger-mc-black-vmot-12-blk.jpg",
       "image": "images/6e8491c2dfa4338f4d1a.jpg"
@@ -11412,9 +12157,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 744.0,
           "list_price": 930.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 744.0,
+          "list_price": 930.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/67078-home_default/568090-racetiger-sc-yellow-vmot-12-yel.jpg",
       "image": "images/c3153f8f7708aa1b8bd0.webp"
@@ -11483,9 +12233,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 159.0,
           "list_price": 200.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 159.0,
+          "list_price": 200.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/112034-home_default/568091-racetiger-jr-yellow-45-vmot-jr.jpg",
       "image": "images/77b43a25767a2aabe3e2.webp"
@@ -11554,9 +12309,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 176.0,
           "list_price": 220.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 176.0,
+          "list_price": 220.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/112047-home_default/568092-racetiger-jr-yellow-70-vmot-jr.jpg",
       "image": "images/771a430b12898e6fe2bd.jpg"
@@ -11625,9 +12385,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 256.0,
           "list_price": 320.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 256.0,
+          "list_price": 320.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/67094-home_default/568093-racetiger-jr-pro-70-vmot-jr.jpg",
       "image": "images/900b39c8cc1307b193d1.webp"
@@ -11696,9 +12461,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 559.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 559.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/67032-home_default/568128-mantra-84-flat.jpg",
       "image": "images/e871ee1fcdd4eac50344.jpg"
@@ -11767,9 +12537,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 416.0,
           "list_price": 520.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 416.0,
+          "list_price": 520.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/66992-home_default/568131-peregrine-xt-vmot-11-blk.jpg",
       "image": "images/08c3f64a59a7192cf7af.jpg"
@@ -11838,9 +12613,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1039.0,
           "list_price": 1300.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1039.0,
+          "list_price": 1300.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108018-home_default/568186-peregrine-72-master-comp16-gw-vio.jpg",
       "image": "images/caeecbfab3a959b2ebab.webp"
@@ -11909,9 +12689,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 629.0,
           "list_price": 900.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 629.0,
+          "list_price": 900.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/72265-home_default/568840-supershape-e-magnum-sw-bb-pr-prd-12-gw.jpg",
       "image": "images/a0919eb4f30ab2bb125e.jpg"
@@ -11980,9 +12765,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 509.0,
           "list_price": 730.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 509.0,
+          "list_price": 730.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62996-home_default/568842-wc-rebels-eslr-lyt-pr-pr-11-gw.jpg",
       "image": "images/35a2a8b2eb9740740063.webp"
@@ -12051,9 +12841,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/112009-home_default/568854-xtr-rc4-pro-rs10-pr.jpg",
       "image": "images/989963cb594aabe0f525.jpg"
@@ -12122,9 +12917,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1060.0,
           "list_price": 1500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1060.0,
+          "list_price": 1500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63002-home_default/568963-wcr-e-gs-rebel-fis-sw-rp-wcr-14-freeflex-st-16x.jpg",
       "image": "images/74b0e37def9f3bc9ef18.jpg"
@@ -12193,9 +12993,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 789.0,
           "list_price": 1130.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 789.0,
+          "list_price": 1130.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/72297-home_default/568964-crux-87-pro-almonte-12-pt-br90.jpg",
       "image": "images/9bc7b10fbdd4ce8f01dc.webp"
@@ -12264,9 +13069,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 524.0,
           "list_price": 1050.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 524.0,
+          "list_price": 1050.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62758-home_default/569275-sci-supershape-e-magnum-piastra-sw-bb-pr-attacchi-prd-12-gw-all-round-2027.jpg",
       "image": "images/a67d4d610a9554e1051f.jpg"
@@ -12335,9 +13145,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63428-home_default/569405-sci-spitfire-ca-r-attacchi-tp2-comp10-fdt.jpg",
       "image": "images/01034fb7a88e6a3a954a.webp"
@@ -12406,9 +13221,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 489.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 489.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63450-home_default/569406-sci-spitfire-ti-attacchi-tp2-lt-11-fdt-all-round-2027.jpg",
       "image": "images/6a21fce6c885bd49f01d.webp"
@@ -12477,9 +13297,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 525.0,
           "list_price": 750.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 525.0,
+          "list_price": 750.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/129435-home_default/569408-enforcer-99-flat.jpg",
       "image": "images/d8122b3336db99a50c97.webp"
@@ -12548,9 +13373,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 584.0,
           "list_price": 730.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 584.0,
+          "list_price": 730.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/65008-home_default/569517-sci-racetiger-gs-r-jr-piastra-jr-plate-attacco-comp-12-2027.jpg",
       "image": "images/919b48fa5a203671ee15.webp"
@@ -12619,9 +13449,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 179.0,
           "list_price": 250.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 179.0,
+          "list_price": 250.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63035-home_default/569953-sci-supershape-team-easy-jrs-attacchi-jrs-45-gw-ca.jpg",
       "image": "images/851a8cb6f65f40cf6a6f.webp"
@@ -12690,9 +13525,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 489.0,
           "list_price": 699.9
+        },
+        {
+          "date": "2026-12-18",
+          "price": 489.0,
+          "list_price": 699.9
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/125364-home_default/570553-ski-sea-98.jpg",
       "image": "images/6c80093844fd72a2f4da.jpg"
@@ -12761,9 +13601,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 454.0,
           "list_price": 649.9
+        },
+        {
+          "date": "2026-12-18",
+          "price": 454.0,
+          "list_price": 649.9
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/125373-home_default/570638-ski-sea-85.jpg",
       "image": "images/0f92e16c245637d964ac.jpg"
@@ -12832,9 +13677,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 524.0,
           "list_price": 749.9
+        },
+        {
+          "date": "2026-12-18",
+          "price": 524.0,
+          "list_price": 749.9
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/125387-home_default/570639-ski-sea-108.jpg",
       "image": "images/fd3f17306f00ab5d47cf.webp"
@@ -12903,9 +13753,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 349.0,
           "list_price": 625.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 349.0,
+          "list_price": 625.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/66580-home_default/571360-nova-6-xpress-xpress-w-11-gw-b83-granit-whit.jpg",
       "image": "images/0f7e1ac435eedcdbc6da.webp"
@@ -12974,9 +13829,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 524.0,
           "list_price": 699.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 524.0,
+          "list_price": 699.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/114988-home_default/571530-skis-prodigy-1-rt-strive-11-gw.jpg",
       "image": "images/315686f3b382c940ca96.jpg"
@@ -13045,9 +13905,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 524.0,
           "list_price": 699.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 524.0,
+          "list_price": 699.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/109141-home_default/571532-skis-studio-1.jpg",
       "image": "images/71d617d718ce82d55705.jpg"
@@ -13116,9 +13981,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 279.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 279.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/67388-home_default/571665-sci-discovery-70-am-attacco-pr-10-gw-promo.jpg",
       "image": "images/9a3adc3dcaf8fd4f7f41.webp"
@@ -13187,9 +14057,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 328.0,
           "list_price": 410.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 328.0,
+          "list_price": 410.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/72469-home_default/571666-shape-30-pr-10-gw-promo.jpg",
       "image": "images/47b7fd45c7ac4b00cc4a.webp"
@@ -13258,9 +14133,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 665.0,
           "list_price": 950.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 665.0,
+          "list_price": 950.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71065-home_default/571950-sci-kore-88-ti-attacchi-attack-14-gw-freeride-2027.jpg",
       "image": "images/f8efccb03fbb96dc7dca.webp"
@@ -13329,9 +14209,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1500.0,
           "list_price": null
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1500.0,
+          "list_price": null
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/68872-home_default/572386-h-power68-comp-13-fdt-gw-din.jpg",
       "image": "images/d33e64752ab1de313703.jpg"
@@ -13400,9 +14285,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1650.0,
           "list_price": null
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1650.0,
+          "list_price": null
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/69988-home_default/572393-sci-pro-attacchi-comp-16-gw-on-piste-2027.jpg",
       "image": "images/cbd330cec42fff82c621.jpg"
@@ -13474,7 +14364,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/70739-home_default/572413-sci-redster-j4-attacchi-l-6-gw-on-piste-junior.jpg",
       "image": "images/acc9bf51d6455b230d28.webp"
     },
@@ -13542,9 +14432,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 229.0,
           "list_price": 329.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 229.0,
+          "list_price": 329.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/90654-home_default/572414-bent-chetler-mini-153-163.jpg",
       "image": "images/a161dde19a9b2e075318.webp"
@@ -13613,9 +14508,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 599.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 599.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70742-home_default/572417-sci-redster-x5-teal-attacchi-m-10-gw-on-piste-easy-carving-2027.jpg",
       "image": "images/f6fee9549b19e12a4dfe.webp"
@@ -13725,9 +14625,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 559.0,
           "list_price": 799.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 559.0,
+          "list_price": 799.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/90664-home_default/572471-bent-chetler-120.jpg",
       "image": "images/5f0f4e5afe0720fa4754.webp"
@@ -13796,9 +14701,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 279.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 279.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/132210-home_default/572584-n-depart-ten.jpg",
       "image": "images/56f88e780dc2fbf087bf.webp"
@@ -13867,9 +14777,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 839.0,
           "list_price": 1200.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 839.0,
+          "list_price": 1200.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71172-home_default/572585-sci-equipe-gs-pro-attacchi-i12-gw-racing-2027.jpg",
       "image": "images/9416fb22167d74e08cf9.webp"
@@ -13938,9 +14853,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 699.0,
           "list_price": 1000.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 699.0,
+          "list_price": 1000.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71178-home_default/572586-sci-equipe-gs-12-attacchi-i12-gw-race-carve-gs-2027.jpg",
       "image": "images/1b45743531f3fdae61cf.webp"
@@ -14009,9 +14929,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 559.0,
           "list_price": 800.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 559.0,
+          "list_price": 800.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71203-home_default/572588-sci-equipe-sl-10-attacchi-mi12-gw-race-carve-sl-2027.jpg",
       "image": "images/d334402ef5f9637b44f4.webp"
@@ -14080,9 +15005,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 455.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 455.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/132180-home_default/572589-e-equipe-8-m11-gw.jpg",
       "image": "images/f4109d5907660c7a967a.webp"
@@ -14151,9 +15081,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 385.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 385.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71209-home_default/572590-sci-s-max-8-attacchi-m10-gw-l80-on-piste-2027.jpg",
       "image": "images/95da8eaeee2b8ef72e84.jpg"
@@ -14222,9 +15157,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 279.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 279.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/132191-home_default/572606-e-s-max-4-m10-gw-l80.jpg",
       "image": "images/17de33a1e963ae191732.webp"
@@ -14293,9 +15233,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 385.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 385.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/135152-home_default/572609-n-qst-94-lilac.jpg",
       "image": "images/9de79d222f45c721929f.webp"
@@ -14364,9 +15309,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 719.0,
           "list_price": 799.95
+        },
+        {
+          "date": "2026-12-18",
+          "price": 719.0,
+          "list_price": 799.95
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/86485-home_default/572783-arv-116-jj-ul.jpg",
       "image": "images/9ab31eab27df15720d71.jpg"
@@ -14435,9 +15385,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 539.0,
           "list_price": 599.95
+        },
+        {
+          "date": "2026-12-18",
+          "price": 539.0,
+          "list_price": 599.95
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/100416-home_default/572784-arv-100-madsteez.jpg",
       "image": "images/48a654a0cec9a7cc3715.webp"
@@ -14506,9 +15461,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 494.0,
           "list_price": 549.95
+        },
+        {
+          "date": "2026-12-18",
+          "price": 494.0,
+          "list_price": 549.95
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/86499-home_default/572785-arv-94-madsteez.jpg",
       "image": "images/6187779e1aca7ad4bb88.webp"
@@ -14577,9 +15537,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 449.0,
           "list_price": 499.95
+        },
+        {
+          "date": "2026-12-18",
+          "price": 449.0,
+          "list_price": 499.95
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/143705-home_default/572786-arv-88-madsteez.jpg",
       "image": "images/ce11b23e984a028f303b.webp"
@@ -14648,9 +15613,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 629.0,
           "list_price": 699.95
+        },
+        {
+          "date": "2026-12-18",
+          "price": 629.0,
+          "list_price": 699.95
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/86492-home_default/572788-antimatter-92.jpg",
       "image": "images/fb0c062b1ea1e7929c4f.webp"
@@ -14719,9 +15689,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 539.0,
           "list_price": 599.95
+        },
+        {
+          "date": "2026-12-18",
+          "price": 539.0,
+          "list_price": 599.95
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/131685-home_default/572789-bdog-94.jpg",
       "image": "images/1aa0149e00ebadca25b2.webp"
@@ -14790,9 +15765,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 539.0,
           "list_price": 599.95
+        },
+        {
+          "date": "2026-12-18",
+          "price": 539.0,
+          "list_price": 599.95
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/131678-home_default/572790-edollo-91.jpg",
       "image": "images/1fbbf96f149fef6d2fbf.webp"
@@ -14861,9 +15841,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 799.0,
           "list_price": 1000.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 799.0,
+          "list_price": 1000.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108093-home_default/573132-mindbender-96-griffon-x-13-black.jpg",
       "image": "images/64bb1c6e0e0c7fbad391.jpg"
@@ -14932,9 +15917,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 749.0,
           "list_price": 940.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 749.0,
+          "list_price": 940.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108115-home_default/573133-mindbender-88-griffon-13-mn-black.jpg",
       "image": "images/be13230aaba3a0da266a.webp"
@@ -15003,9 +15993,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 424.0,
           "list_price": 530.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 424.0,
+          "list_price": 530.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108121-home_default/573134-reckoner-92-squire-10-blackanthracite.jpg",
       "image": "images/39df7ee8d6aba538055e.jpg"
@@ -15074,9 +16069,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 589.0,
           "list_price": 740.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 589.0,
+          "list_price": 740.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108129-home_default/573135-omen-90-griffon-13-mn-black.jpg",
       "image": "images/88b4827caeeafff55983.jpg"
@@ -15145,9 +16145,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 599.0,
           "list_price": 750.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 599.0,
+          "list_price": 750.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/135166-home_default/573143-mindbender-96.jpg",
       "image": "images/70a5c5ba922752f59e3a.webp"
@@ -15216,9 +16221,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 559.0,
           "list_price": 800.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 559.0,
+          "list_price": 800.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108139-home_default/573144-blur-74-mxc-12-tcx-light-quikclik-black-anthracite.jpg",
       "image": "images/9a0960e391787631ee9b.jpg"
@@ -15287,9 +16297,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 279.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 279.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/125244-home_default/573167-honey-badger.jpg",
       "image": "images/7e0509497a42b28ae399.webp"
@@ -15358,9 +16373,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/125273-home_default/573168-blend.jpg",
       "image": "images/47a69d42acd855bf7340.webp"
@@ -15429,9 +16449,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 2069.0,
           "list_price": null
+        },
+        {
+          "date": "2026-12-18",
+          "price": 2069.0,
+          "list_price": null
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/129244-home_default/573196-laser-wrt-pro-mo-edt-wrt-d20wrt-12-gw.jpg",
       "image": "images/50d33c5d0a8fb443a402.webp"
@@ -15500,9 +16525,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 2099.0,
           "list_price": null
+        },
+        {
+          "date": "2026-12-18",
+          "price": 2099.0,
+          "list_price": null
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/129245-home_default/573197-laser-wrt-pro-mo-edtsrt-carbon-d20srt12.jpg",
       "image": "images/bff1ed27b6a84202bc6d.webp"
@@ -15571,9 +16601,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1699.0,
           "list_price": null
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1699.0,
+          "list_price": null
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/109216-home_default/573198-laser-wrt-srt-speed-d20srt12.jpg",
       "image": "images/4f50016adaa98a8e41b8.webp"
@@ -15642,9 +16677,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1599.0,
           "list_price": null
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1599.0,
+          "list_price": null
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/129243-home_default/573199-laser-sx-srt-speed-d20srt12.jpg",
       "image": "images/22f2337bf31b739f82ba.webp"
@@ -15713,9 +16753,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1549.0,
           "list_price": null
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1549.0,
+          "list_price": null
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/129246-home_default/573200-montero-ax-strive-13d.jpg",
       "image": "images/b929f1744e0cf00362d0.webp"
@@ -15784,9 +16829,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 629.0,
           "list_price": 900.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 629.0,
+          "list_price": 900.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/73060-home_default/573297-m-free-112-f-team-open.jpg",
       "image": "images/ddcaa47b094529512eff.webp"
@@ -15855,9 +16905,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1219.0,
           "list_price": 1400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1219.0,
+          "list_price": 1400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/73893-home_default/573375-hero-st-ti-r22-spx-14-rockerace-gw-white-blac.jpg",
       "image": "images/46d70456d249c3ef4b39.webp"
@@ -15926,9 +16981,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1219.0,
           "list_price": 1400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1219.0,
+          "list_price": 1400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/73894-home_default/573376-hero-lt-ti-r22-spx-14-rockerace-gw-white-blac.jpg",
       "image": "images/1c26440d4508bac33eef.webp"
@@ -15997,9 +17057,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 805.0,
           "list_price": 1150.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 805.0,
+          "list_price": 1150.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/73895-home_default/573377-hero-st-ti-konect-nx-12-konect-gw-b80-silver-red.jpg",
       "image": "images/3e517467598940ea279f.webp"
@@ -16068,9 +17133,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 805.0,
           "list_price": 1150.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 805.0,
+          "list_price": 1150.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/73896-home_default/573378-hero-lt-ti-konect-nx-12-konect-gw-b80-silver-red.jpg",
       "image": "images/7e5a2197c97c6181b1ad.webp"
@@ -16139,9 +17209,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 665.0,
           "list_price": 950.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 665.0,
+          "list_price": 950.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/73902-home_default/573379-hero-mt-ti-cam-konect-nx-12-konect-gw-b80-silver-red.jpg",
       "image": "images/dffe3ac1ee46e4f86ce9.webp"
@@ -16210,9 +17285,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 559.0,
           "list_price": 800.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 559.0,
+          "list_price": 800.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/73920-home_default/573381-nova-savage-xpress-w-11-gw-b83-granit-blk.jpg",
       "image": "images/01887c85aa663c7a514b.jpg"
@@ -16281,9 +17361,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 367.0,
           "list_price": 525.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 367.0,
+          "list_price": 525.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/73924-home_default/573382-nova-4-xpress-xpress-w-10-gw-b83-granit-blk.jpg",
       "image": "images/a3c32bcac158592cd07d.jpg"
@@ -16352,9 +17437,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 315.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 315.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/73934-home_default/573383-nova-2-xpress-xpress-w-10-gw-b83-granit-whit.jpg",
       "image": "images/de4c4c7739c273c30ae7.jpg"
@@ -16423,9 +17513,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 367.0,
           "list_price": 525.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 367.0,
+          "list_price": 525.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/73936-home_default/573384-soul-pro-xpress-xpress-10-gw-b93-black.jpg",
       "image": "images/543fb6e12ac4b055fe94.jpg"
@@ -16494,9 +17589,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 238.0,
           "list_price": 340.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 238.0,
+          "list_price": 340.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/73956-home_default/573386-hero-pro-multi-event-xpress-jr-xpress-7-gw-b83-black.jpg",
       "image": "images/9b658daccd170a645ca9.webp"
@@ -16565,9 +17665,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 203.0,
           "list_price": 290.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 203.0,
+          "list_price": 290.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/73961-home_default/573387-hero-pro-multi-event-kid-x-kid-4-gw-b76-black.jpg",
       "image": "images/65299ab1b381e03acdfc.jpg"
@@ -16636,9 +17741,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 249.0,
           "list_price": 375.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 249.0,
+          "list_price": 375.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/75304-home_default/573388-react-rtx-xpress-rtl-xpress-10-gw-b83-black.jpg",
       "image": "images/db563e31ea651d0e7b0b.webp"
@@ -16710,7 +17820,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/86367-home_default/573405-sender-100-open.jpg",
       "image": "images/236627de55b346bc2010.webp"
     },
@@ -16778,9 +17888,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 595.0,
           "list_price": 850.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 595.0,
+          "list_price": 850.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/75314-home_default/573406-nova-10-xpress-xpress-w-11-gw-b83-tonic-sun.jpg",
       "image": "images/6bd6e6b2cd7ed749f452.webp"
@@ -16849,9 +17964,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 308.0,
           "list_price": 440.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 308.0,
+          "list_price": 440.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/109172-home_default/573407-sender-pro-open.jpg",
       "image": "images/4b1f27ed2f0dfd8f3839.webp"
@@ -16920,9 +18040,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 959.0,
           "list_price": 1200.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 959.0,
+          "list_price": 1200.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/75322-home_default/573418-savage-piste-konect-nx-12-konect-gw-b80-savage.jpg",
       "image": "images/e2134da76d55acbbe546.webp"
@@ -16991,9 +18116,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 857.0,
           "list_price": 1225.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 857.0,
+          "list_price": 1225.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/73064-home_default/573427-speed-master-sl-konect-spx-14-konect-gw-b80-silver-red.jpg",
       "image": "images/2326f26b9245c016ed4d.webp"
@@ -17062,9 +18192,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1015.0,
           "list_price": 1450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1015.0,
+          "list_price": 1450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/73073-home_default/573428-speed-crs-master-gs-r22-spx-15-rockerace-silver-red.jpg",
       "image": "images/b30bfd6615f179adf7a4.webp"
@@ -17133,9 +18268,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 857.0,
           "list_price": 1225.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 857.0,
+          "list_price": 1225.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/73091-home_default/573429-speed-crs-master-gs-konect-spx-14-konect-gw-b80-silver-red.jpg",
       "image": "images/18184432cc0a606c3d91.webp"
@@ -17204,9 +18344,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 699.0,
           "list_price": 1000.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 699.0,
+          "list_price": 1000.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/73101-home_default/573430-speed-650-konect-spx-12-konect-gw-b80-blue-steel.jpg",
       "image": "images/7e00b041b5ebbe268d37.webp"
@@ -17275,9 +18420,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 455.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 455.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/143723-home_default/573433-m-cross-88-open.jpg",
       "image": "images/9db6fc5263b950714e55.jpg"
@@ -17346,9 +18496,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 489.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 489.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/129421-home_default/573435-m-pro-94-ti-open.jpg",
       "image": "images/39e9d8549d64b96444b2.jpg"
@@ -17417,9 +18572,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 437.0,
           "list_price": 625.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 437.0,
+          "list_price": 625.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/120956-home_default/573439-elite-5-xpress-xpress-w-11-gw-b83-dark-green.jpg",
       "image": "images/a4e51b2f8bc96d7db3cc.webp"
@@ -17488,9 +18648,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 489.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 489.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/121018-home_default/573445-mcross-82-konect-nx-12-konect-gw-b90-orange-met.jpg",
       "image": "images/bb720586716ccab7b945.webp"
@@ -17559,9 +18724,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 525.0,
           "list_price": 750.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 525.0,
+          "list_price": 750.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/129428-home_default/573446-mfree-100-open.jpg",
       "image": "images/b3e0fce8f1d1c95f2378.webp"
@@ -17630,9 +18800,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 469.0,
           "list_price": 670.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 469.0,
+          "list_price": 670.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/100398-home_default/573473-n-stance-pro-86.jpg",
       "image": "images/fa8460c45657c80f9242.webp"
@@ -17701,9 +18876,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 504.0,
           "list_price": 720.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 504.0,
+          "list_price": 720.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/100405-home_default/573474-n-stance-pro-90.jpg",
       "image": "images/b3947a119d0d37fa3096.webp"
@@ -17772,9 +18952,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 475.0,
           "list_price": 679.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 475.0,
+          "list_price": 679.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/95421-home_default/573535-bent-90-str-12-gw.jpg",
       "image": "images/f99b303c41e47b740806.webp"
@@ -17843,9 +19028,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 874.0,
           "list_price": 1249.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 874.0,
+          "list_price": 1249.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/120912-home_default/573615-rx12-sl-raceplate-k14-freeflex-st.jpg",
       "image": "images/4d9d7b432ef3b214bc87.jpg"
@@ -17914,9 +19104,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 874.0,
           "list_price": 1249.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 874.0,
+          "list_price": 1249.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/120909-home_default/573616-rx12-gs-raceplate-k14-freeflex-st.jpg",
       "image": "images/6791e6c94c7ca91d07bc.webp"
@@ -17985,9 +19180,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 629.0,
           "list_price": 899.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 629.0,
+          "list_price": 899.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/120897-home_default/573617-rx11-prem-k12-tri-gw.jpg",
       "image": "images/7de7352ef7fd6c309dab.webp"
@@ -18056,9 +19256,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 489.0,
           "list_price": 699.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 489.0,
+          "list_price": 699.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/120894-home_default/573618-rx9-prem-k12-tri-gw.jpg",
       "image": "images/4d45ae9f164d520d2b2e.jpg"
@@ -18127,9 +19332,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 129.0,
           "list_price": 189.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 129.0,
+          "list_price": 189.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/120906-home_default/573619-kx-holly-prem-k45-jrs-gw.jpg",
       "image": "images/4fbc5bbf7aa8103cbec3.webp"
@@ -18188,9 +19398,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 174.0,
           "list_price": 249.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 174.0,
+          "list_price": 249.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/120900-home_default/573620-rx12-alpha-prem-k45-jrs-gw.jpg",
       "image": "images/a8490f09dd6a63d11ff2.webp"
@@ -18249,9 +19464,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 195.0,
           "list_price": 279.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 195.0,
+          "list_price": 279.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/120903-home_default/573621-rx12-alpha-prem-k75-jrs-gw.jpg",
       "image": "images/098fac09b41f12ec2003.webp"
@@ -18320,9 +19540,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/60895-home_default/507481-mach-boa-mv-130.jpg",
       "image": "images/bd0f73bf04999c486d82.webp"
@@ -18391,9 +19616,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62500-home_default/556615-mach-boa-hv-130.jpg",
       "image": "images/5d0e619abea45c5476f4.webp"
@@ -18462,9 +19692,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 69.0,
           "list_price": 90.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 69.0,
+          "list_price": 90.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57115-home_default/491663-scarponi-sci-dalbello-cx-10-cabrio-gw.jpg",
       "image": "images/a9b02161ad66f000ee46.webp"
@@ -18533,9 +19768,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 159.0,
           "list_price": 200.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 159.0,
+          "list_price": 200.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63535-home_default/569133-dobermann-60.jpg",
       "image": "images/d1b0266eec69c5e18dc4.webp"
@@ -18604,9 +19844,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 136.0,
           "list_price": 170.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 136.0,
+          "list_price": 170.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63489-home_default/491666-scarponi-sci-dalbello-drs-60-jr.jpg",
       "image": "images/8001264a85217344fc5e.jpg"
@@ -18675,9 +19920,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 208.0,
           "list_price": 260.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 208.0,
+          "list_price": 260.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62820-home_default/494777-speed-rental-hv.jpg",
       "image": "images/a9843beede38c73b9aa0.webp"
@@ -18746,9 +19996,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 709.0,
           "list_price": 890.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 709.0,
+          "list_price": 890.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63890-home_default/549705-raptor-wcr-3-rv.jpg",
       "image": "images/6f8c1c412238538fb3b2.webp"
@@ -18817,9 +20072,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 496.0,
           "list_price": 620.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 496.0,
+          "list_price": 620.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57924-home_default/491102-scarponi-sci-head-raptor-wcr-120s-pv.jpg",
       "image": "images/a91ccb5f759852f26ac0.webp"
@@ -18888,9 +20148,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 344.0,
           "list_price": 430.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 344.0,
+          "list_price": 430.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62512-home_default/507414-mach-boa-hv-90-rt-gw.jpg",
       "image": "images/c7b95074bb66a1b4cf16.webp"
@@ -18959,9 +20224,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 599.0,
           "list_price": 750.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 599.0,
+          "list_price": 750.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/60917-home_default/507493-mach-boa-mv-130-dual.jpg",
       "image": "images/08ec9523a4ad8e021b5f.jpg"
@@ -19030,9 +20300,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 539.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 539.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57150-home_default/549902-mach1-lv-115-w-td2.jpg",
       "image": "images/d8a718c74874902f4bb4.webp"
@@ -19101,9 +20376,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63669-home_default/568788-kaliber-pro-110-lv-gw-boa.jpg",
       "image": "images/f6cf13d15eff583de2b6.webp"
@@ -19172,9 +20452,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 224.0,
           "list_price": 280.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 224.0,
+          "list_price": 280.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57124-home_default/491672-scarponi-sci-dalbello-veloce-max-gw-90.jpg",
       "image": "images/fcd74c5d70b4b50b2fbb.webp"
@@ -19243,9 +20528,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 615.0,
           "list_price": 759.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 615.0,
+          "list_price": 759.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57824-home_default/493757-scarponi-sci-atomic-hawx-ultra-130-s-dual-boa.jpg",
       "image": "images/b8b40109436bf9d1f150.webp"
@@ -19314,9 +20604,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 368.0,
           "list_price": 460.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 368.0,
+          "list_price": 460.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57055-home_default/490401-scarponi-sci-lange-rs-110-sc.jpg",
       "image": "images/bbeec41b7078e31fd3a9.webp"
@@ -19385,9 +20680,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 94.0,
           "list_price": 135.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 94.0,
+          "list_price": 135.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/59172-home_default/478456-scarponi-sci-head-j3-jr.jpg",
       "image": "images/f41acc9acd8e96dd9caa.webp"
@@ -19456,9 +20756,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 279.0,
           "list_price": 430.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 279.0,
+          "list_price": 430.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/54542-home_default/484861-scarponi-sci-dalbello-veloce-95-w-gw.jpg",
       "image": "images/ffe64595ef5e52d1268d.webp"
@@ -19527,9 +20832,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 143.0,
           "list_price": 220.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 143.0,
+          "list_price": 220.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58947-home_default/472355-scarponi-da-sci-nordica-cruise-s-donna.jpg",
       "image": "images/036fe86a68eb2a34bc1d.webp"
@@ -19598,9 +20908,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 234.0,
           "list_price": 360.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 234.0,
+          "list_price": 360.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57280-home_default/492326-scarponi-sci-nordica-pro-machine-90-gw.jpg",
       "image": "images/46464ff68517638afcef.webp"
@@ -19669,9 +20984,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 129.0,
           "list_price": 200.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 129.0,
+          "list_price": 200.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/49111-home_default/501321-scarponi-sci-nordica-dobermann.jpg",
       "image": "images/7b6744ee5873145b5d52.webp"
@@ -19740,9 +21060,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 369.0,
           "list_price": 570.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 369.0,
+          "list_price": 570.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57147-home_default/549901-mach-boa-mv-120.jpg",
       "image": "images/2f21d0bfc7e44e858c7d.webp"
@@ -19811,9 +21136,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 325.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 325.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53787-home_default/477764-scarponi-sci-tecnica-mach-boa-hv-95-w-gw.jpg",
       "image": "images/cdd035125158f6f8c41b.webp"
@@ -19882,9 +21212,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 289.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 289.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53781-home_default/477758-scarponi-sci-tecnica-mach-boa-hv-100-rt-gw.jpg",
       "image": "images/2979ff7cfbcfa87f99c9.webp"
@@ -19953,9 +21288,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 629.0,
           "list_price": 899.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 629.0,
+          "list_price": 899.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55188-home_default/484304-scarponi-alpinismo-scarpa-4-quattro-pro.jpg",
       "image": "images/5b69d4d185940fc30f80.webp"
@@ -20027,7 +21367,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/53669-home_default/480350-scarponi-sci-rossignol-hi-speed-pro-130-ca-mv-gw.jpg",
       "image": "images/2c96a5d20a396c164e3f.webp"
     },
@@ -20095,9 +21435,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 378.0,
           "list_price": 630.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 378.0,
+          "list_price": 630.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55246-home_default/472292-scarponi-sci-dalbello-drs-wc-xs-j.jpg",
       "image": "images/cf87739e8b77401b2a5e.webp"
@@ -20166,9 +21511,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 378.0,
           "list_price": 630.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 378.0,
+          "list_price": 630.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55249-home_default/473604-scarponi-sci-dalbello-drs-wc-xs.jpg",
       "image": "images/4b7b4f793dc2649f99ed.webp"
@@ -20237,9 +21587,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 179.0,
           "list_price": 300.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 179.0,
+          "list_price": 300.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55250-home_default/473608-scarponi-sci-dalbello-drs-75.jpg",
       "image": "images/3f287c98b312947b3986.webp"
@@ -20308,9 +21663,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 276.0,
           "list_price": 460.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 276.0,
+          "list_price": 460.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/54292-home_default/478427-scarponi-sci-head-formula-95-w-lv-gw.jpg",
       "image": "images/18efd99d63617d5cdbb3.webp"
@@ -20379,9 +21739,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 329.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 329.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55256-home_default/485638-scarponi-sci-dalbello-cabrio-mv-free-100-if.jpg",
       "image": "images/c113db814f81988993d7.webp"
@@ -20450,9 +21815,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 489.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 489.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/49098-home_default/469439-scarponi-sci-fischer-rc4-podium-rd-5-1-130-std.jpg",
       "image": "images/2f6e65e7b9251dacf7ea.webp"
@@ -20521,9 +21891,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 385.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 385.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53703-home_default/479450-scarponi-sci-fischer-rc4-120-mv-vacuum-gw.jpg",
       "image": "images/edc65acbf3d9b87b13eb.webp"
@@ -20623,9 +21998,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 239.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 239.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/54549-home_default/484869-scarponi-sci-dalbello-cabrio-mv-85-w-if.jpg",
       "image": "images/f643d64d00df2456e8a0.webp"
@@ -20694,9 +22074,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 329.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 329.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55024-home_default/485165-scarponi-sci-k2-recon-110-boa.jpg",
       "image": "images/6e252b3664cbe8ad6b76.webp"
@@ -20796,9 +22181,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 84.0,
           "list_price": 140.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 84.0,
+          "list_price": 140.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55260-home_default/485643-scarponi-sci-dalbello-cx-3.jpg",
       "image": "images/a91ad7919f34a0695660.webp"
@@ -20867,9 +22257,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 385.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 385.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53775-home_default/477752-scarponi-sci-tecnica-mach1-mv-120-td-gw.jpg",
       "image": "images/d97640d0e90b81c092a9.webp"
@@ -20938,9 +22333,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 299.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 299.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/42467-home_default/460348-scarponi-rossignol-hi-speed-pro-120-mv-sci-inverno-2023.jpg",
       "image": "images/4e224a75925cebe72cef.webp"
@@ -21009,9 +22409,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 359.0,
           "list_price": 599.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 359.0,
+          "list_price": 599.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/50435-home_default/474634-scarponi-sci-atomic-hawx-ultra-130-s-gw.jpg",
       "image": "images/5ada6bec3cf94b0c73e6.webp"
@@ -21111,9 +22516,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 389.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 389.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/45939-home_default/465017-scarponi-sci-rossignol-hero-wc-130-medium.jpg",
       "image": "images/42873f059bec6b9d6b71.webp"
@@ -21182,9 +22592,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 498.0,
           "list_price": 830.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 498.0,
+          "list_price": 830.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/45981-home_default/465643-scarponi-sci-rossignol-hero-wc-zj.jpg",
       "image": "images/012194a25d8f39bf58aa.webp"
@@ -21253,9 +22668,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 498.0,
           "list_price": 830.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 498.0,
+          "list_price": 830.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/46665-home_default/466534-scarponi-sci-lange-wc-rs-zj.jpg",
       "image": "images/61569e37af35952f336c.webp"
@@ -21324,9 +22744,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 449.0,
           "list_price": 749.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 449.0,
+          "list_price": 749.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/35510-home_default/451206-scarponi-da-sci-nordica-hf-elite-heat.jpg",
       "image": "images/3083875b6a431dc1bc2c.webp"
@@ -21395,9 +22820,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 670.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 670.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/52984-home_default/472765-scarponi-sci-head-kore-rs-105-w-gw.jpg",
       "image": "images/94f8bc316eb02a7b60f1.webp"
@@ -21466,9 +22896,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 359.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 359.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/44560-home_default/464505-scarponi-sci-lange-rs-130-mv.jpg",
       "image": "images/1d141811e6fcacdb7895.webp"
@@ -21537,9 +22972,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 159.0,
           "list_price": 265.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 159.0,
+          "list_price": 265.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/46586-home_default/466000-scarponi-sci-rossignol-pure-confort-60.jpg",
       "image": "images/6ef41967132e1d46c4ff.webp"
@@ -21608,9 +23048,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 279.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 279.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/47408-home_default/451646-scarponi-sci-head-raptor-wcr-5-sc.jpg",
       "image": "images/1deff3a95bea194ce2b4.webp"
@@ -21679,9 +23124,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 474.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 474.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/35561-home_default/451787-scarponi-sci-head-raptor-wcr-3.jpg",
       "image": "images/387ea7cd995bf31957fe.webp"
@@ -21750,9 +23200,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 210.0,
           "list_price": 329.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 210.0,
+          "list_price": 329.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/45521-home_default/464304-scarponi-sci-fischer-rc4-podium-lt-70.jpg",
       "image": "images/b08271e74055ca07d6fe.webp"
@@ -21821,9 +23276,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 498.0,
           "list_price": 830.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 498.0,
+          "list_price": 830.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/49869-home_default/469450-scarponi-sci-lange-wc-rs-za.jpg",
       "image": "images/c04506c768f32d92fdcc.webp"
@@ -21892,9 +23352,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 270.0,
           "list_price": 458.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 270.0,
+          "list_price": 458.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/51236-home_default/461586-scarponi-fischer-rc4-podium-lt-110-scarponi-junior-inverno-2023.jpg",
       "image": "images/7f8af4e91ac72f25c32b.webp"
@@ -21963,9 +23428,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 240.0,
           "list_price": 379.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 240.0,
+          "list_price": 379.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/43090-home_default/461587-scarponi-fischer-rc4-podium-lt-90-scarponi-junior-inverno-2023.jpg",
       "image": "images/c5a384ac2cdefd3b73dd.webp"
@@ -22034,9 +23504,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 189.0,
           "list_price": 320.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 189.0,
+          "list_price": 320.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/44219-home_default/463208-scarponi-sci-head-raptor-wcr-70-junior-scarponi-junior-inverno-2023.jpg",
       "image": "images/64463ef5bb9d93a989ee.webp"
@@ -22105,9 +23580,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 189.0,
           "list_price": 315.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 189.0,
+          "list_price": 315.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/28387-home_default/444254-scarponi-sci-lange-rs-90-sc.jpg",
       "image": "images/e83cc5a1f5ac63d2e97a.webp"
@@ -22176,9 +23656,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 318.0,
           "list_price": 530.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 318.0,
+          "list_price": 530.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/42270-home_default/459469-scarponi-sci-head-formula-rs-130.jpg",
       "image": "images/0e4752650491d1c74307.webp"
@@ -22250,7 +23735,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/41863-home_default/459530-scarponi-rossignol-alltrack-elite-90-lt-alpinismo-inverno-2022.jpg",
       "image": "images/7f9f1d4c848a5b03eed1.webp"
     },
@@ -22318,9 +23803,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 326.0,
           "list_price": 544.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 326.0,
+          "list_price": 544.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/36256-home_default/451345-scarponi-sci-lange-world-cup-rs-zsoft.jpg",
       "image": "images/c70ecff9b86c29731a94.webp"
@@ -22389,9 +23879,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 179.0,
           "list_price": 300.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 179.0,
+          "list_price": 300.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/36660-home_default/451891-scarponi-sci-head-raptor-90s-rs.jpg",
       "image": "images/213896508db7291481dc.webp"
@@ -22460,9 +23955,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 257.0,
           "list_price": 429.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 257.0,
+          "list_price": 429.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/32141-home_default/448702-scarponi-sci-alpinismo-scarpamagic.jpg",
       "image": "images/62e4aaa0d4010b1df14d.webp"
@@ -22531,9 +24031,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 629.0,
           "list_price": 890.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 629.0,
+          "list_price": 890.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/35577-home_default/452104-scarponi-sci-head-raptor-wcr-4.jpg",
       "image": "images/9ffc5922a65eb3a1e862.webp"
@@ -22602,9 +24107,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 329.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 329.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/42265-home_default/458201-scarponi-head-kore-2-freeride-inverno-2022.jpg",
       "image": "images/9691ac0722f993b425e2.webp"
@@ -22673,9 +24183,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 239.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 239.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/45519-home_default/463887-scarponi-sci-head-nexo-lyt-100.jpg",
       "image": "images/a7f78c642756b4639de1.webp"
@@ -22744,9 +24259,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/76225-home_default/465975-scarponi-sci-nordica-speedmachine-3-105w.jpg",
       "image": "images/c2c6a4267fdbc8ba08b7.webp"
@@ -22815,9 +24335,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 215.0,
           "list_price": 359.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 215.0,
+          "list_price": 359.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/46234-home_default/466124-scarponi-sci-atomic-hawx-prime.jpg",
       "image": "images/16f7c74d8f785d6c372a.webp"
@@ -22886,9 +24411,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 709.0,
           "list_price": 890.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 709.0,
+          "list_price": 890.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70689-home_default/467006-scarponi-sci-head-raptor-wcr-2.jpg",
       "image": "images/3cff892bc932038fc118.webp"
@@ -22957,9 +24487,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 549.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 549.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/50353-home_default/470582-scarponi-sci-head-raptor-WCR-140-s.jpg",
       "image": "images/05dc7129cc067a10549f.webp"
@@ -23028,9 +24563,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/50363-home_default/470589-scarponi-sci-head-edge-130-hv-gw.jpg",
       "image": "images/cc75306e8bdf6b751569.webp"
@@ -23099,9 +24639,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 289.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 289.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/50370-home_default/470591-scarponi-sci-head-edge-95-w-hv-gw.jpg",
       "image": "images/33b8073a2a319481c2a4.webp"
@@ -23211,9 +24756,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 298.0,
           "list_price": 460.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 298.0,
+          "list_price": 460.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/81025-home_default/472360-scarponi-sci-nordica-pro-machine-110-gw.jpg",
       "image": "images/1bad515dc97dd3ab4a14.webp"
@@ -23282,9 +24832,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 580.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 580.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/49115-home_default/472361-scarponi-sci-nordica-speedmachine-3-130-gw.jpg",
       "image": "images/59cb6d1b913b1cac5ef4.webp"
@@ -23353,9 +24908,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 249.0,
           "list_price": 419.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 249.0,
+          "list_price": 419.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/49116-home_default/472365-scarponi-sci-nordica-sportmachine-3-95-w-gw.jpg",
       "image": "images/181403de044ec5dda891.webp"
@@ -23424,9 +24984,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 369.0,
           "list_price": 620.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 369.0,
+          "list_price": 620.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55275-home_default/472770-scarponi-sci-head-raptor-wcr-120s.jpg",
       "image": "images/f9b46b04f7e0ce3c3ec4.webp"
@@ -23561,9 +25126,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 159.0,
           "list_price": 250.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 159.0,
+          "list_price": 250.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/50327-home_default/472782-scarponi-sci-head-edge-lyt-rx-80-hv.jpg",
       "image": "images/01857da1ff8e685a1dc0.webp"
@@ -23632,9 +25202,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 88.0,
           "list_price": 110.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 88.0,
+          "list_price": 110.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/50343-home_default/472786-scarponi-sci-head-j2-junior.jpg",
       "image": "images/39c02904438abdcda669.webp"
@@ -23764,9 +25339,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55248-home_default/473603-scarponi-sci-dalbello-drs-wc-ss.jpg",
       "image": "images/8f4e5cb7fe9bfdc890ca.webp"
@@ -23835,9 +25415,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 359.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 359.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/51157-home_default/473605-scarponi-sci-dalbello-drs-130.jpg",
       "image": "images/5d7ece3399ba7d5d1fe8.webp"
@@ -23906,9 +25491,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 239.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 239.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/51159-home_default/473607-scarponi-sci-dalbello-drs-90-lc.jpg",
       "image": "images/12f6d342b1f2a489750b.webp"
@@ -23977,9 +25567,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 198.0,
           "list_price": 330.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 198.0,
+          "list_price": 330.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/50623-home_default/473614-scarponi-sci-dalbello-panterra-75-w.jpg",
       "image": "images/367b4267f5836b099fe6.webp"
@@ -24048,9 +25643,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 269.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 269.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/50625-home_default/473616-scarponi-sci-dalbello-panterra-100.jpg",
       "image": "images/f9f98b404c276a304e28.webp"
@@ -24119,9 +25719,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 599.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 599.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/50417-home_default/474633-scarponi-alpinismo-atomic-backland-expert.jpg",
       "image": "images/8cbdf3aa8baa0bcf890b.webp"
@@ -24190,9 +25795,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 239.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 239.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/50336-home_default/475187-scarponi-sci-head-edge-10-r-hv-gw.jpg",
       "image": "images/be43cd4f11200b371401.webp"
@@ -24261,9 +25871,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 65.0,
           "list_price": 100.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 65.0,
+          "list_price": 100.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/50349-home_default/475464-scarponi-sci-head-j1-junior.jpg",
       "image": "images/7c3231e77cb99fade6d4.webp"
@@ -24332,9 +25947,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 216.0,
           "list_price": 360.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 216.0,
+          "list_price": 360.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/50350-home_default/475465-scarponi-sci-head-edge-8-w-rh-gw.jpg",
       "image": "images/24bc15bcfe50414e3745.webp"
@@ -24403,9 +26023,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53026-home_default/477744-scarponi-sci-rossignol-vizion-4b-elite-130-gw.jpg",
       "image": "images/f1c8072fe5adeafe96ac.webp"
@@ -24474,9 +26099,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53028-home_default/477747-scarponi-sci-rossignol-vizion-pro-100-women-gw.jpg",
       "image": "images/82f22215f39b7b84df78.webp"
@@ -24586,9 +26216,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 389.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 389.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53774-home_default/477751-scarponi-sci-tecnica-mach1-mv-130-td-gw.jpg",
       "image": "images/900280b91da174e90706.webp"
@@ -24657,9 +26292,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 423.0,
           "list_price": 470.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 423.0,
+          "list_price": 470.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53776-home_default/477753-scarponi-sci-tecnica-mach1-mv-110-td-gw.jpg",
       "image": "images/c94df0992335564472e0.webp"
@@ -24728,9 +26368,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 227.0,
           "list_price": 350.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 227.0,
+          "list_price": 350.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53777-home_default/477754-scarponi-sci-tecnica-mach-sport-mv-90-gw.jpg",
       "image": "images/100f6e6b0bdc56872508.webp"
@@ -24799,9 +26444,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 389.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 389.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53778-home_default/477755-scarponi-sci-tecnica-mach1-hv-130-td-gw.jpg",
       "image": "images/f81079b6a00a64a6cb51.webp"
@@ -24870,9 +26520,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 305.0,
           "list_price": 470.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 305.0,
+          "list_price": 470.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53780-home_default/477757-scarponi-sci-tecnica-mach1-hv-110-td-gw.jpg",
       "image": "images/00e5dc1c2639b35933e7.webp"
@@ -24941,9 +26596,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 344.0,
           "list_price": 530.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 344.0,
+          "list_price": 530.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53783-home_default/477760-scarponi-sci-tecnica-mach1-mv-105-w-td-gw.jpg",
       "image": "images/1d816bb07a589602080d.webp"
@@ -25012,9 +26672,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 289.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 289.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53784-home_default/477761-scarponi-sci-tecnica-mach1-mv-95-w-td-gw.jpg",
       "image": "images/ccd95637c7ce5be0126e.webp"
@@ -25083,9 +26748,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 247.0,
           "list_price": 380.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 247.0,
+          "list_price": 380.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53785-home_default/477762-scarponi-sci-tecnica-mach-sport-mv-85-w-gw.jpg",
       "image": "images/52de4d557c7e5a596cbe.webp"
@@ -25154,9 +26824,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 247.0,
           "list_price": 330.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 247.0,
+          "list_price": 330.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53786-home_default/477763-scarponi-sci-tecnica-mach-sport-mv-75-w-gw.jpg",
       "image": "images/3753d8d83618e30b3f5b.webp"
@@ -25225,9 +26900,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 214.0,
           "list_price": 330.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 214.0,
+          "list_price": 330.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53788-home_default/477765-scarponi-sci-tecnica-mach-sport-hv-75-w-gw.jpg",
       "image": "images/a53e49121d27bd5e38fc.jpg"
@@ -25296,9 +26976,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 319.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 319.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/54293-home_default/478429-scarponi-sci-head-formula-100-mv.jpg",
       "image": "images/d55787b50ad88aaece07.webp"
@@ -25367,9 +27052,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 319.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 319.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58948-home_default/478430-scarponi-sci-head-formula-85-donna.jpg",
       "image": "images/d7f20dc061aaf2fa6a10.webp"
@@ -25438,9 +27128,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55298-home_default/478453-scarponi-sci-head-edge-105-w-hv-gw.jpg",
       "image": "images/03fd963207d1664a0ae8.webp"
@@ -25509,9 +27204,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 319.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 319.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55300-home_default/478455-scarponi-sci-head-edge-85-w-hv.jpg",
       "image": "images/c6fc88fd7e426de06d3f.webp"
@@ -25580,9 +27280,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 364.0,
           "list_price": 560.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 364.0,
+          "list_price": 560.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55303-home_default/478591-scarponi-sci-head-formula-120-lv-gw.jpg",
       "image": "images/dea24e6e734f981e9de6.jpg"
@@ -25651,9 +27356,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 336.0,
           "list_price": 560.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 336.0,
+          "list_price": 560.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/54294-home_default/478592-scarponi-sci-head-formula-120-mv-gw.jpg",
       "image": "images/219f31961fc02bae464f.jpg"
@@ -25722,9 +27432,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 616.0,
           "list_price": 770.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 616.0,
+          "list_price": 770.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55240-home_default/478617-scarponi-sci-lange-wc-rs-zj.jpg",
       "image": "images/8c5a4a950a7e03b0e34e.webp"
@@ -25793,9 +27508,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 616.0,
           "list_price": 770.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 616.0,
+          "list_price": 770.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/52856-home_default/478618-scarponi-sci-lange-wc-rs-za.jpg",
       "image": "images/5b5321b0005f0d19868f.webp"
@@ -25864,9 +27584,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 528.0,
           "list_price": 660.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 528.0,
+          "list_price": 660.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/52857-home_default/478619-scarponi-sci-lange-wc-rs-zsoft.jpg",
       "image": "images/b1d7ce37b249101ba3c0.webp"
@@ -25938,7 +27663,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/53454-home_default/478769-scarponi-sci-rossignol-hero-wc-110-sc.jpg",
       "image": "images/6fdd82ae2c537dada182.webp"
     },
@@ -26009,7 +27734,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/53455-home_default/478770-scarponi-sci-rossignol-hero-wc-90-sc.jpg",
       "image": "images/f24327dd70a78e31248e.webp"
     },
@@ -26080,7 +27805,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/53456-home_default/478771-scarponi-sci-rossignol-hero-wc-70-sc.jpg",
       "image": "images/a6c34e477052bc00d14a.webp"
     },
@@ -26148,9 +27873,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 429.0,
           "list_price": 660.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 429.0,
+          "list_price": 660.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53030-home_default/478774-scarponi-sci-rossignol-hero-wc-z-soft.jpg",
       "image": "images/1e76bd52c1c884703aad.webp"
@@ -26219,9 +27949,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 428.0,
           "list_price": 659.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 428.0,
+          "list_price": 659.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53644-home_default/479528-scarponi-sci-atomic-hawx-prime-120-s-boa-gw-red.jpg",
       "image": "images/1d3243e5d4bd02669736.webp"
@@ -26290,9 +28025,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 539.0,
           "list_price": 675.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 539.0,
+          "list_price": 675.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53930-home_default/479632-scarponi-sci-lange-rs-130-mv.jpg",
       "image": "images/07718af0cf02ee9346d2.webp"
@@ -26361,9 +28101,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 525.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 525.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53931-home_default/479633-scarponi-sci-lange-rs-110-mv.jpg",
       "image": "images/1ad3b43229ffccfa0d9a.webp"
@@ -26432,9 +28177,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 99.0,
           "list_price": 155.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 99.0,
+          "list_price": 155.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55243-home_default/479646-scarponi-sci-lange-rsj-60-rtl.jpg",
       "image": "images/f062eb3d8e8a9638bd83.webp"
@@ -26503,9 +28253,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 94.0,
           "list_price": 145.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 94.0,
+          "list_price": 145.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55244-home_default/479647-scarponi-sci-lange-rsj-50-rtl.jpg",
       "image": "images/9fadb3ed0a3b9d920366.webp"
@@ -26574,9 +28329,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 368.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 368.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53670-home_default/480351-scarponi-sci-rossignol-hi-sped-pro-110-mv-gw.jpg",
       "image": "images/f7743a4ffc150723f3ef.webp"
@@ -26645,9 +28405,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 299.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 299.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53672-home_default/480353-scarponi-sci-rossignol-pure-pro-80.jpg",
       "image": "images/f90e22bcc3329616e852.webp"
@@ -26716,9 +28481,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 99.0,
           "list_price": 155.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 99.0,
+          "list_price": 155.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53673-home_default/480354-scarponi-sci-rossignol-hero-j4.jpg",
       "image": "images/6b2a2d7780f339cee49d.webp"
@@ -26787,9 +28557,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 208.0,
           "list_price": 260.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 208.0,
+          "list_price": 260.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53677-home_default/480358-scarponi-sci-rossignol-pure-comfort-60.jpg",
       "image": "images/a71a07347b0323964907.webp"
@@ -26858,9 +28633,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 296.0,
           "list_price": 380.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 296.0,
+          "list_price": 380.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53683-home_default/480973-scarponi-sci-rossignol-hi-speed-100-hv.jpg",
       "image": "images/20df0a282d1458e32956.webp"
@@ -26973,7 +28753,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/53889-home_default/483828-scarponi-sci-rossignol-hi-speed-elite-120-lv-gw.jpg",
       "image": "images/b3a1d2401022b8d9d11b.webp"
     },
@@ -27041,9 +28821,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 208.0,
           "list_price": 260.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 208.0,
+          "list_price": 260.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/59276-home_default/483829-scarponi-sci-rossignol-pure-comfort-60.jpg",
       "image": "images/9e1046af516323c7e6a3.webp"
@@ -27112,9 +28897,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 299.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 299.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/54547-home_default/484867-scarponi-sci-dalbello-cabrio-mv-120-if.jpg",
       "image": "images/fb01298b884849ddf971.webp"
@@ -27183,9 +28973,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 486.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 486.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/54583-home_default/484916-scarponi-sci-nordica-promachine-130-gw.jpg",
       "image": "images/73da602dbf7f806bb307.webp"
@@ -27254,9 +29049,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 368.0,
           "list_price": 460.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 368.0,
+          "list_price": 460.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/54587-home_default/484920-scarponi-sci-nordica-hf-75-w.jpg",
       "image": "images/2187f45afd81f3fd54a7.jpg"
@@ -27325,9 +29125,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/54591-home_default/484924-scarponi-sci-nordica-speedmachine-3-110-boa-gw.jpg",
       "image": "images/d096fe197a3641ddad55.webp"
@@ -27396,9 +29201,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/54592-home_default/484925-scarponi-sci-nordica-speedmachine-3-95-w-boa-gw.jpg",
       "image": "images/054137e65228208d606a.webp"
@@ -27467,9 +29277,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 319.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 319.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55176-home_default/485097-scarponi-sci-tecnica-mach-sport-hv-100-gw.jpg",
       "image": "images/3025b2fe634ceec656e9.webp"
@@ -27538,9 +29353,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 259.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 259.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55177-home_default/485154-scarponi-sci-tecnica-mach-sport-mv-100-gw.jpg",
       "image": "images/525a5fe709b718f8daaf.webp"
@@ -27609,9 +29429,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 455.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 455.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55023-home_default/485164-scarponi-sci-k2-recon-120-boa.jpg",
       "image": "images/754e261004f87abfca02.webp"
@@ -27680,9 +29505,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 539.0,
           "list_price": 675.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 539.0,
+          "list_price": 675.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55245-home_default/485593-scarponi-sci-lange-rs-130-lv.jpg",
       "image": "images/cde9cd479064bbf42eb7.webp"
@@ -27751,9 +29581,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 69.0,
           "list_price": 90.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 69.0,
+          "list_price": 90.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/67385-home_default/486909-scarponi-sci-dalbello-cxr-10.jpg",
       "image": "images/49fe45aa2e0112475780.webp"
@@ -27822,9 +29657,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 559.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 559.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57897-home_default/487065-scarponi-sci-head-kaliber-130-mv-gw-boa2.jpg",
       "image": "images/e47b8cddb78d7a1b5de5.webp"
@@ -27893,9 +29733,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 486.0,
           "list_price": 750.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 486.0,
+          "list_price": 750.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55623-home_default/487503-scarponi-sci-nordica-speedmachine-3-130-boa-dd-gw.jpg",
       "image": "images/1885f64905acdbd25eb4.webp"
@@ -27964,9 +29809,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55624-home_default/487504-scarponi-sci-nordica-speedmachine-3-boa-cuff-130-s-gw.jpg",
       "image": "images/5ba6ef3b1986680efb4d.webp"
@@ -28035,9 +29885,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 503.0,
           "list_price": 659.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 503.0,
+          "list_price": 659.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55656-home_default/487581-scarponi-sci-atomic-redster-tx-130.jpg",
       "image": "images/a1a2002e2f9f6dfc44a0.webp"
@@ -28106,9 +29961,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 454.0,
           "list_price": 699.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 454.0,
+          "list_price": 699.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55657-home_default/487582-scarponi-sci-atomic-hawx-ultra-130-s-boa.jpg",
       "image": "images/c6e551716e13c4d624a7.webp"
@@ -28177,9 +30037,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 699.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 699.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55658-home_default/487583-scarponi-sci-atomic-hawx-prime-130-s-boa.jpg",
       "image": "images/d5c1d811f1cda8530f3e.webp"
@@ -28248,9 +30113,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57914-home_default/490376-scarponi-sci-head-raptor-wcr-130s-pv.jpg",
       "image": "images/7de9910d16675c5e23f0.webp"
@@ -28319,9 +30189,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 308.0,
           "list_price": 385.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 308.0,
+          "list_price": 385.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57056-home_default/490402-scarponi-sci-lange-rs-90-sc.jpg",
       "image": "images/97e334d81888e657ee67.webp"
@@ -28390,9 +30265,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 268.0,
           "list_price": 335.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 268.0,
+          "list_price": 335.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57057-home_default/490403-scarponi-sci-lange-rs-70-sc.jpg",
       "image": "images/a5f3047df3056aeda49b.webp"
@@ -28461,9 +30341,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 639.0,
           "list_price": 799.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 639.0,
+          "list_price": 799.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63134-home_default/490445-scarponi-sci-atomic-redster.jpg",
       "image": "images/2ca7ca6d01fc71dbaadb.webp"
@@ -28532,9 +30417,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 448.0,
           "list_price": 560.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 448.0,
+          "list_price": 560.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58950-home_default/491100-scarponi-sci-head-raptor-wcr-6.jpg",
       "image": "images/8d91bd2a8e1e205984ee.webp"
@@ -28603,9 +30493,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 549.0,
           "list_price": 690.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 549.0,
+          "list_price": 690.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57923-home_default/491101-scarponi-sci-head-raptor-wr-140s.jpg",
       "image": "images/e29b846beb7ff0c88afc.webp"
@@ -28674,9 +30569,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 403.0,
           "list_price": 620.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 403.0,
+          "list_price": 620.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57925-home_default/491103-scarponi-sci-raptor-wcr-115-wcr-115-w-pv.jpg",
       "image": "images/b854cef931d5354d709f.webp"
@@ -28745,9 +30645,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57926-home_default/491104-scarponi-sci-head-raptor-wcr-95-w-pv.jpg",
       "image": "images/b950bfd4ed02291f4470.webp"
@@ -28816,9 +30721,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 479.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 479.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57927-home_default/491107-scarponi-sci-head-kaliber-105-w-mv-gw-boa2.jpg",
       "image": "images/fdafc5d098a280389c3d.webp"
@@ -28887,9 +30797,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 479.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 479.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57928-home_default/491108-scarponi-sci-head-kaliber-110-mv-gw-boa2.jpg",
       "image": "images/a37bc089aa47dd165d15.webp"
@@ -28958,9 +30873,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 319.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 319.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57930-home_default/491116-scarponi-sci-head-raptor-wcr-90-junior.jpg",
       "image": "images/10374ef567723f69d142.webp"
@@ -29029,9 +30949,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 199.0,
           "list_price": 250.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 199.0,
+          "list_price": 250.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57931-home_default/491117-scarponi-sci-head-raptor-70-jr.jpg",
       "image": "images/d131acfcc6f8a4829b99.webp"
@@ -29100,9 +31025,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 136.0,
           "list_price": 170.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 136.0,
+          "list_price": 170.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/75178-home_default/491118-scarponi-sci-head-raptor-60-jr.jpg",
       "image": "images/e3ad7ed37ccd37fa98dc.webp"
@@ -29171,9 +31101,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 108.0,
           "list_price": 135.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 108.0,
+          "list_price": 135.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57932-home_default/491119-scarponi-sci-head-raptor-40-junior.jpg",
       "image": "images/49ad3f0f39b4bd209bad.webp"
@@ -29242,9 +31177,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57117-home_default/491665-scarponi-sci-dalbello-drs-110.jpg",
       "image": "images/22060c05891daf8a0159.webp"
@@ -29313,9 +31253,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 559.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 559.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57119-home_default/491667-scarponi-sci-dalbello-veloce-space-130-dual.jpg",
       "image": "images/39d7fc591da47b434197.webp"
@@ -29384,9 +31329,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57120-home_default/491668-scarponi-sci-dalbello-veloce-space-105-w-dual.jpg",
       "image": "images/573413a4c9067dbefe66.webp"
@@ -29455,9 +31405,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57121-home_default/491669-scarponi-sci-dalbello-veloce-space-95-w.jpg",
       "image": "images/b3bfc90b5029f64c15ee.webp"
@@ -29526,9 +31481,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57123-home_default/491671-scarponi-sci-dalbello-veloce-space-110.jpg",
       "image": "images/360db5c79dc03f0bcc00.webp"
@@ -29597,9 +31557,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 159.0,
           "list_price": 200.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 159.0,
+          "list_price": 200.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57125-home_default/491673-scarponi-sci-dalbello-veloce-max-75.jpg",
       "image": "images/1817b5fb17177d2865cf.webp"
@@ -29668,9 +31633,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 149.0,
           "list_price": 200.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 149.0,
+          "list_price": 200.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57126-home_default/491674-scarponi-sci-dalbello-veloce-max-65-w.jpg",
       "image": "images/aaff9bb43abab3be7cd7.webp"
@@ -29739,9 +31709,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 289.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 289.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57144-home_default/492178-scarponi-sci-tecnica-mach-boa-mv-85-w-gw.jpg",
       "image": "images/865ffc2470697d369070.webp"
@@ -29810,9 +31785,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 567.0,
           "list_price": 630.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 567.0,
+          "list_price": 630.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57146-home_default/492194-scarponi-sci-tecnica-mach1-lv-130-td2-gw.jpg",
       "image": "images/a8ed68a04550b653131c.webp"
@@ -29881,9 +31861,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 369.0,
           "list_price": 570.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 369.0,
+          "list_price": 570.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/139327-home_default/492195-scarponi-sci-tecnica-mach-boa-mv-120-gw.jpg",
       "image": "images/5abb6a6d9265f5d0b3e1.webp"
@@ -29952,9 +31937,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 325.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 325.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57148-home_default/492196-scarponi-sci-tecnica-mach-boa-mv-110-gw.jpg",
       "image": "images/3adca8b1c8da4f93459e.webp"
@@ -30023,9 +32013,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/77181-home_default/492206-scarponi-sci-tecnica-mach1-lv-115-w-td2-gw.jpg",
       "image": "images/ce1be3509662eeec02bf.webp"
@@ -30094,9 +32089,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 325.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 325.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57151-home_default/492207-scarponi-sci-tecnica-mach-boa-mv-95-w-gw.jpg",
       "image": "images/e65ade80f5ae977fc3f1.webp"
@@ -30165,9 +32165,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 179.0,
           "list_price": 280.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 179.0,
+          "list_price": 280.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57276-home_default/492322-scarponi-sci-nordica-the-cruise-75-w.jpg",
       "image": "images/de14da3f11155b12cefc.webp"
@@ -30236,9 +32241,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 199.0,
           "list_price": 250.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 199.0,
+          "list_price": 250.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57277-home_default/492323-scarponi-sci-nordica-dobermann-70.jpg",
       "image": "images/2634b4c568b7dc394d9d.webp"
@@ -30307,9 +32317,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 389.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 389.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57279-home_default/492325-scarponi-sci-nordica-pro-machine-115-w-gw.jpg",
       "image": "images/a927347f3bba531aa124.webp"
@@ -30378,9 +32393,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 289.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 289.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57281-home_default/492327-scarponi-sci-nordica-sportmachine-3-100-boa-gw.jpg",
       "image": "images/d73e7bc683570cbd1594.webp"
@@ -30510,9 +32530,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 288.0,
           "list_price": 360.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 288.0,
+          "list_price": 360.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57283-home_default/492329-scarponi-sci-nordica-sportmachine-3-100-gw.jpg",
       "image": "images/0e935944da4c100654e6.webp"
@@ -30581,9 +32606,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 239.0,
           "list_price": 300.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 239.0,
+          "list_price": 300.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57284-home_default/492330-scarponi-sci-nordica-sportmachine-3-75-w.jpg",
       "image": "images/e45a7547e2448291f1bc.webp"
@@ -30652,9 +32682,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 544.0,
           "list_price": 680.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 544.0,
+          "list_price": 680.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63496-home_default/492355-drs-wc-xs-j.jpg",
       "image": "images/be59e327c200d53ce571.webp"
@@ -30723,9 +32758,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 629.0,
           "list_price": 900.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 629.0,
+          "list_price": 900.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/59077-home_default/492501-scarpone-sci-fischer-rc4-carbon-pro-lv-boa.jpg",
       "image": "images/fa2287e5af89c325224a.webp"
@@ -30794,9 +32834,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 455.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 455.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57324-home_default/492502-scarponi-sci-fischer-rc4-130-mv-boa.jpg",
       "image": "images/df9eee7abf1f93758334.webp"
@@ -30865,9 +32910,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 385.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 385.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57325-home_default/492503-scarponi-sci-fischer-rc4-110-mv-boa.jpg",
       "image": "images/932182e1c54b9a743638.webp"
@@ -30936,9 +32986,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 448.0,
           "list_price": 560.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 448.0,
+          "list_price": 560.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57972-home_default/492594-scarponi-sci-head-edge-120-hv-gw.jpg",
       "image": "images/b28dec07e9e619368e05.webp"
@@ -31007,9 +33062,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 448.0,
           "list_price": 560.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 448.0,
+          "list_price": 560.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63590-home_default/492595-scarponi-sci-head-edge-105-w.jpg",
       "image": "images/cd5a1caf984d6d5c30f0.webp"
@@ -31078,9 +33138,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63583-home_default/492596-scarponi-sci-head-edge-110.jpg",
       "image": "images/6272a55cee60bf188fa0.webp"
@@ -31149,9 +33214,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57973-home_default/492597-scarponi-sci-head-edge-95-w-hv-gw.jpg",
       "image": "images/aaa565d17f8a930862c3.webp"
@@ -31220,9 +33290,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 359.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 359.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57974-home_default/492598-scarponi-sci-head-edge-100-hv.jpg",
       "image": "images/fdd1230c99c35218aab7.webp"
@@ -31291,9 +33366,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 359.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 359.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57975-home_default/492599-scarponi-sci-head-edge-85-w-hv.jpg",
       "image": "images/6e6b9825a858620ea2b4.webp"
@@ -31393,9 +33473,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 409.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 409.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57303-home_default/492717-scarponi-sci-k2-recon-110-boa.jpg",
       "image": "images/b4ada4b6215a16d25811.webp"
@@ -31464,9 +33549,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 639.0,
           "list_price": 800.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 639.0,
+          "list_price": 800.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71452-home_default/492718-mindbender-130-boa.jpg",
       "image": "images/fb360e3454ba63f376c8.webp"
@@ -31535,9 +33625,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 709.0,
           "list_price": 890.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 709.0,
+          "list_price": 890.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57985-home_default/493035-scarponi-sci-head-raptor-wcr-4-rv.jpg",
       "image": "images/7d2ba94ca9667c853688.webp"
@@ -31606,9 +33701,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 496.0,
           "list_price": 620.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 496.0,
+          "list_price": 620.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57986-home_default/493036-scarponi-sci-head-raptor-wcr-5-sc-rv.jpg",
       "image": "images/06c633e5bf6933c17a89.webp"
@@ -31677,9 +33777,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 288.0,
           "list_price": 360.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 288.0,
+          "list_price": 360.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70685-home_default/493037-raptor-wcr-90-pv.jpg",
       "image": "images/446f644fec4b743b675f.webp"
@@ -31748,9 +33853,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 607.0,
           "list_price": 759.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 607.0,
+          "list_price": 759.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63373-home_default/493526-scarponi-sci-atomic-redster-str-3.jpg",
       "image": "images/b0d56fef7001f734eef4.webp"
@@ -31819,9 +33929,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 319.0,
           "list_price": 399.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 319.0,
+          "list_price": 399.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57796-home_default/493527-scarponi-sci-atomic-redster-str-2-lc.jpg",
       "image": "images/b5ad889c88803a3a59a8.webp"
@@ -31890,9 +34005,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 389.0,
           "list_price": 599.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 389.0,
+          "list_price": 599.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57818-home_default/493751-scarponi-sci-atomic-hawx-prime-110-s-boa.jpg",
       "image": "images/02d44cef9643afee32e7.webp"
@@ -31961,9 +34081,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 246.0,
           "list_price": 379.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 246.0,
+          "list_price": 379.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57819-home_default/493752-scarponi-sci-atomic-hawx-prime-90.jpg",
       "image": "images/66747590dce2d70bc346.webp"
@@ -32032,9 +34157,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 363.0,
           "list_price": 559.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 363.0,
+          "list_price": 559.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57820-home_default/493753-scarponi-sci-atomic-hawx-prime-95-boa-w.jpg",
       "image": "images/f7300d82ad9a01d4cdc2.webp"
@@ -32103,9 +34233,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 389.0,
           "list_price": 599.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 389.0,
+          "list_price": 599.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57821-home_default/493754-scarponi-sci-atomic-hawx-magna-130-s.jpg",
       "image": "images/374f0079ee29c2ac74ca.webp"
@@ -32205,9 +34340,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 499.0,
           "list_price": 625.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 499.0,
+          "list_price": 625.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58718-home_default/494572-scarponi-sci-lange-shadow-130-hv-gw.jpg",
       "image": "images/7596a2502e46fce3cf56.webp"
@@ -32276,9 +34416,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 499.0,
           "list_price": 625.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 499.0,
+          "list_price": 625.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58719-home_default/494573-scarponi-sci-lange-shadow-130-mv-gw.jpg",
       "image": "images/19ce3d2482008a09b6d7.webp"
@@ -32347,9 +34492,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58720-home_default/494574-scarponi-sci-lange-shadow-120-mv-gw.jpg",
       "image": "images/f9a93f2f1fdc23ea6360.webp"
@@ -32418,9 +34568,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 319.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 319.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/59354-home_default/494578-scarpone-da-sci-lange-shadow-rtl-mv-gw.jpg",
       "image": "images/0ef779c7b2519e025052.webp"
@@ -32489,9 +34644,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 459.0,
           "list_price": 575.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 459.0,
+          "list_price": 575.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58724-home_default/494579-scarponi-sci-lange-concept-12-gw-boa.jpg",
       "image": "images/e103e39f54320a6723b8.webp"
@@ -32560,9 +34720,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 339.0,
           "list_price": 425.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 339.0,
+          "list_price": 425.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58726-home_default/494581-scarponi-sci-lange-concept-rtl-gw-boa.jpg",
       "image": "images/75ac69b328a32c2e7ebb.webp"
@@ -32631,9 +34796,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 339.0,
           "list_price": 425.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 339.0,
+          "list_price": 425.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58727-home_default/494582-scarponi-sci-lange-concept-w-rtl-gw-boa.jpg",
       "image": "images/adc8e1cd485a36a59d31.webp"
@@ -32705,7 +34875,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/58220-home_default/494772-scarponi-sci-rossignol-hero-world-cup-zb.jpg",
       "image": "images/d862ae3238b93b4ce821.webp"
     },
@@ -32773,9 +34943,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58221-home_default/494773-scarponi-sci-rossignol-alltrack-110-hv-boa-gw.jpg",
       "image": "images/ff38e3c9c3558bf90fcd.webp"
@@ -32844,9 +35019,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 319.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 319.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58224-home_default/494776-scarponi-sci-rossignol-speed-120-hv-gw.jpg",
       "image": "images/c4f284207eac119eff33.webp"
@@ -32915,9 +35095,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 649.95
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 649.95
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/59270-home_default/495038-scarpone-sci-alpinismo-scarpa-4-quattro-gt-w.jpg",
       "image": "images/8919a98a4bd8d31eaf5f.webp"
@@ -32986,9 +35171,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 949.0,
           "list_price": 950.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 949.0,
+          "list_price": 950.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58670-home_default/495907-scarponi-sci-van-deer-pro-130.jpg",
       "image": "images/13f5e821e96384e5c98a.webp"
@@ -33057,9 +35247,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58944-home_default/496111-scarponi-sci-nordica-hf-85-donna-gw.jpg",
       "image": "images/09eff7d1bdf05dfcfb23.webp"
@@ -33128,9 +35323,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 368.0,
           "list_price": 460.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 368.0,
+          "list_price": 460.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58985-home_default/496112-scarponi-sci-nordica-hf-100.jpg",
       "image": "images/818fce0b895f73de6174.webp"
@@ -33199,9 +35399,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 343.0,
           "list_price": 530.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 343.0,
+          "list_price": 530.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58940-home_default/496248-scarponi-sci-nordica-hf-s-110-gw.jpg",
       "image": "images/452fdc5c014231057009.webp"
@@ -33270,9 +35475,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58935-home_default/496308-scarponi-sci-nordica-hf-110.jpg",
       "image": "images/56fe2855f1684c6767a4.webp"
@@ -33341,9 +35551,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 536.0,
           "list_price": 670.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 536.0,
+          "list_price": 670.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/64550-home_default/496504-scarponi-sci-nordica-pro.jpg",
       "image": "images/ab2f8a81b5e45cff0c1a.webp"
@@ -33412,9 +35627,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 639.0,
           "list_price": 800.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 639.0,
+          "list_price": 800.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/64591-home_default/496693-scarponi-sci-nordica-pro.jpg",
       "image": "images/056c4069a6249567d866.webp"
@@ -33483,9 +35703,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 599.0,
           "list_price": 750.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 599.0,
+          "list_price": 750.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/64581-home_default/496694-scarponi-sci-nordica-pro.jpg",
       "image": "images/0ebd9fa9028e9d2814d3.webp"
@@ -33554,9 +35779,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 79.0,
           "list_price": 100.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 79.0,
+          "list_price": 100.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/145765-home_default/496786-scarponi-sci-head-j1.jpg",
       "image": "images/07f39101adde62c8b2ad.webp"
@@ -33625,9 +35855,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 527.0,
           "list_price": 659.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 527.0,
+          "list_price": 659.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63124-home_default/496804-scarponi-sci-atomic-hawx-prime.jpg",
       "image": "images/d25d2ffcda78b0bcee20.webp"
@@ -33696,9 +35931,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 338.0,
           "list_price": 520.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 338.0,
+          "list_price": 520.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/77374-home_default/496815-scarponi-sci-head-formula-rs.jpg",
       "image": "images/e3580a867081b6348634.webp"
@@ -33767,9 +36007,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 599.0,
           "list_price": 750.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 599.0,
+          "list_price": 750.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/67084-home_default/496874-scarponi-sci-head-kaliber-pro.jpg",
       "image": "images/a9999b46307c4e038c48.webp"
@@ -33838,9 +36083,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 559.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 559.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/67089-home_default/496876-scarponi-sci-head-kaliber-pro.jpg",
       "image": "images/da6a1c81c05966f6e7b8.webp"
@@ -33909,9 +36159,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 414.0,
           "list_price": 460.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 414.0,
+          "list_price": 460.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/77092-home_default/507406-mach1-mv-95-w.jpg",
       "image": "images/d00419b8e8a6e837271f.webp"
@@ -33980,9 +36235,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 344.0,
           "list_price": 430.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 344.0,
+          "list_price": 430.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62520-home_default/507407-mach-boa-hv-75-w-rt-gw.jpg",
       "image": "images/026363c6371c01132f07.jpg"
@@ -34051,9 +36311,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/77135-home_default/507408-mach-boa-mv-110.jpg",
       "image": "images/8afd9ee2334df19a2ae3.webp"
@@ -34122,9 +36387,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 319.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 319.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/77106-home_default/507409-mach-sport-mv-100.jpg",
       "image": "images/28aec5a27821862558b4.jpg"
@@ -34193,9 +36463,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 319.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 319.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/77113-home_default/507413-mach-sport-mv-85-w.jpg",
       "image": "images/fa6277ada2b15ddb5013.webp"
@@ -34264,9 +36539,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 464.0,
           "list_price": 580.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 464.0,
+          "list_price": 580.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/77128-home_default/507416-mach-boa-mv-120.jpg",
       "image": "images/463a59dd43c436d32f87.jpg"
@@ -34335,9 +36615,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 504.0,
           "list_price": 560.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 504.0,
+          "list_price": 560.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/77099-home_default/507418-mach1-mv-120.jpg",
       "image": "images/64543d423dd962f83177.webp"
@@ -34406,9 +36691,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 279.0,
           "list_price": 350.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 279.0,
+          "list_price": 350.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/77085-home_default/507419-mach-sport-mv-75-w.jpg",
       "image": "images/90573847b92982c417c8.webp"
@@ -34477,9 +36767,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 279.0,
           "list_price": 350.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 279.0,
+          "list_price": 350.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/77143-home_default/507422-mach-sport-mv-90.jpg",
       "image": "images/3cfe0d288eb99aac955d.jpg"
@@ -34548,9 +36843,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/77120-home_default/507432-mach-boa-hv-110.jpg",
       "image": "images/f671b45fd8d863f2ff2a.webp"
@@ -34619,9 +36919,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 544.0,
           "list_price": 680.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 544.0,
+          "list_price": 680.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/77150-home_default/507433-mach-boa-mv-120-dual.jpg",
       "image": "images/2692687e157a25c51af5.webp"
@@ -34690,9 +36995,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/77187-home_default/507435-mach-boa-hv-95-w.jpg",
       "image": "images/1663488fb3c3bf271e22.webp"
@@ -34761,9 +37071,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 359.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 359.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/77157-home_default/507436-mach-boa-mv-85-w.jpg",
       "image": "images/b2b841e300083cf380e0.webp"
@@ -34832,9 +37147,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 479.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 479.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/60788-home_default/507475-firebird-r-130.jpg",
       "image": "images/9b37c3e5508437d30235.webp"
@@ -34903,9 +37223,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 279.0,
           "list_price": 350.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 279.0,
+          "list_price": 350.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/60805-home_default/507477-mach-sport-hv-90.jpg",
       "image": "images/3757a783a3b2cc4e120a.jpg"
@@ -34974,9 +37299,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 423.0,
           "list_price": 470.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 423.0,
+          "list_price": 470.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/60885-home_default/507479-mach1-mv-110.jpg",
       "image": "images/a33920b3957f80ef32b9.webp"
@@ -35045,9 +37375,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 319.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 319.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/60903-home_default/507482-mach-sport-hv-85-w.jpg",
       "image": "images/d7b3a07a8a0b452a0e85.webp"
@@ -35116,9 +37451,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 567.0,
           "list_price": 630.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 567.0,
+          "list_price": 630.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/60826-home_default/507483-mach1-hv-130-td.jpg",
       "image": "images/9c0ea94078918383f46d.jpg"
@@ -35187,9 +37527,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 639.0,
           "list_price": 800.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 639.0,
+          "list_price": 800.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/60842-home_default/507486-zero-g-peak.jpg",
       "image": "images/2b021ed189960d360600.jpg"
@@ -35258,9 +37603,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/60850-home_default/507487-mach-boa-mv-105-w.jpg",
       "image": "images/bf9af86a584ddf495232.jpg"
@@ -35329,9 +37679,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/60928-home_default/507496-mach-boa-mv-95-w.jpg",
       "image": "images/f3f161997fd92527cb73.jpg"
@@ -35400,9 +37755,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 414.0,
           "list_price": 460.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 414.0,
+          "list_price": 460.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/60952-home_default/507499-mach1-hv-95-w.jpg",
       "image": "images/723f737cf4b4eb7f66a4.webp"
@@ -35471,9 +37831,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 539.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 539.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/60862-home_default/507500-mach1-mv-115-w.jpg",
       "image": "images/a5f27234d5751cf57d13.jpg"
@@ -35542,9 +37907,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 65.0,
           "list_price": 100.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 65.0,
+          "list_price": 100.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/111120-home_default/522921-x-tour-ultra.jpg",
       "image": "images/7c4dfe766a45d3aa6e6b.webp"
@@ -35613,9 +37983,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 245.0,
           "list_price": 350.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 245.0,
+          "list_price": 350.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/106192-home_default/524801-bfc-90.jpg",
       "image": "images/cf7c7f5c758519578e6e.webp"
@@ -35687,7 +38062,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/110001-home_default/531063-xc-3.jpg",
       "image": "images/c41d8d545b922e2b49fe.webp"
     },
@@ -35758,7 +38133,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/109688-home_default/531064-xc-2.jpg",
       "image": "images/77483f5595734a675272.webp"
     },
@@ -35829,7 +38204,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/81993-home_default/531065-x-1.jpg",
       "image": "images/201c69363cdb577bba04.webp"
     },
@@ -35900,7 +38275,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/119833-home_default/531066-x-r.jpg",
       "image": "images/44e0748e9757e40bba2f.webp"
     },
@@ -36002,7 +38377,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/83668-home_default/531068-x-5-ot.jpg",
       "image": "images/091d744221657e2a4f51.webp"
     },
@@ -36073,7 +38448,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/111236-home_default/531069-xc-5.jpg",
       "image": "images/e6dc2ef728fd14ab7c54.webp"
     },
@@ -36144,7 +38519,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/85240-home_default/531070-x-5-ot-fw.jpg",
       "image": "images/0f06cf3bfd3285bed6fc.webp"
     },
@@ -36215,7 +38590,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/87129-home_default/531072-xp-12.jpg",
       "image": "images/68d72bdb60c57d634e71.webp"
     },
@@ -36286,7 +38661,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/74703-home_default/531073-bc-x10.jpg",
       "image": "images/a6e91615ca71219b3ea5.webp"
     },
@@ -36357,7 +38732,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/74464-home_default/531074-bc-x5.jpg",
       "image": "images/6b0fe7dac7431f649539.jpg"
     },
@@ -36428,7 +38803,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/74247-home_default/531075-bc-x6.jpg",
       "image": "images/828aefb3a7f0a3c41b1b.jpg"
     },
@@ -36499,7 +38874,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/74224-home_default/531076-bc-6-fw.jpg",
       "image": "images/f04fd81848a2dd08828c.webp"
     },
@@ -36570,7 +38945,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/74006-home_default/531078-bc-5-fw.jpg",
       "image": "images/c3210c38f7a4c3f06342.webp"
     },
@@ -36641,7 +39016,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/110308-home_default/531079-xc-5-fw.jpg",
       "image": "images/cd477cacd87833021979.webp"
     },
@@ -36712,7 +39087,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/120390-home_default/531080-x-1-fw.jpg",
       "image": "images/1e949bb1f03f867dc394.webp"
     },
@@ -36783,7 +39158,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/111313-home_default/531081-xc-1-ultra-fw.jpg",
       "image": "images/9f71d530312bb51cdebd.webp"
     },
@@ -36854,7 +39229,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/115027-home_default/531082-xc-2-fw.jpg",
       "image": "images/5b3d50ec30f3455e90a5.webp"
     },
@@ -36925,7 +39300,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/110010-home_default/531083-xc-3-fw.jpg",
       "image": "images/615863709ee2561da6ad.webp"
     },
@@ -36996,7 +39371,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/111453-home_default/531087-x1-jr.jpg",
       "image": "images/4f38f3ea9cc60e50c596.webp"
     },
@@ -37064,9 +39439,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 319.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 319.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/76310-home_default/533753-speedmachine-3-85-w-gw.jpg",
       "image": "images/f81203b694b30d53d2fa.webp"
@@ -37135,9 +39515,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 348.0,
           "list_price": 580.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 348.0,
+          "list_price": 580.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/132167-home_default/534293-s-pro-hv-130-gw.jpg",
       "image": "images/3f962b353ce572a65b8c.webp"
@@ -37206,9 +39591,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 525.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 525.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/125170-home_default/547799-concept-11-gw.jpg",
       "image": "images/c0f5f633fc0ed2933190.webp"
@@ -37277,9 +39667,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 525.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 525.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/125196-home_default/547808-concept-95-w-gw.jpg",
       "image": "images/77041c44a78e281d6561.webp"
@@ -37351,7 +39746,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/108341-home_default/548085-evo-rental.jpg",
       "image": "images/45c71ff141141c99529e.webp"
     },
@@ -37422,7 +39817,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/62861-home_default/548089-flash-rental.jpg",
       "image": "images/d9b35c31a8b7cee4af42.webp"
     },
@@ -37490,9 +39885,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 359.0,
           "list_price": 399.95
+        },
+        {
+          "date": "2026-12-18",
+          "price": 359.0,
+          "list_price": 399.95
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/109294-home_default/550835-ar-one-90-mv.jpg",
       "image": "images/f0b3e72d020d3cc2b9fc.webp"
@@ -37561,9 +39961,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 296.0,
           "list_price": 370.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 296.0,
+          "list_price": 370.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/64585-home_default/552557-speedmachine-3-100-r-gw.jpg",
       "image": "images/848d2979488a9a5a5a30.webp"
@@ -37632,9 +40037,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 620.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 620.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/64558-home_default/553083-pro-machine-3-115-w-gw.jpg",
       "image": "images/e48dce0e39c89d30f6fe.webp"
@@ -37703,9 +40113,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 306.0,
           "list_price": 360.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 306.0,
+          "list_price": 360.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/65151-home_default/553135-s-pro-delta-90-w.jpg",
       "image": "images/8dc0aeb95be347b140d4.webp"
@@ -37774,9 +40189,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 389.0,
           "list_price": 599.95
+        },
+        {
+          "date": "2026-12-18",
+          "price": 389.0,
+          "list_price": 599.95
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/81693-home_default/555066-ar-one-120-mv.jpg",
       "image": "images/c03513710b25ea0db31e.webp"
@@ -37845,9 +40265,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 639.0,
           "list_price": 800.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 639.0,
+          "list_price": 800.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/77203-home_default/557845-zero-g-peak-w.jpg",
       "image": "images/4db6b7745c6b8e1ad7b9.webp"
@@ -37916,9 +40341,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 88.0,
           "list_price": 110.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 88.0,
+          "list_price": 110.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/66554-home_default/568070-cx-20-cabrio-gw-jr.jpg",
       "image": "images/46775501711f9005d433.webp"
@@ -37987,9 +40417,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 599.0,
           "list_price": 750.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 599.0,
+          "list_price": 750.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/66615-home_default/568071-drs-wc-ss.jpg",
       "image": "images/055d6a0380114fc723a7.webp"
@@ -38058,9 +40493,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 544.0,
           "list_price": 680.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 544.0,
+          "list_price": 680.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/66602-home_default/568072-drs-wc-xs.jpg",
       "image": "images/3cbb167318a4615aa60d.webp"
@@ -38129,9 +40569,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/66635-home_default/568076-veloce-120-mv.jpg",
       "image": "images/42362167bf9d3f93ace7.webp"
@@ -38200,9 +40645,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 344.0,
           "list_price": 430.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 344.0,
+          "list_price": 430.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/66646-home_default/568077-veloce-95-mv-w.jpg",
       "image": "images/d0019271e4638958f34c.jpg"
@@ -38271,9 +40721,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/66655-home_default/568078-veloce-space-105-w.jpg",
       "image": "images/59bcfdc9988bb3daf476.webp"
@@ -38342,9 +40797,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/66668-home_default/568079-cabrio-mv-120.jpg",
       "image": "images/aa1c198ea6c2f31334f9.webp"
@@ -38413,9 +40873,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 639.0,
           "list_price": 800.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 639.0,
+          "list_price": 800.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/66676-home_default/568080-cabrio-lv-free-pro.jpg",
       "image": "images/614dc0ba5fe9b40857b4.webp"
@@ -38484,9 +40949,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 184.0,
           "list_price": 230.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 184.0,
+          "list_price": 230.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/66683-home_default/568081-il-moro-jakk-if.jpg",
       "image": "images/5cb932741113cc73f1a7.webp"
@@ -38555,9 +41025,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108872-home_default/568122-veloce-130-mv.jpg",
       "image": "images/7fc15f4382fe00b8ea0b.webp"
@@ -38626,9 +41101,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 359.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 359.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/66690-home_default/568123-veloce-110-mv.jpg",
       "image": "images/2c8e75b55f610881de83.webp"
@@ -38697,9 +41177,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 319.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 319.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/66699-home_default/568124-veloce-100-mv.jpg",
       "image": "images/ae55f7ef0eaa4cdff5a0.webp"
@@ -38768,9 +41253,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 279.0,
           "list_price": 350.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 279.0,
+          "list_price": 350.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/66708-home_default/568125-veloce-90-mv.jpg",
       "image": "images/46859d9048c1f5be3872.webp"
@@ -38839,9 +41329,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 384.0,
           "list_price": 480.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 384.0,
+          "list_price": 480.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/66717-home_default/568126-veloce-105-mv-w.jpg",
       "image": "images/07fbd0da5da3bf8a81a6.webp"
@@ -38910,9 +41405,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 264.0,
           "list_price": 330.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 264.0,
+          "list_price": 330.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/66726-home_default/568127-veloce-75-mv-w.jpg",
       "image": "images/545ef2f4203763461c55.webp"
@@ -38981,9 +41481,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 479.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 479.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/75202-home_default/568659-kaliber-120-mv-gw-boa.jpg",
       "image": "images/9b7bccaf6dfda5d770ac.jpg"
@@ -39052,9 +41557,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 479.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 479.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/75232-home_default/568660-kaliber-120-mv-gw-boa.jpg",
       "image": "images/44eb2c305c93198844cf.webp"
@@ -39123,9 +41633,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/75212-home_default/568661-kaliber-95-w-mv-gw-boa.jpg",
       "image": "images/64a976c248c97be9404a.webp"
@@ -39194,9 +41709,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 479.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 479.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/75264-home_default/568740-kaliber-110-mv-gw-boa2.jpg",
       "image": "images/ec965404f5566e455d96.jpg"
@@ -39265,9 +41785,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 136.0,
           "list_price": 170.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 136.0,
+          "list_price": 170.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/75265-home_default/568742-kore-60.jpg",
       "image": "images/00a39b6fb89b762d8089.webp"
@@ -39336,9 +41861,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 359.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 359.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/67118-home_default/568848-rc4-podium-lt-110-yellow-yell.jpg",
       "image": "images/0a8fe3c0c03a3ffba420.webp"
@@ -39407,9 +41937,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 224.0,
           "list_price": 280.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 224.0,
+          "list_price": 280.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63542-home_default/569128-the-cruise-100.jpg",
       "image": "images/05ca71f78696d62941ec.webp"
@@ -39478,9 +42013,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 224.0,
           "list_price": 280.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 224.0,
+          "list_price": 280.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63544-home_default/569129-the-cruise-75-w.jpg",
       "image": "images/6807dd4a79b98180d423.webp"
@@ -39549,9 +42089,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 176.0,
           "list_price": 220.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 176.0,
+          "list_price": 220.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63534-home_default/569130-the-cruise-w.jpg",
       "image": "images/2bc2c2b65ff303789abe.webp"
@@ -39620,9 +42165,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 319.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 319.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/64577-home_default/569131-speedmachine-3-100-gw.jpg",
       "image": "images/3ea395fe113c7851ba06.webp"
@@ -39691,9 +42241,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 176.0,
           "list_price": 220.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 176.0,
+          "list_price": 220.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/65248-home_default/569132-the-cruise.jpg",
       "image": "images/9edc3dbe63564e4e6f49.webp"
@@ -39762,9 +42317,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/64572-home_default/569135-pro-machine-3-105-w-gw.jpg",
       "image": "images/8e77c8c76f527ebb652f.jpg"
@@ -39833,9 +42393,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 424.0,
           "list_price": 530.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 424.0,
+          "list_price": 530.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/64556-home_default/569136-speedmachine-3-120-gw.jpg",
       "image": "images/6193cfcd24dcf161feff.jpg"
@@ -39904,9 +42469,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 359.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 359.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63509-home_default/569139-hf-90-r-gw.jpg",
       "image": "images/4d86c06d7350801669a1.jpg"
@@ -39975,9 +42545,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 359.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 359.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/64576-home_default/569140-speedmachine-3-85-w-boa-gw.jpg",
       "image": "images/8bcbc40c52796a9a9d8a.webp"
@@ -40046,9 +42621,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 389.0,
           "list_price": 490.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 389.0,
+          "list_price": 490.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/64551-home_default/569141-sportmachine-3-120-gw.jpg",
       "image": "images/6adaf31c2c3f152cf387.webp"
@@ -40117,9 +42697,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63679-home_default/569858-scarpone-kaliber-pro-105-w-lv-gw-boa-sci-donna.jpg",
       "image": "images/ab4331d86234afc10d86.webp"
@@ -40188,9 +42773,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/67153-home_default/569954-kaliber-pro-120-lv-gw-boa.jpg",
       "image": "images/e70ee61858fbace3ced5.webp"
@@ -40259,9 +42849,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/67158-home_default/569955-kaliber-pro-95-w-lv-gw-boa.jpg",
       "image": "images/7a811441a6f40df4cb6e.webp"
@@ -40330,9 +42925,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 369.0,
           "list_price": 460.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 369.0,
+          "list_price": 460.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/67175-home_default/569956-kaliber-110-mv-gw.jpg",
       "image": "images/87df04042cbe97e8f7e0.webp"
@@ -40401,9 +43001,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 405.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 405.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/67180-home_default/569957-edge-110-hv-gw.jpg",
       "image": "images/2084dd66aeae40975b49.webp"
@@ -40472,9 +43077,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 359.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 359.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/67185-home_default/569958-edge-85-w-hv.jpg",
       "image": "images/27e66ea5c41296e8e4f6.webp"
@@ -40543,9 +43153,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 88.0,
           "list_price": 110.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 88.0,
+          "list_price": 110.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/67186-home_default/569959-j-2.jpg",
       "image": "images/ac4ac33e77cc9cb0ebf8.webp"
@@ -40614,9 +43229,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 79.0,
           "list_price": 100.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 79.0,
+          "list_price": 100.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/67187-home_default/569960-j-2.jpg",
       "image": "images/3c1910204fd99c270dfd.webp"
@@ -40685,9 +43305,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 184.0,
           "list_price": 230.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 184.0,
+          "list_price": 230.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/67188-home_default/571667-edge-lyt-rx-hv.jpg",
       "image": "images/03dc109f9da60ab5b00d.webp"
@@ -40756,9 +43381,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 447.0,
           "list_price": 559.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 447.0,
+          "list_price": 559.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70820-home_default/572424-scarponi-hawx-prime-110-s-boa-all-mountain-2027.jpg",
       "image": "images/4c0f58522a383e80ac4a.webp"
@@ -40827,9 +43457,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 287.0,
           "list_price": 359.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 287.0,
+          "list_price": 359.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70856-home_default/572425-scarponi-hawx-prime-all-mountain-2027.jpg",
       "image": "images/5cb943c147bdd1d0ea3e.webp"
@@ -40898,9 +43533,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 499.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 499.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70875-home_default/572426-scarpe-hawx-prime-95-boa-w-all-mountain-donna-2027.jpg",
       "image": "images/361d76173c714bb14645.webp"
@@ -40969,9 +43609,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 287.0,
           "list_price": 359.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 287.0,
+          "list_price": 359.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70888-home_default/572427-scarponi-hawx-prime-w-all-mountain-donna-2027.jpg",
       "image": "images/6ee65958912d2f1b9e91.webp"
@@ -41040,9 +43685,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 447.0,
           "list_price": 559.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 447.0,
+          "list_price": 559.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70896-home_default/572428-scarponi-hawx-magna-110-s-boa-all-mountain-2027.jpg",
       "image": "images/148b02e8171b6e2010af.webp"
@@ -41111,9 +43761,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 479.0,
           "list_price": 599.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 479.0,
+          "list_price": 599.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70672-home_default/572429-scarponi-da-sci-hawx-magna-130-s-all-mountain-2027.jpg",
       "image": "images/a1ec9cd56a8bf1a10303.webp"
@@ -41182,9 +43837,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 499.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 499.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70913-home_default/572430-scarponi-hawx-magna-110-s-all-mountain-2027.jpg",
       "image": "images/11063f867808c71fe1b6.webp"
@@ -41253,9 +43913,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 463.0,
           "list_price": 579.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 463.0,
+          "list_price": 579.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70927-home_default/572432-scarponi-nexus-110-boa-all-round-2027.jpg",
       "image": "images/6755601fd077b92b192a.webp"
@@ -41324,9 +43989,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 463.0,
           "list_price": 579.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 463.0,
+          "list_price": 579.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70936-home_default/572433-scarponi-nexus-95-boa-w-all-mountain-donna-2027.jpg",
       "image": "images/16061aa06452c4c34b91.webp"
@@ -41395,9 +44065,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 479.0,
           "list_price": 599.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 479.0,
+          "list_price": 599.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70945-home_default/572477-scarponi-hawx-prime-120-s-boa-all-mountain-2027.jpg",
       "image": "images/c7e38410c11cae066598.webp"
@@ -41466,9 +44141,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 367.0,
           "list_price": 459.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 367.0,
+          "list_price": 459.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70950-home_default/572478-scarponi-hawx-prime-110-all-mountain-2027.jpg",
       "image": "images/59a65fab1ff7511dffc5.webp"
@@ -41537,9 +44217,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 499.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 499.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70960-home_default/572479-scarponi-hawx-prime-95-boa-w-all-mountain-2027.jpg",
       "image": "images/e3f050839074140e1783.webp"
@@ -41608,9 +44293,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 367.0,
           "list_price": 459.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 367.0,
+          "list_price": 459.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70965-home_default/572480-scarponi-hawx-prime-95-w-all-mountain-2027.jpg",
       "image": "images/407d36cd0a7b01f320b9.webp"
@@ -41679,9 +44369,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 367.0,
           "list_price": 459.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 367.0,
+          "list_price": 459.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70970-home_default/572481-scarponi-hawx-magna-95-w-all-mountain-donna-2027.jpg",
       "image": "images/8e0c4c7d855cac1f93a8.webp"
@@ -41750,9 +44445,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 287.0,
           "list_price": 359.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 287.0,
+          "list_price": 359.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70976-home_default/572482-scarponi-hawx-magna-85-w-all-mountain-2027.jpg",
       "image": "images/69d12a4f4105ffa1e9ad.webp"
@@ -41821,9 +44521,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 239.0,
           "list_price": 299.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 239.0,
+          "list_price": 299.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70982-home_default/572483-scarponi-hawx-magna-75-w-all-mountain-2027.jpg",
       "image": "images/dabc185220cbfc502141.webp"
@@ -41892,9 +44597,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71241-home_default/572593-scarponi-da-sci-s-pro-supra-c-boa-130-2027.jpg",
       "image": "images/8ab305fa12be09cd8732.webp"
@@ -41963,9 +44673,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71265-home_default/572594-scarponi-da-sci-s-pro-supra-s-boa-95-w-all-mountain-donna.jpg",
       "image": "images/98d6ee5729e32b7b2c6c.webp"
@@ -42034,9 +44749,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 384.0,
           "list_price": 480.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 384.0,
+          "list_price": 480.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71278-home_default/572595-scarponi-da-sci-s-pro-supra-110-all-mountain.jpg",
       "image": "images/7244ade8ac1a8595608a.webp"
@@ -42105,9 +44825,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71302-home_default/572599-s-pro-race-140.jpg",
       "image": "images/f5bab797d684321740de.webp"
@@ -42176,9 +44901,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71317-home_default/572600-scarponi-da-sci-s-pro-race-110-all-mountain.jpg",
       "image": "images/e300649272f0e97acfe7.webp"
@@ -42247,9 +44977,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 319.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 319.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71327-home_default/572601-s-pro-supra-100.jpg",
       "image": "images/912907e1ff4a3fe27100.webp"
@@ -42318,9 +45053,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 319.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 319.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/132208-home_default/572602-s-pro-supra-sport-w.jpg",
       "image": "images/faa6aef4162e5e0c3359.webp"
@@ -42389,9 +45129,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 279.0,
           "list_price": 350.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 279.0,
+          "list_price": 350.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71348-home_default/572603-s-pro-supra-90.jpg",
       "image": "images/9198cc827c7de524c079.jpg"
@@ -42460,9 +45205,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 425.0,
           "list_price": 530.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 425.0,
+          "list_price": 530.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71369-home_default/572604-s-pro-delta-120.jpg",
       "image": "images/79cd15930c14b0bbb60b.webp"
@@ -42531,9 +45281,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 289.0,
           "list_price": 360.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 289.0,
+          "list_price": 360.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71390-home_default/572605-s-pro-delta-100.jpg",
       "image": "images/2eb201ae3addc36cc5bb.jpg"
@@ -42602,9 +45357,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 449.95
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 449.95
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108074-home_default/572792-ar-one-100-mv.jpg",
       "image": "images/60298cb70d569c65a20b.webp"
@@ -42673,9 +45433,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 674.0,
           "list_price": 749.95
+        },
+        {
+          "date": "2026-12-18",
+          "price": 674.0,
+          "list_price": 749.95
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/77469-home_default/572793-ar-one-af-130mv.jpg",
       "image": "images/20ea2c2f526352bbeb16.webp"
@@ -42744,9 +45509,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71464-home_default/573124-anthem-x-95-boa.jpg",
       "image": "images/84269c2db97dc2779f93.webp"
@@ -42815,9 +45585,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71741-home_default/573125-anthem-105-zonal-boa.jpg",
       "image": "images/a4e45c5650b3fa5e6a4a.webp"
@@ -42886,9 +45661,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 384.0,
           "list_price": 480.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 384.0,
+          "list_price": 480.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71752-home_default/573126-bfc-100-boa.jpg",
       "image": "images/e4e686e7b370598ce0c7.jpg"
@@ -42957,9 +45737,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 279.0,
           "list_price": 350.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 279.0,
+          "list_price": 350.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71765-home_default/573127-bfc-90.jpg",
       "image": "images/03cd7541f061f04c8adc.webp"
@@ -43028,9 +45813,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 584.0,
           "list_price": 730.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 584.0,
+          "list_price": 730.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71772-home_default/573128-recon-110-af-zonal-boa.jpg",
       "image": "images/2dfc5a371468926b8f44.webp"
@@ -43099,9 +45889,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 304.0,
           "list_price": 380.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 304.0,
+          "list_price": 380.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71779-home_default/573129-bfc-100.jpg",
       "image": "images/1a73f2b6bdfb2aff4ec8.jpg"
@@ -43170,9 +45965,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 319.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 319.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71788-home_default/573130-revolve.jpg",
       "image": "images/254e8d2ab6ee517be5d3.webp"
@@ -43241,9 +46041,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 359.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 359.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/145804-home_default/573138-bfc-rx-boa-w.jpg",
       "image": "images/37d2ad8a1985d1492c30.webp"
@@ -43312,9 +46117,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/145812-home_default/573139-anthem-rx-boa.jpg",
       "image": "images/f9266a68ea64b39f4193.webp"
@@ -43383,9 +46193,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 359.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 359.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/145772-home_default/573140-bfc-rx-boa.jpg",
       "image": "images/b8d21f5337b5d19d8600.webp"
@@ -43454,9 +46269,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71817-home_default/573141-recon-120-zonal-boa.jpg",
       "image": "images/c7cb26268558955b0d77.webp"
@@ -43525,9 +46345,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108194-home_default/573142-recon-x-110-boa.jpg",
       "image": "images/90581492b8293a18b4fe.webp"
@@ -43596,9 +46421,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71823-home_default/573145-anthem-85-boa.jpg",
       "image": "images/d13225cd36f016ea0dfc.webp"
@@ -43667,9 +46497,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 499.0,
           "list_price": 625.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 499.0,
+          "list_price": 625.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108288-home_default/573357-hero-world-cup-130-mv.jpg",
       "image": "images/e74dbb0cb5e5bd23763b.webp"
@@ -43738,9 +46573,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 459.0,
           "list_price": 575.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 459.0,
+          "list_price": 575.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/81774-home_default/573358-hero-world-cup-120-lv.jpg",
       "image": "images/b39a2f7b03d95b0982cc.webp"
@@ -43809,9 +46649,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/81765-home_default/573359-hi-speed-120-pro-mv-gw.jpg",
       "image": "images/3f251d889a969b8529fc.webp"
@@ -43880,9 +46725,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 479.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 479.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/81712-home_default/573360-hi-speed-120-pro-mv-boa-gw.jpg",
       "image": "images/63fd97b1d357ee704fb3.webp"
@@ -43951,9 +46801,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 299.0,
           "list_price": 375.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 299.0,
+          "list_price": 375.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/81753-home_default/573361-hi-speed-100-pro-mv-gw.jpg",
       "image": "images/cf90c9d486bcca811594.webp"
@@ -44022,9 +46877,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 379.0,
           "list_price": 475.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 379.0,
+          "list_price": 475.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/81769-home_default/573362-hi-speed-100-pro-mv-boa-gw.jpg",
       "image": "images/5b14e31ea209381b4ac9.webp"
@@ -44093,9 +46953,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 479.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 479.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/81727-home_default/573363-hi-speed-120-hv-boa-gw.jpg",
       "image": "images/4c4dd9f38e564e7a8865.webp"
@@ -44164,9 +47029,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 299.0,
           "list_price": 375.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 299.0,
+          "list_price": 375.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108296-home_default/573364-hi-speed-100-hv-gw.jpg",
       "image": "images/a9bf95cc807a06ed512d.jpg"
@@ -44235,9 +47105,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/81697-home_default/573365-vizion-4b-130-elite-lv-gw.jpg",
       "image": "images/ca543f8d862da4b8a11a.webp"
@@ -44306,9 +47181,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/81732-home_default/573366-vizion-4b-120-pro-mv-gw.jpg",
       "image": "images/574c34b3776ea9bc1349.webp"
@@ -44377,9 +47257,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 359.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 359.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/81776-home_default/573367-vizion-4b-100-hv-gw.jpg",
       "image": "images/833c829999bb42a9ab0a.webp"
@@ -44448,9 +47333,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 359.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 359.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108102-home_default/573368-pure-95-elite-gw.jpg",
       "image": "images/e7e8c130430d57455ceb.webp"
@@ -44519,9 +47409,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 379.0,
           "list_price": 475.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 379.0,
+          "list_price": 475.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/81722-home_default/573369-pure-105-pro-gw.jpg",
       "image": "images/169e9e586403df298c62.webp"
@@ -44590,9 +47485,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 359.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 359.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/81702-home_default/573370-pure-95-pro-gw.jpg",
       "image": "images/c7b08322ec1ea9716336.jpg"
@@ -44661,9 +47561,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108304-home_default/573371-pure-95-pro-boa-gw.jpg",
       "image": "images/b8e03c6f338946860b33.webp"
@@ -44732,9 +47637,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 359.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 359.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/81742-home_default/573373-vizion-4b-80-pro-w-gw.jpg",
       "image": "images/956af0aad6856ea7866d.webp"
@@ -44803,9 +47713,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108322-home_default/573374-alltrack-90-pro-boa-w.jpg",
       "image": "images/aa848e5646b8852a52f5.jpg"
@@ -44874,9 +47789,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 539.0,
           "list_price": 675.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 539.0,
+          "list_price": 675.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108329-home_default/573403-hero-world-cup-140-lv.jpg",
       "image": "images/42041cd93c7cb922e78e.jpg"
@@ -44945,9 +47865,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108335-home_default/573404-hi-speed-120-elite-lv-gw.jpg",
       "image": "images/cbcd9e1030d0fab89479.jpg"
@@ -45016,9 +47941,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 79.0,
           "list_price": 100.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 79.0,
+          "list_price": 100.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/109223-home_default/573419-x-tour-ultra.jpg",
       "image": "images/a7ba67729a63be651c0b.webp"
@@ -45087,9 +48017,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/109217-home_default/573423-code-95-w-boalvgw.jpg",
       "image": "images/79d2b7f79a7f611b0d82.webp"
@@ -45158,9 +48093,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 179.0,
           "list_price": 225.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 179.0,
+          "list_price": 225.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108353-home_default/573424-rsj-65.jpg",
       "image": "images/2bbc454062acd34afa21.webp"
@@ -45229,9 +48169,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 219.0,
           "list_price": 275.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 219.0,
+          "list_price": 275.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/125176-home_default/573426-lx-rtl.jpg",
       "image": "images/a1314574ba34fe527684.webp"
@@ -45300,9 +48245,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108366-home_default/573442-code-95-w-boamvgw.jpg",
       "image": "images/1319a2f297045c8d9443.webp"
@@ -45371,9 +48321,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 116.0,
           "list_price": 145.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 116.0,
+          "list_price": 145.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/125190-home_default/573450-rsj-50.jpg",
       "image": "images/9810e0436acc7a3a60f1.webp"
@@ -45442,9 +48397,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 699.0,
           "list_price": 875.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 699.0,
+          "list_price": 875.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63383-home_default/504450-sci-neve-93.jpg",
       "image": "images/80540d09598b67627c39.webp"
@@ -45513,9 +48473,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 879.0,
           "list_price": 1099.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 879.0,
+          "list_price": 1099.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63439-home_default/504451-sci-magico2.jpg",
       "image": "images/3a9139d607a42ed640c4.webp"
@@ -45584,9 +48549,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 879.0,
           "list_price": 1099.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 879.0,
+          "list_price": 1099.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63459-home_default/547138-sci-mistico2.jpg",
       "image": "images/6f3e9519f40f86e4d9b6.webp"
@@ -45658,7 +48628,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/63829-home_default/530822-escaper-88-nano-open.jpg",
       "image": "images/0843fa2265af8fc96e5f.webp"
     },
@@ -45726,9 +48696,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 489.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 489.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57314-home_default/492474-sci-alpinismo-fischer-transalp-86-cti.jpg",
       "image": "images/4a38e1d352613ac4edbc.webp"
@@ -45797,9 +48772,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 489.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 489.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57315-home_default/492475-sci-alpinismo-fischer-transalp-86-cti.jpg",
       "image": "images/72ee83ca65ca8c35ed13.webp"
@@ -45868,9 +48848,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 559.0,
           "list_price": 750.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 559.0,
+          "list_price": 750.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57312-home_default/492473-sci-alpinismo-fischer-transalp-92-cti.jpg",
       "image": "images/9b7020547c504dafcb44.webp"
@@ -45939,9 +48924,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 699.0,
           "list_price": 999.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 699.0,
+          "list_price": 999.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/42569-home_default/460341-sci-dynastarm-vertical-88-alpinismo-inverno-2022.jpg",
       "image": "images/4aced836393f35add0e3.webp"
@@ -46010,9 +49000,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 308.0,
           "list_price": 440.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 308.0,
+          "list_price": 440.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/41924-home_default/459476-sci-dynastar-m-vertical-open-alpinismo-inverno-2022.jpg",
       "image": "images/24e4a44e79a296255c0a.webp"
@@ -46081,9 +49076,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 455.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 455.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/41812-home_default/459484-sci-alpinismo-rossignol-escaper-w-87-nano-inverno-2022.jpg",
       "image": "images/70127bc905169ddb425a.webp"
@@ -46152,9 +49152,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 385.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 385.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/41813-home_default/459485-sci-alpinismo-rossignol-escaper-w-87-inverno-2022.jpg",
       "image": "images/d3580b43e78245f4973f.webp"
@@ -46223,9 +49228,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 433.0,
           "list_price": 619.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 433.0,
+          "list_price": 619.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/41501-home_default/455128-sci-volkl-rise-above-88w-flat.jpg",
       "image": "images/0562ecac6a2b15680e32.webp"
@@ -46294,9 +49304,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 385.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 385.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/41213-home_default/458643-sci-alpinismo-dynastar-m-tour-86-open.jpg",
       "image": "images/e615cebff5c137b0693e.webp"
@@ -46365,9 +49380,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 395.0,
           "list_price": 565.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 395.0,
+          "list_price": 565.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/38482-home_default/454740-sci-alpinismo-k2-f18-wayback-88.jpg",
       "image": "images/4c56bb63dbfcf202af18.webp"
@@ -46436,9 +49456,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 395.0,
           "list_price": 565.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 395.0,
+          "list_price": 565.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/38390-home_default/454770-sci-alpinismo-k2-talkback-88.jpg",
       "image": "images/0bc90448b10b74701cfb.webp"
@@ -46507,9 +49532,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 599.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 599.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/42127-home_default/459930-sci-alpinismo-kastle-tx87-up-inverno-2022.jpg",
       "image": "images/d5a3633f199e4a44e936.jpg"
@@ -46578,9 +49608,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 385.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 385.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/41811-home_default/459483-sci-alpinismo-rossignol-escaper-87-inverno-2022.jpg",
       "image": "images/48078850d128a277c319.webp"
@@ -46649,9 +49684,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 468.0,
           "list_price": 669.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 468.0,
+          "list_price": 669.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/42120-home_default/458832-sci-fischer-transalp-90-carbon-alpinismo-inverno-2022.jpg",
       "image": "images/c682596ae46274a4fc3c.webp"
@@ -46720,9 +49760,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/41307-home_default/458913-sci-alpinismo-blizzard-zero-g-085-flat.jpg",
       "image": "images/52ee9664f26cfc823689.webp"
@@ -46791,9 +49836,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 363.0,
           "list_price": 519.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 363.0,
+          "list_price": 519.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/38575-home_default/454990-sci-volkl-rise-up-82-w-flat.jpg",
       "image": "images/4c5db25e01cdbdebeb00.webp"
@@ -46862,9 +49912,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 629.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 629.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/42118-home_default/458830-sci-fischer-transalp-86-carbon-alpinismo-inverno-2022.jpg",
       "image": "images/08d55064e1d99cb23409.webp"
@@ -46933,9 +49988,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 629.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 629.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/42121-home_default/458833-sci-fischer-transalp-86-carbon-alpinismo-inverno-2022.jpg",
       "image": "images/7eaf976074f9d3c202f4.webp"
@@ -47004,9 +50064,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 289.0,
           "list_price": 415.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 289.0,
+          "list_price": 415.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/41925-home_default/459481-sci-dynastar-e-vertical-open-alpinismo-inverno-2022.jpg",
       "image": "images/a4d45fc920838b43f3af.webp"
@@ -47075,9 +50140,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 349.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 349.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/42151-home_default/500527-sci-alpinismo-blizard-zero-g84.jpg",
       "image": "images/9fc2750b988e64cb6a0f.webp"
@@ -47146,9 +50216,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 629.0,
           "list_price": 900.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 629.0,
+          "list_price": 900.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/41809-home_default/459477-sci-alpinismo-rossignol-escaper-97-inverno-2022.jpg",
       "image": "images/2999d3ed0fd4b2ad48f2.webp"
@@ -47217,9 +50292,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 487.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 487.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53607-home_default/479625-sci-alpinismo-dynastar-m-tour-90.jpg",
       "image": "images/960fb4286eb55e9ccf66.webp"
@@ -47288,9 +50368,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 489.0,
           "list_price": 699.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 489.0,
+          "list_price": 699.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/114317-home_default/481193-sci-alpinismo-volkl-vta-108.jpg",
       "image": "images/98c6ea37718e0b91c3c5.jpg"
@@ -47359,9 +50444,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 568.0,
           "list_price": 1130.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 568.0,
+          "list_price": 1130.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/75300-home_default/483844-sci-alpinismo-head-crux-87.jpg",
       "image": "images/6c47492f599f8be104d5.webp"
@@ -47430,9 +50520,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 524.0,
           "list_price": 699.9
+        },
+        {
+          "date": "2026-12-18",
+          "price": 524.0,
+          "list_price": 699.9
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/78641-home_default/485663-sco-ski-explorair-92-lt.jpg",
       "image": "images/24e0e46c28d088385cb2.webp"
@@ -47501,9 +50596,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 487.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 487.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57298-home_default/492710-sci-alpinismo-k2-wayback-89.jpg",
       "image": "images/35ca7c3623609024c4c9.webp"
@@ -47572,9 +50672,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 623.0,
           "list_price": 779.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 623.0,
+          "list_price": 779.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/100346-home_default/493745-backland-88-w-skin-88-89.jpg",
       "image": "images/cbf7c84c2e1950a61787.jpg"
@@ -47643,9 +50748,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 585.0,
           "list_price": 649.9
+        },
+        {
+          "date": "2026-12-18",
+          "price": 585.0,
+          "list_price": 649.9
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/75786-home_default/495422-sci-scott-explorair-95.jpg",
       "image": "images/a628424a3449afebe285.jpg"
@@ -47714,9 +50824,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 479.0,
           "list_price": 599.9
+        },
+        {
+          "date": "2026-12-18",
+          "price": 479.0,
+          "list_price": 599.9
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/76430-home_default/495424-sci-scott-explorair-88.jpg",
       "image": "images/ffcf5672b48103f2f2d8.jpg"
@@ -47785,9 +50900,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 639.0,
           "list_price": 799.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 639.0,
+          "list_price": 799.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63315-home_default/496879-sci-atomic-n-backland-86-ul.jpg",
       "image": "images/5a465beded869d357c40.webp"
@@ -47856,9 +50976,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 639.0,
           "list_price": 799.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 639.0,
+          "list_price": 799.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/131711-home_default/504452-sci-ortles-90-next.jpg",
       "image": "images/ff9e3a05c1a6ea6f4b61.jpg"
@@ -47927,9 +51052,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 639.0,
           "list_price": 799.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 639.0,
+          "list_price": 799.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/131706-home_default/504453-sci-ortles-wmn-88.jpg",
       "image": "images/435cb737eaf401796c05.webp"
@@ -47998,9 +51128,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 559.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 559.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62144-home_default/507434-zero-g-088-w-flat.jpg",
       "image": "images/7270b4f180d73afac2f7.webp"
@@ -48069,9 +51204,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 58.0,
           "list_price": 65.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 58.0,
+          "list_price": 65.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/131506-home_default/515569-pala-shovel-beast.jpg",
       "image": "images/0de2f5389e79ee835bd2.webp"
@@ -48140,9 +51280,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 525.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 525.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/82840-home_default/517870-tlt-x-boot.jpg",
       "image": "images/50e6553ca0ceaa5284e3.jpg"
@@ -48211,9 +51356,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 350.0,
           "list_price": null
+        },
+        {
+          "date": "2026-12-18",
+          "price": 350.0,
+          "list_price": null
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/83497-home_default/517875-seven-summits-boot.jpg",
       "image": "images/46f0a2f2d2d9b1bc62d9.jpg"
@@ -48323,9 +51473,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 599.0,
           "list_price": 669.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 599.0,
+          "list_price": 669.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/124486-home_default/517973-ova-freebird-flat.jpg",
       "image": "images/0664d11ccabcf9f07786.webp"
@@ -48394,9 +51549,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 569.0,
           "list_price": 759.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 569.0,
+          "list_price": 759.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/124365-home_default/517975-orb-freebird-flat.jpg",
       "image": "images/3a106f3bef2e251db7a9.webp"
@@ -48465,9 +51625,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 559.0,
           "list_price": 800.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 559.0,
+          "list_price": 800.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/111878-home_default/519430-zero-g-095-flat.jpg",
       "image": "images/c4e6eac688f154fbf02b.jpg"
@@ -48536,9 +51701,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 629.0,
           "list_price": 900.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 629.0,
+          "list_price": 900.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/111914-home_default/520861-zero-g-105-flat.jpg",
       "image": "images/1cea1bbb759db8f9b3c0.jpg"
@@ -48607,9 +51777,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 489.0,
           "list_price": 699.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 489.0,
+          "list_price": 699.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108683-home_default/525289-vta-108.jpg",
       "image": "images/29715b6f052ff89e6b36.jpg"
@@ -48681,7 +51856,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/74927-home_default/530820-escaper-105-nano-open.jpg",
       "image": "images/c10c7be1a5d2cf9f38c9.jpg"
     },
@@ -48752,7 +51927,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/74319-home_default/530821-escaper-97-nano-open.jpg",
       "image": "images/51aee0d9783a9d942d12.jpg"
     },
@@ -48820,9 +51995,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/124802-home_default/532536-m-tour-85-open.jpg",
       "image": "images/5577c6467faf7e271646.webp"
@@ -48891,9 +52071,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 609.0,
           "list_price": 870.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 609.0,
+          "list_price": 870.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/120720-home_default/533559-sakana.jpg",
       "image": "images/240ff8842d117200653d.webp"
@@ -48962,9 +52147,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 489.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 489.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/120378-home_default/533560-vision-96.jpg",
       "image": "images/91a9086540703a560282.jpg"
@@ -49033,9 +52223,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 369.0,
           "list_price": 530.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 369.0,
+          "list_price": 530.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/120841-home_default/533561-tom-wallisch-pro.jpg",
       "image": "images/4eedbe1aabd5cc0177f8.webp"
@@ -49104,9 +52299,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 349.0,
           "list_price": 499.9
+        },
+        {
+          "date": "2026-12-18",
+          "price": 349.0,
+          "list_price": 499.9
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/105675-home_default/534212-sea-88.jpg",
       "image": "images/bcf2aee3ece1fcb1a8ba.webp"
@@ -49178,7 +52378,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/118453-home_default/534237-transalp-92-cti-pro.jpg",
       "image": "images/63f463c06809b87f6cee.webp"
     },
@@ -49246,9 +52446,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 524.0,
           "list_price": 749.9
+        },
+        {
+          "date": "2026-12-18",
+          "price": 524.0,
+          "list_price": 749.9
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/105658-home_default/534338-proguide-89.jpg",
       "image": "images/48cbda1bd5c894d605a8.webp"
@@ -49343,9 +52548,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 636.0,
           "list_price": 849.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 636.0,
+          "list_price": 849.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/112796-home_default/537305-la-machine-2.jpg",
       "image": "images/9f8739df33eec6f266ee.webp"
@@ -49414,9 +52624,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/131260-home_default/544939-n-mtn-86.jpg",
       "image": "images/7ca094010ea3d20f9d8a.webp"
@@ -49485,9 +52700,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 619.0,
           "list_price": 829.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 619.0,
+          "list_price": 829.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/101622-home_default/545321-agent-2.jpg",
       "image": "images/dff503c6429dd2f363c9.jpg"
@@ -49556,9 +52776,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 599.0,
           "list_price": 799.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 599.0,
+          "list_price": 799.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/137779-home_default/545322-la-machine-1.jpg",
       "image": "images/c2973ad85464c6d2ad7e.webp"
@@ -49627,9 +52852,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 599.0,
           "list_price": 750.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 599.0,
+          "list_price": 750.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/74099-home_default/546996-zero-g-96-flat.jpg",
       "image": "images/912642d29e27cc061478.jpg"
@@ -49698,9 +52928,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 559.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 559.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/74333-home_default/546997-zero-g-88-flat.jpg",
       "image": "images/0181a332c5ddffe8cc34.webp"
@@ -49769,9 +53004,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 599.0,
           "list_price": 750.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 599.0,
+          "list_price": 750.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/74761-home_default/546998-zero-g-096-w-flat.jpg",
       "image": "images/928e983c4b6e5900ddb4.webp"
@@ -49840,9 +53080,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 559.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 559.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/74125-home_default/546999-zero-g-088-w-flat.jpg",
       "image": "images/cb848e757ceec8a6492e.webp"
@@ -49911,9 +53156,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 599.0,
           "list_price": 750.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 599.0,
+          "list_price": 750.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/131299-home_default/552438-n-mtn-96.jpg",
       "image": "images/8293fed87a076cad61cb.webp"
@@ -49980,7 +53230,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/83142-home_default/553123-seven-summits-ski.jpg",
       "image": "images/c51764d78bdf69aaea99.jpg"
     },
@@ -50048,9 +53298,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 679.0,
           "list_price": 850.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 679.0,
+          "list_price": 850.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/131560-home_default/553126-ridge-95-ski.jpg",
       "image": "images/f4d3b9de2cafc8691f62.webp"
@@ -50117,7 +53372,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/82949-home_default/553127-blacklight-88-fi-90-ski.jpg",
       "image": "images/3ad5fe1b56b526d22107.jpg"
     },
@@ -50183,7 +53438,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/84108-home_default/553181-blacklight-pro-ski.jpg",
       "image": "images/7a1c4cf836faa9b3551a.webp"
     },
@@ -50249,7 +53504,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/85062-home_default/553477-dna-pro-ski.jpg",
       "image": "images/ed1591dbab5d27625443.webp"
     },
@@ -50315,7 +53570,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/84311-home_default/553478-dna-ski.jpg",
       "image": "images/8bfacb465c4feab00ea0.jpg"
     },
@@ -50381,7 +53636,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/83634-home_default/553480-radical-97-ski.jpg",
       "image": "images/2dd956afe10449e9442e.jpg"
     },
@@ -50447,7 +53702,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/84083-home_default/553483-tigard-114-ski.jpg",
       "image": "images/000cb7cbddc96703f0bd.jpg"
     },
@@ -50513,7 +53768,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/83371-home_default/553486-tigard-97-ski.jpg",
       "image": "images/6e32102be8ecebc2ce5e.jpg"
     },
@@ -50612,9 +53867,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 619.0,
           "list_price": 829.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 619.0,
+          "list_price": 829.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/131580-home_default/557091-ski-agent-2.jpg",
       "image": "images/3e0dd180cece507f8157.webp"
@@ -50683,9 +53943,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 409.0,
           "list_price": 549.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 409.0,
+          "list_price": 549.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/131590-home_default/557236-skis-prodigy-1.jpg",
       "image": "images/7d0015589077951b27ed.webp"
@@ -50754,9 +54019,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 259.0,
           "list_price": 349.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 259.0,
+          "list_price": 349.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/131585-home_default/557237-skis-prodigy-0.jpg",
       "image": "images/626cd137fde80f6bcc8b.webp"
@@ -50825,9 +54095,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 789.0,
           "list_price": 990.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 789.0,
+          "list_price": 990.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/75253-home_default/568683-crux-93-bg-almonte-10-pt-br105.jpg",
       "image": "images/fba11caa111ec6f46a9c.webp"
@@ -50896,9 +54171,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 623.0,
           "list_price": 779.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 623.0,
+          "list_price": 779.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/72370-home_default/572411-backland-88-skin-88-89.jpg",
       "image": "images/d9575c65af7a32f2a8b0.webp"
@@ -50967,9 +54247,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 709.0,
           "list_price": 889.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 709.0,
+          "list_price": 889.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/72378-home_default/572412-backland-95-skin-95.jpg",
       "image": "images/a99431566497b8a2e287.webp"
@@ -51079,9 +54364,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 559.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 559.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/125222-home_default/573122-wayback-98-w.jpg",
       "image": "images/323f6e8d3f72285c74f0.jpg"
@@ -51150,9 +54440,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/125216-home_default/573123-wayback-89.jpg",
       "image": "images/a38ba0e2c8e439a34300.jpg"
@@ -51221,9 +54516,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 559.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 559.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/125228-home_default/573131-wayback-98.jpg",
       "image": "images/e18f859ba967dd4d01f5.jpg"
@@ -51292,9 +54592,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/100436-home_default/573437-m-tour-94-open.jpg",
       "image": "images/cd8104139a56a2ac09f2.webp"
@@ -51363,9 +54668,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 599.0,
           "list_price": 750.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 599.0,
+          "list_price": 750.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/130935-home_default/573438-m-vertical-88-open.jpg",
       "image": "images/580cacd8f94be9459ae2.webp"
@@ -51434,9 +54744,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 455.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 455.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/59193-home_default/483797-scarponi-sci-alpinismo-head-crux.jpg",
       "image": "images/c0a2177bb645882b7098.webp"
@@ -51505,9 +54820,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 455.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 455.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58949-home_default/486386-scarponi-head-kore-130mv-gw.jpg",
       "image": "images/b402bb467010f79749de.webp"
@@ -51576,9 +54896,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 570.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 570.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/44449-home_default/463900-scarponi-alpinismo-tecnica-zero-g-tour-w.jpg",
       "image": "images/19872ec00999a2ddd5a1.webp"
@@ -51647,9 +54972,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 483.0,
           "list_price": 690.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 483.0,
+          "list_price": 690.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/41376-home_default/459044-scarponi-alpinismo-dalbello-quantum-free-asolo-factory-130.jpg",
       "image": "images/754a041268c85980f6e0.webp"
@@ -51718,9 +55048,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 489.0,
           "list_price": 699.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 489.0,
+          "list_price": 699.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/42117-home_default/458799-scarponi-fischer-transalp-tour-ws-alpinismo-inverno-2022.jpg",
       "image": "images/b587a2a40154628540dc.webp"
@@ -51789,9 +55124,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 489.0,
           "list_price": 699.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 489.0,
+          "list_price": 699.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55182-home_default/481203-scarponi-sci-alpinismo-scarpa-maestrale-xt.jpg",
       "image": "images/24e65f0d33d5b774cf43.webp"
@@ -51860,9 +55200,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 269.0,
           "list_price": 449.9
+        },
+        {
+          "date": "2026-12-18",
+          "price": 269.0,
+          "list_price": 449.9
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/46231-home_default/465852-scarponi-alpinismo-atomic-backland-sport.jpg",
       "image": "images/6319525541c25572a666.webp"
@@ -51931,9 +55276,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/42336-home_default/458908-scarponi-lange-xt3-tour-sport-alpinismo-inverno-2022.jpg",
       "image": "images/77541adfc6e0975d8d40.webp"
@@ -52002,9 +55352,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 489.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 489.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/42335-home_default/458907-scarponi-lange-xt3-tour-pro-alpinismo-inverno-2022.jpg",
       "image": "images/ac4703ed4e613ce65e8b.webp"
@@ -52073,9 +55428,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 349.0,
           "list_price": 499.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 349.0,
+          "list_price": 499.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/43088-home_default/461512-scarponi-atomic-backland-expert-alpinismo-inverno-2023.jpg",
       "image": "images/c951724427dc9d49fc94.webp"
@@ -52144,9 +55504,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 359.0,
           "list_price": 599.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 359.0,
+          "list_price": 599.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/35830-home_default/452278-scarponi-sci-alpinismo-scarpa-f1-inverno-2021.jpg",
       "image": "images/0c66c138e2f181eabef7.webp"
@@ -52215,9 +55580,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 599.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 599.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/40043-home_default/454942-scarponi-alpinismo-atomic-backland-pro-w.jpg",
       "image": "images/405077f1504f9d6db383.webp"
@@ -52286,9 +55656,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 489.0,
           "list_price": 699.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 489.0,
+          "list_price": 699.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/35722-home_default/449460-scarponi-alpinismo-dalbello-quantumasolofactory-touring-inverno-2021.jpg",
       "image": "images/6dc396cdfb011ccbe8b0.webp"
@@ -52357,9 +55732,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 570.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 570.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/38493-home_default/454816-scarponi-sci-alpinismo-fischer-my-travers-gr.jpg",
       "image": "images/f324017136997df9f2df.webp"
@@ -52428,9 +55808,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 299.0,
           "list_price": 429.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 299.0,
+          "list_price": 429.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/41728-home_default/458821-scarponi-alpinismo-atomic-backland-sport.jpg",
       "image": "images/f81de7a83ed9ba4b49fb.webp"
@@ -52499,9 +55884,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 349.0,
           "list_price": 499.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 349.0,
+          "list_price": 499.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/41541-home_default/459122-scarponi-alpinismo-scott-celeste.jpg",
       "image": "images/f3ab505fd7aff4162ee2.webp"
@@ -52570,9 +55960,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 299.0,
           "list_price": 529.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 299.0,
+          "list_price": 529.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/41509-home_default/458435-gea.jpg",
       "image": "images/64eea83cf18afa42dca4.webp"
@@ -52641,9 +56036,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 384.0,
           "list_price": 549.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 384.0,
+          "list_price": 549.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/38216-home_default/452523-scarponi-alpinismo-dalbello-quantum.jpg",
       "image": "images/641080dd00b71578bf7f.webp"
@@ -52712,9 +56112,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 447.0,
           "list_price": 639.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 447.0,
+          "list_price": 639.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/41507-home_default/458433-maestrale-rs.jpg",
       "image": "images/b91d7a77d9c766a4a1b2.webp"
@@ -52783,9 +56188,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 475.0,
           "list_price": 679.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 475.0,
+          "list_price": 679.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/42122-home_default/458934-scarponi-fischer-transalp-tour-alpinismo-inverno-2022.jpg",
       "image": "images/e4939f8f7e42f91cbebb.webp"
@@ -52854,9 +56264,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 454.0,
           "list_price": 649.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 454.0,
+          "list_price": 649.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/38494-home_default/454817-scarponi-sci-alpinismo-fischer-travers-cs.jpg",
       "image": "images/2492141ef1c94b94360d.webp"
@@ -52925,9 +56340,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 299.0,
           "list_price": 429.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 299.0,
+          "list_price": 429.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/32140-home_default/448701-scarponi-sci-alpinismo-scarpaflash.jpg",
       "image": "images/81251326a262fc8bab87.webp"
@@ -52996,9 +56416,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 314.0,
           "list_price": 449.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 314.0,
+          "list_price": 449.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/42252-home_default/460131-scarponi-scarpa-f1-junior-alpinismo-inverno-2022.jpg",
       "image": "images/7d1ea4622fb42fac309f.webp"
@@ -53067,9 +56492,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 599.0,
           "list_price": 800.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 599.0,
+          "list_price": 800.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/44447-home_default/463898-scarponi-alpinismo-zero-g-peak.jpg",
       "image": "images/c2404ffc991e72124db6.webp"
@@ -53138,9 +56568,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 483.0,
           "list_price": 690.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 483.0,
+          "list_price": 690.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/45535-home_default/464928-scarponi-alpinismo-dalbello-quantum-evo.jpg",
       "image": "images/06213d4756be18712b29.webp"
@@ -53209,9 +56644,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 489.0,
           "list_price": 699.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 489.0,
+          "list_price": 699.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/50266-home_default/475442-scarponi-sci-alpinismo-scarpa-maestrale.jpg",
       "image": "images/5c4113d91efc101d7f7f.webp"
@@ -53280,9 +56720,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 409.0,
           "list_price": 549.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 409.0,
+          "list_price": 549.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/50320-home_default/475774-scarponi-sci-alpinismo-la-sportiva-solar-ii.jpg",
       "image": "images/0d2c5005b43b69222a3e.webp"
@@ -53351,9 +56796,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 719.0,
           "list_price": 800.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 719.0,
+          "list_price": 800.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53782-home_default/477759-scarponi-alpinismo-tecnica-zero-g-tour-pro.jpg",
       "image": "images/7fe3ec1e50b61842b6e4.webp"
@@ -53422,9 +56872,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 389.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 389.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/54550-home_default/484870-scarponi-sci-dalbello-cabrio-lv-free-120-if.jpg",
       "image": "images/9c4fde8c1e9a0ad009cb.webp"
@@ -53493,9 +56948,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57127-home_default/491675-scarponi-alpinismo-dalbello-cabrio-lv-free-120-if.jpg",
       "image": "images/17102a955c5b19cd050b.webp"
@@ -53564,9 +57024,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 456.0,
           "list_price": 570.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 456.0,
+          "list_price": 570.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57143-home_default/492170-scarponi-alpinismo-tecnica-zero-g-tour.jpg",
       "image": "images/76cba98a0955e75e8c9f.webp"
@@ -53635,9 +57100,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 513.0,
           "list_price": 570.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 513.0,
+          "list_price": 570.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57145-home_default/492179-scarponi-alpinismo-tecnica-zero-g-tour-w.jpg",
       "image": "images/5db3137324cb96eddf03.webp"
@@ -53706,9 +57176,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 624.0,
           "list_price": 780.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 624.0,
+          "list_price": 780.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57304-home_default/492721-scarponi-alpinismo-k2-cortex-130-zonal-boa.jpg",
       "image": "images/9ae2181932bd79b11277.webp"
@@ -53777,9 +57252,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 385.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 385.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/59080-home_default/495176-scarpone-sci-fischer-travers-ts-1-0.jpg",
       "image": "images/a6b265eb3ce1989d8de7.webp"
@@ -53848,9 +57328,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 559.0,
           "list_price": 700.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 559.0,
+          "list_price": 700.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63478-home_default/507302-radical-pro-boot.jpg",
       "image": "images/98a9caacd8fa6c5095a1.webp"
@@ -53919,9 +57404,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 479.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 479.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63457-home_default/507303-radical-boot.jpg",
       "image": "images/790d807ec8242e3c6dae.webp"
@@ -53990,9 +57480,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63479-home_default/507305-seven-summits-boot.jpg",
       "image": "images/c2b8ff8fd5ece43eb0a0.webp"
@@ -54061,9 +57556,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/131280-home_default/556617-s-pro-supra-dual-boa-120.jpg",
       "image": "images/6b5a137956ef94d16e72.webp"
@@ -54132,9 +57632,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 479.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 479.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/131285-home_default/556618-s-pro-supra-dual-boa-105w.jpg",
       "image": "images/3ee8f78900820f8e12ee.webp"
@@ -54203,9 +57708,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 719.0,
           "list_price": 899.95
+        },
+        {
+          "date": "2026-12-18",
+          "price": 719.0,
+          "list_price": 899.95
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/67759-home_default/569288-4-quattro-pro.jpg",
       "image": "images/701ef655db1d926d6864.webp"
@@ -54274,9 +57784,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 649.95
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 649.95
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70167-home_default/569289-maestrale.jpg",
       "image": "images/7f4e461442510ca1273f.webp"
@@ -54345,9 +57860,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 649.95
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 649.95
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70177-home_default/569290-gea.jpg",
       "image": "images/9018c6bf3bb650a0a8e6.webp"
@@ -54416,9 +57936,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 583.0,
           "list_price": 729.95
+        },
+        {
+          "date": "2026-12-18",
+          "price": 583.0,
+          "list_price": 729.95
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70183-home_default/569291-f1-rs.jpg",
       "image": "images/45edc4cd24dba4ea3e63.webp"
@@ -54487,9 +58012,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 663.0,
           "list_price": 829.95
+        },
+        {
+          "date": "2026-12-18",
+          "price": 663.0,
+          "list_price": 829.95
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70192-home_default/569292-f1-xt.jpg",
       "image": "images/4a23ead6d0e4dfaad828.webp"
@@ -54558,9 +58088,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 759.0,
           "list_price": 949.95
+        },
+        {
+          "date": "2026-12-18",
+          "price": 759.0,
+          "list_price": 949.95
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70214-home_default/569293-4-quattro-pro-le.jpg",
       "image": "images/06b372eb154703a0ab10.jpg"
@@ -54629,9 +58164,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 583.0,
           "list_price": 729.95
+        },
+        {
+          "date": "2026-12-18",
+          "price": 583.0,
+          "list_price": 729.95
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70198-home_default/569294-f1-rs-wmn.jpg",
       "image": "images/52ee4fdd41585698b6b2.webp"
@@ -54700,9 +58240,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 639.0,
           "list_price": 800.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 639.0,
+          "list_price": 800.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/63674-home_default/569857-scarpone-crux-pro-sci-alpinismo.jpg",
       "image": "images/5d583418a23641f3f3d1.webp"
@@ -54771,9 +58316,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 479.0,
           "list_price": 599.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 479.0,
+          "list_price": 599.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70677-home_default/572431-scarponi-backland-pro-sci-alpinismo.jpg",
       "image": "images/48fe0569207eba2fea33.jpg"
@@ -54842,9 +58392,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 599.0,
           "list_price": 750.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 599.0,
+          "list_price": 750.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71291-home_default/572596-scarponi-da-sci-alpinismo-s-lab-mtn-summit.jpg",
       "image": "images/d8de88126d58b325c538.webp"
@@ -54913,9 +58468,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71297-home_default/572597-scarponi-da-sci-alpinismo-mtn-summit-pure.jpg",
       "image": "images/dd42e4a0af2130e763fc.jpg"
@@ -54984,9 +58544,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1500.0,
           "list_price": null
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1500.0,
+          "list_price": null
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58680-home_default/495920-sci-van-deer-h-power78-con-attacchi-comp-13-fdt.jpg",
       "image": "images/1fb35ef3f3c85c0e1afe.webp"
@@ -55055,9 +58620,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 479.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 479.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58721-home_default/494575-scarponi-sci-lange-shadow-115-w-lv-gw.jpg",
       "image": "images/c55cda891111cc024c02.webp"
@@ -55126,9 +58696,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58722-home_default/494576-scarponi-sci-lange-shadow-95-w-lv-gw.jpg",
       "image": "images/8de759b2d5299749e4a2.webp"
@@ -55197,9 +58772,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 359.0,
           "list_price": 450.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 359.0,
+          "list_price": 450.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58723-home_default/494577-scarponi-sci-lange-shadow-85-w-mv-gw.jpg",
       "image": "images/358fc07c1bbce7ef2265.webp"
@@ -55268,9 +58848,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 459.0,
           "list_price": 575.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 459.0,
+          "list_price": 575.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58725-home_default/494580-scarponi-sci-lange-concept-10-5-w-gw-boa.jpg",
       "image": "images/c79cb0af62c0a781ff57.webp"
@@ -55339,9 +58924,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58223-home_default/494775-scarponi-sci-rossignol-alltrack-80-w-boa-gw.jpg",
       "image": "images/bf0be45464c5d4a5024b.jpg"
@@ -55393,7 +58983,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/59086-home_default/495480-sci-fischer-rc4-noize-gs-jr-rc4-z11-ff.jpg",
       "image": "images/d61e4df7fd44bae96e22.webp"
     },
@@ -55444,7 +59034,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/59017-home_default/550281-ny-redster-g9rs-rvsk-s-iri.jpg",
       "image": "images/6f931e9bf2ce263c376e.webp"
     },
@@ -55495,7 +59085,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/60149-home_default/490319-sci-head-wcr-e-sl-rebel-team-ff11.jpg",
       "image": "images/ce9a0e51e682f273e455.jpg"
     },
@@ -55546,7 +59136,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/60130-home_default/469271-sci-fischer-rc4-wc-gs-jr-rc4-z9.jpg",
       "image": "images/d5c4d8c39448e799e1eb.webp"
     },
@@ -55655,9 +59245,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 809.0,
           "list_price": 1159.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 809.0,
+          "list_price": 1159.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55652-home_default/487577-sci-atomic-redster-g9-rvsk-s-con-attacchi-icon12-gw.jpg",
       "image": "images/5f4db52348d6bd353717.webp"
@@ -55721,9 +59316,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 809.0,
           "list_price": 1159.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 809.0,
+          "list_price": 1159.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55653-home_default/487578-sci-atomic-redster-s9-rvsk-s-con-attacchi-icon12-gw.jpg",
       "image": "images/99d22186329ae1d6eda0.webp"
@@ -55787,9 +59387,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 879.0,
           "list_price": 1259.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 879.0,
+          "list_price": 1259.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/55654-home_default/487579-sci-atomic-redster-x9s-rvsk-con-attacchi-icon12-gw.jpg",
       "image": "images/78f6aeeaccb3e6a4f610.webp"
@@ -55853,9 +59458,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 399.0,
           "list_price": 730.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 399.0,
+          "list_price": 730.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57937-home_default/491315-sci-head-wc-rebels-e-gsr-lyt-con-attacchi-pr-11-gw-br-78.jpg",
       "image": "images/e8eccf838df1b8aa1938.webp"
@@ -55919,9 +59529,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 767.0,
           "list_price": 1180.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 767.0,
+          "list_price": 1180.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57964-home_default/491489-sci-head-wc-rebels-e-sl-rp-evo-con-attacchi-ff-st-14-br-85.jpg",
       "image": "images/43ae96a29d69b3645689.webp"
@@ -55985,9 +59600,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 569.0,
           "list_price": 880.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 569.0,
+          "list_price": 880.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/58212-home_default/491686-sci-volkl-racetiger-sc-yellow-con-attacchi-vmot-12.jpg",
       "image": "images/1c8faa4c84b25d75cd42.webp"
@@ -56039,7 +59659,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/59068-home_default/492488-sci-fischer-rc4-noize-m-plate-z13-gw-ff.jpg",
       "image": "images/1adf4f2c0f7646c1a223.webp"
     },
@@ -56116,7 +59736,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/70615-home_default/548579-speed-master-sl-konect-nx-12.jpg",
       "image": "images/defae709e042c7e3b235.jpg"
     },
@@ -56179,9 +59799,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1060.0,
           "list_price": 1500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1060.0,
+          "list_price": 1500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62878-home_default/568421-wcr-e-sl-rebel-fis-sw-rp-wcr-14-freeflex-st-16-x.jpg",
       "image": "images/097a39a6f1d389943c71.webp"
@@ -56245,9 +59870,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 970.0,
           "list_price": 1360.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 970.0,
+          "list_price": 1360.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/72287-home_default/568682-wcr-e-gs-rebel-pro-sw-rp-wcr-14-freeflex-st-16-br85.jpg",
       "image": "images/e5ec5492a43e33c08ee9.webp"
@@ -56299,7 +59929,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/75225-home_default/568752-wc-rebels-egsr-lyt-pr-pr-11-gw.jpg",
       "image": "images/6443019a9dd5c65a0568.webp"
     },
@@ -56362,9 +59992,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 559.0,
           "list_price": 800.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 559.0,
+          "list_price": 800.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/71197-home_default/572587-sci-equipe-gs-10-attacchi-mi12-gw-race-carve-gs-2027.jpg",
       "image": "images/461cfca111fa9fe653f0.jpg"
@@ -56428,9 +60063,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 629.0,
           "list_price": 900.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 629.0,
+          "list_price": 900.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/143746-home_default/573443-speed-race-konect-nx-12-konect-gw-b80-silver-red.jpg",
       "image": "images/c87beaf3d4cb37a8fc68.jpg"
@@ -56494,9 +60134,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 699.0,
           "list_price": 1000.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 699.0,
+          "list_price": 1000.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/145764-home_default/573444-speed-course-gs-konect-nx-12-konect-gw-b80-silver-red.jpg",
       "image": "images/34df8de4e71e3e1ea05f.jpg"
@@ -56548,7 +60193,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/59677-home_default/497010-sci-nordica-dobermann-comp-14-gw.jpg",
       "image": "images/d47a78159fc1f9b03e74.webp"
     },
@@ -56599,7 +60244,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/57139-home_default/492176-sci-black-crows-justis.jpg",
       "image": "images/80dcdbe33b962f486283.webp"
     },
@@ -56662,9 +60307,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 377.0,
           "list_price": 580.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 377.0,
+          "list_price": 580.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57954-home_default/491421-sci-head-shape-sx-r-sw-lyt-con-attacchi-pr-10-gw-promo-br-85.jpg",
       "image": "images/c4f1dd012e1b46a40834.webp"
@@ -56716,7 +60366,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/59269-home_default/495037-scarpone-sci-alpinismo-scarpa-4-quattro-gt.jpg",
       "image": "images/45547d063f4ef021dd14.webp"
     },
@@ -56815,9 +60465,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 623.0,
           "list_price": 890.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 623.0,
+          "list_price": 890.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/72291-home_default/568684-crux-81-almonte-10-pt-br90.jpg",
       "image": "images/ebc8052295a98ede0be6.webp"
@@ -56869,7 +60524,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/75282-home_default/568760-discovery-74-pro-am-bb-pr-protector-evo-pr-11-gw.jpg",
       "image": "images/911ecdd12ed0ebbe4943.webp"
     },
@@ -56920,7 +60575,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/75285-home_default/568761-discovery-74-sport-am-bb-pr-pr-11-gw.jpg",
       "image": "images/9c248f356ad28a8ac287.jpg"
     },
@@ -56973,9 +60628,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1499.0,
           "list_price": null
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1499.0,
+          "list_price": null
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/59396-home_default/495918-sci-van-deer-pro-s-r21-comp-12-gw.jpg",
       "image": "images/1d7047953ea6dacb9461.webp"
@@ -57039,9 +60699,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 329.0,
           "list_price": 470.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 329.0,
+          "list_price": 470.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/141586-home_default/491336-sci-head-e-pure-joy-slr-bb.jpg",
       "image": "images/d83fc2d4b2347e426ad7.webp"
@@ -57105,9 +60770,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 839.0,
           "list_price": 1200.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 839.0,
+          "list_price": 1200.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57286-home_default/492332-sci-nordica-dobermann-grs-dc-fdt-con-attacchi-comp1-fdt.jpg",
       "image": "images/ec7a1339182f480bc19e.webp"
@@ -57171,9 +60841,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 839.0,
           "list_price": 1200.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 839.0,
+          "list_price": 1200.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57287-home_default/492333-sci-nordica-dobermann-slr-dc-fdt-con-attacchi-comp13-fdt.jpg",
       "image": "images/fbe44c2a1b98e26f0d8c.webp"
@@ -57225,7 +60900,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/66979-home_default/568130-racetiger-mc-blue-vmot-12-blue.jpg",
       "image": "images/c3bb4c788ff6352d973d.webp"
     },
@@ -57297,7 +60972,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/75196-home_default/568766-epure-joy-slr-bb-joy-joy-9-gw-slr.jpg",
       "image": "images/802dc7ac9e975524bb3b.webp"
     },
@@ -57348,7 +61023,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/75188-home_default/568767-easy-joy-slr-bb-joy-pro-joy-9-gw-slr.jpg",
       "image": "images/a4fcb391f2f7d846d02b.webp"
     },
@@ -57411,9 +61086,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 319.0,
           "list_price": 459.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 319.0,
+          "list_price": 459.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/70748-home_default/572420-sci-cloud-c7-white-attacchi-m-10-gw-on-piste-donna-2027.jpg",
       "image": "images/0061f63566734042cacb.webp"
@@ -57477,9 +61157,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/145763-home_default/573431-speed-450-rtl-italy-xpress-xpress-11-gw-b83-blk-blu-steel.jpg",
       "image": "images/2c432ba53d4848ba0f07.webp"
@@ -57531,7 +61216,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/54601-home_default/484935-sci-nordica-enforcer-104-flat.jpg",
       "image": "images/01061989ef7e338d5562.webp"
     },
@@ -57603,7 +61288,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/55662-home_default/487599-sci-atomic-bent-100.jpg",
       "image": "images/b926dde977deed2cf48a.webp"
     },
@@ -57654,7 +61339,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/55663-home_default/487600-sci-atomic-bent-90.jpg",
       "image": "images/df62cc482921dfa553a3.webp"
     },
@@ -57705,7 +61390,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/57806-home_default/493733-sci-atomic-bent-chetler-120.jpg",
       "image": "images/514a4f6170d2091a21ad.webp"
     },
@@ -57756,7 +61441,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/74631-home_default/533058-sender-soul-92-open.jpg",
       "image": "images/b9033862d02bb20c16cc.jpg"
     },
@@ -57807,7 +61492,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/132150-home_default/572607-n-qst-106-black-pink.jpg",
       "image": "images/9bddb1c6fa26a4782f21.jpg"
     },
@@ -57870,9 +61555,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/137036-home_default/572608-n-qst-100-black.jpg",
       "image": "images/155f9c330a0062e1c287.webp"
@@ -57939,7 +61629,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/73914-home_default/573380-soul-92-xpress-xpress-11-gw-b93-black.jpg",
       "image": "images/3688940129b90964b5a0.jpg"
     },
@@ -58002,9 +61692,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 767.0,
           "list_price": 1180.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 767.0,
+          "list_price": 1180.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57902-home_default/487621-sci-head-wc-rebels-e-race-rp-evo-14-con-attacchi-freeflex-14-gw.jpg",
       "image": "images/c4b1d38c98bda7f8bb17.webp"
@@ -58068,9 +61763,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1100.0,
           "list_price": 1540.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1100.0,
+          "list_price": 1540.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57859-home_default/488441-sci-dynastar-speed-omeglass-wc-fis-sl-factory-r22-con-attacchi-px-18.jpg",
       "image": "images/f51d0a0e6b1707201d8c.webp"
@@ -58134,9 +61834,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 839.0,
           "list_price": 1200.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 839.0,
+          "list_price": 1200.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57316-home_default/492486-sci-fischer-rc4-noize-lt-pro-m-plate-con-attacchi-z13-gw-freeflex.jpg",
       "image": "images/21d54b612649e8326771.webp"
@@ -58200,9 +61905,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 949.0,
           "list_price": 1360.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 949.0,
+          "list_price": 1360.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62853-home_default/568336-wcr-e-sl-rebel-sw-rp-ff-st-14-x.jpg",
       "image": "images/0a6af4f0b673ea5a0a2c.webp"
@@ -58256,9 +61966,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1029.0,
           "list_price": 1470.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1029.0,
+          "list_price": 1470.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/60127-home_default/495478-sci-fischer-rc4-worldcup-noize-sl-w.jpg",
       "image": "images/5289ccbfa1fea31a1967.webp"
@@ -58322,9 +62037,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 259.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 259.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57955-home_default/491423-sci-head-easy-joy-r-srl-pro-con-attacchi-joy-9-gw-slr-br-78.jpg",
       "image": "images/944bf9b80229c103202d.webp"
@@ -58376,7 +62096,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/74744-home_default/548265-arcade-w-94-open-flat-senza-a.jpg",
       "image": "images/42eec4450b776ae08ac0.webp"
     },
@@ -58427,7 +62147,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/74741-home_default/548266-arcade-w-88-open-flat-senza-a.jpg",
       "image": "images/5ed8e041e33994e7f5cf.jpg"
     },
@@ -58478,7 +62198,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/73979-home_default/548268-arcade-w-84-open-flat-senza-a.jpg",
       "image": "images/9e6f1f526126e38d5405.webp"
     },
@@ -58529,7 +62249,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/59072-home_default/495476-sci-fischer-rc4-noize-gs-jr-z14.jpg",
       "image": "images/b73aec3aaad07272cdd4.webp"
     },
@@ -58580,7 +62300,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/60139-home_default/484960-sci-volkl-racetiger-sl-jr-comp10.jpg",
       "image": "images/70a3b28f01e2bc91d1f0.webp"
     },
@@ -58631,7 +62351,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/60141-home_default/484962-sci-volkl-racetiger-gs-r-jr-comp10.jpg",
       "image": "images/b7f85d92f7c03af9853c.webp"
     },
@@ -58682,7 +62402,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/60132-home_default/469273-sci-fischer-rc4-wc-sl-jr-rc4-z9.jpg",
       "image": "images/f0e84d8b12741ad6f7fe.webp"
     },
@@ -58745,9 +62465,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 469.0,
           "list_price": 675.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 469.0,
+          "list_price": 675.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57912-home_default/488536-sci-head-wcr-esl-rebel-team-sw-rp-wcr-t-con-attacchi-freeflex-11-race.jpg",
       "image": "images/ead2c68eee8594c861a8.jpg"
@@ -58811,9 +62536,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 423.0,
           "list_price": 605.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 423.0,
+          "list_price": 605.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/59206-home_default/490497-sci-head-wcr-e-sl-rebel-team-jr-evo-9-gw.jpg",
       "image": "images/dc22bcd6115d9bc0016f.jpg"
@@ -58877,9 +62607,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 214.0,
           "list_price": 330.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 214.0,
+          "list_price": 330.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57939-home_default/491321-sci-head-supershape-jrs-con-attacchi-jrs-7-5-gw-ca-br-78.jpg",
       "image": "images/f09c59c0144b525a5f8f.webp"
@@ -58931,7 +62666,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/59062-home_default/494549-sci-dynastar-lemon-girl-kid-x-kid-4-gw.jpg",
       "image": "images/f6267b96631e35b20943.webp"
     },
@@ -59015,9 +62750,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 470.0,
           "list_price": 675.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 470.0,
+          "list_price": 675.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62940-home_default/568685-wcr-egs-rebel-team-sw-rp-wcr-t-freeflex-11-race-br85.jpg",
       "image": "images/628ada3d0472f02e75c3.webp"
@@ -59069,7 +62809,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/75180-home_default/568769-supershape-jrs-jrs-75-gw-ca.jpg",
       "image": "images/f14ac2da7f88cbff70fa.webp"
     },
@@ -59120,7 +62860,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/70990-home_default/572423-scarponi-redster-tj-60-race.jpg",
       "image": "images/76e4bd35a9a7385ecaa7.webp"
     },
@@ -59188,9 +62928,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1155.0,
           "list_price": 1650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1155.0,
+          "list_price": 1650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/62946-home_default/568755-porsche-8-series-sw-bb-pr-protector-evo-pr-13-gw.jpg",
       "image": "images/797201ed1823413fb731.webp"
@@ -59259,9 +63004,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 665.0,
           "list_price": 950.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 665.0,
+          "list_price": 950.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/67288-home_default/496846-sci-head-supershape-e-magnum.jpg",
       "image": "images/0e3e252703fdfa1d6ff9.webp"
@@ -59313,7 +63063,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/59205-home_default/491333-sci-head-e-super-joy-sw-slr.jpg",
       "image": "images/f37bcaca96bcf68cf082.webp"
     },
@@ -59397,9 +63147,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 409.0,
           "list_price": 549.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 409.0,
+          "list_price": 549.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/143947-home_default/545318-prodigy-1-capsule.jpg",
       "image": "images/c00eadfcad35ea3ca2ee.jpg"
@@ -59458,9 +63213,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 489.0,
           "list_price": 699.9
+        },
+        {
+          "date": "2026-12-18",
+          "price": 489.0,
+          "list_price": 699.9
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/149374-home_default/459120-scarponi-alpinismo-freeguide-carbon.jpg",
       "image": "images/b1bed0f5daffe2f9f7d0.jpg"
@@ -59514,9 +63274,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1215.0,
           "list_price": 1519.98
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1215.0,
+          "list_price": 1519.98
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/160930-home_default/484080-sci-atomic-ny-redster-g9-rs-rv.jpg",
       "image": "images/8d6d5506aabe318a8edd.jpg"
@@ -59570,9 +63335,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 930.0,
           "list_price": 1519.98
+        },
+        {
+          "date": "2026-12-18",
+          "price": 930.0,
+          "list_price": 1519.98
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/160937-home_default/484081-sci-atomic-ny-redster-g9-fis-r.jpg",
       "image": "images/1f9be0fa1e81db53fa4c.jpg"
@@ -59626,9 +63396,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 479.0,
           "list_price": 799.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 479.0,
+          "list_price": 799.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/160943-home_default/487970-sci-atomic-bent-100-con.jpg",
       "image": "images/2cedb06257c1f348d3c2.webp"
@@ -59682,9 +63457,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1449.0,
           "list_price": null
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1449.0,
+          "list_price": null
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/54247-home_default/533010-11-h-power-r22-wc-spx-1.jpg",
       "image": "images/b3f4e94628cd1ca8dacf.webp"
@@ -59738,9 +63518,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 325.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 325.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/160818-home_default/544942-e-s-max-6-xt-m10-gw-l80.jpg",
       "image": "images/5a986a5a64943d5e74f2.jpg"
@@ -59794,9 +63579,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 439.0,
           "list_price": 550.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 439.0,
+          "list_price": 550.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/67036-home_default/568129-revolt-104-flat.jpg",
       "image": "images/40419b5d40ae0c779f40.jpg"
@@ -59850,9 +63640,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 674.0,
           "list_price": 749.95
+        },
+        {
+          "date": "2026-12-18",
+          "price": 674.0,
+          "list_price": 749.95
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/149704-home_default/572787-antimatter-100.jpg",
       "image": "images/9e5b4840a438fc66d0c5.webp"
@@ -59906,9 +63701,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 343.0,
           "list_price": 490.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 343.0,
+          "list_price": 490.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/149712-home_default/573434-m-cross-82-open.jpg",
       "image": "images/c0b9b6008c7e76278dbe.jpg"
@@ -59962,9 +63762,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 347.0,
           "list_price": 579.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 347.0,
+          "list_price": 579.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/160908-home_default/501168-scarponi-sci-atomic-redster-st.jpg",
       "image": "images/0ee77e006dd86477cabb.webp"
@@ -60018,9 +63823,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 459.0,
           "list_price": 769.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 459.0,
+          "list_price": 769.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/160929-home_default/501831-scarponi-sci-atomic-redster-st.jpg",
       "image": "images/fdd69926fea493f2fd31.webp"
@@ -60074,9 +63884,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 234.0,
           "list_price": 360.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 234.0,
+          "list_price": 360.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/160830-home_default/553136-s-pro-supra-sport-w.jpg",
       "image": "images/87eadf57ce469bbedc33.webp"
@@ -60130,9 +63945,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 349.0,
           "list_price": 500.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 349.0,
+          "list_price": 500.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/150416-home_default/459996-sci-alpinismo-blizard-zero-g84-appoach-flat.jpg",
       "image": "images/94b28878d7c86191b640.webp"
@@ -60186,9 +64006,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 419.0,
           "list_price": 600.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 419.0,
+          "list_price": 600.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/150418-home_default/460255-sci-alpinismo-blizard-zero-g09-appoach-flat.jpg",
       "image": "images/6eed708631c590e38690.jpg"
@@ -60242,9 +64067,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 599.0,
           "list_price": 799.99
+        },
+        {
+          "date": "2026-12-18",
+          "price": 599.0,
+          "list_price": 799.99
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/160875-home_default/496745-sci-alpinismo-atomic-backland.jpg",
       "image": "images/86d520b2d817b5e6acd5.jpg"
@@ -60298,9 +64128,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 799.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 799.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/149725-home_default/518886-alp-trakcs-90-ski.jpg",
       "image": "images/59480f5bac7dfd420cd6.webp"
@@ -60354,9 +64189,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 574.0,
           "list_price": 820.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 574.0,
+          "list_price": 820.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/160796-home_default/535002-t-qst-98-skins-tillands.jpg",
       "image": "images/da3a03937deb6ac88232.jpg"
@@ -60405,9 +64245,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1059.0,
           "list_price": 1516.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1059.0,
+          "list_price": 1516.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/163034-home_default/469266-sci-fischer-rc4-wc-gs-jr-con-attacchi-rc4-z17-st.jpg",
       "image": "images/ea56680f128d4d0f5c31.webp"
@@ -60569,7 +64414,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/58225-home_default/495069-sci-rossignol-hero-athlete-gs-170-182-r22-con-attacchi-spx-12-rockerace.jpg",
       "image": "images/bb55e324e5e1370de350.jpg"
     },
@@ -60617,9 +64462,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 1029.0,
           "list_price": 1470.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1029.0,
+          "list_price": 1470.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/77313-home_default/495475-sci-fischer-rc4-wc-con.jpg",
       "image": "images/b1a063ae8adb422fb7f1.webp"
@@ -60663,9 +64513,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 319.0,
           "list_price": 400.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 319.0,
+          "list_price": 400.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108312-home_default/573372-pure-85-pro-gw.jpg",
       "image": "images/376d975bb8b3490069cf.jpg"
@@ -60712,7 +64567,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/166268-home_default/461840-sci-rossignol-hero-athlete-gs-r21-pro-con-attacchi-nx-10.jpg",
       "image": "images/032875f5733df23c9436.jpg"
     },
@@ -60740,9 +64595,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 809.0,
           "list_price": 899.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 809.0,
+          "list_price": 899.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/57131-home_default/492171-sci-alpinismo-black-crows-mirus-cor.jpg",
       "image": "images/bbd56929af75f8178826.webp"
@@ -60769,7 +64629,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/57138-home_default/492175-sci-black-crows-octo.jpg",
       "image": "images/fadea85b7dbdb9bc9ed3.webp"
     },
@@ -60797,9 +64657,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 168.0,
           "list_price": 280.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 168.0,
+          "list_price": 280.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/172548-home_default/475184-sci-head-team-easy-r-con-attac.jpg",
       "image": "images/7b05f4179a2363749e11.jpg"
@@ -60823,9 +64688,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 789.0,
           "list_price": 1315.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 789.0,
+          "list_price": 1315.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/53681-home_default/480969-sci-rossignol-sender-106-open.jpg",
       "image": "images/0fc409c6179660f85b9c.jpg"
@@ -60852,7 +64722,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/63175-home_default/506524-speed-omeglass-wc-sl-150-r22-spx-12-rockerace-gw.jpg",
       "image": "images/c775a44360c4df9ab289.webp"
     },
@@ -60878,7 +64748,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/121166-home_default/573440-elite-2-xpress-xpress-w-10-gw-b83-granit-whit.jpg",
       "image": "images/d0c5a871421e605f536e.webp"
     },
@@ -60904,7 +64774,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/53925-home_default/478614-scarponi-sci-lange-rs-110-sc.jpg",
       "image": "images/9235679d94d62dc279fc.jpg"
     },
@@ -60930,7 +64800,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/44559-home_default/464504-scarponi-sci-lange-wc-rs-za.jpg",
       "image": "images/14665b19bfbe693ca24b.jpg"
     },
@@ -60956,7 +64826,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/44564-home_default/464509-scarponi-sci-lange-rs-90-sc.jpg",
       "image": "images/3fac6f4c69de1355a948.jpg"
     },
@@ -60982,7 +64852,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/35611-home_default/451340-scarponi-sci-lange-topracing-worldcuprsza-inverno2021.jpg",
       "image": "images/6423dfc64a8554b1f017.webp"
     },
@@ -61008,7 +64878,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/53924-home_default/478348-scarponi-sci-lange-world-cup-rs-140-zr-95.jpg",
       "image": "images/8787a31b2a01061e00f3.webp"
     },
@@ -61031,9 +64901,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 455.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 455.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/41810-home_default/459482-sci-alpinismo-rossignol-escaper-87-nano-inverno-2022.jpg",
       "image": "images/e2133757ccfef28d290e.webp"
@@ -61057,9 +64932,14 @@ window.SKI_DATA = {
           "date": "2026-12-17",
           "price": 519.0,
           "list_price": 650.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 519.0,
+          "list_price": 650.0
         }
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "status": "observed",
       "image_url": "https://www.botteroski.com/108380-home_default/573448-code-110-boalvgw.jpg",
       "image": "images/deaeb6ad2cbcfada4010.jpg"
@@ -61086,7 +64966,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/108387-home_default/573449-code-115-w-boalvgw.jpg",
       "image": "images/14fdb1c8ef20e10bafc8.jpg"
     },
@@ -61107,7 +64987,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/108345-home_default/573422-code-130-boamvgw.jpg",
       "image": "images/a2d95dd67a889fe70f55.webp"
     },
@@ -61128,7 +65008,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/122087-home_default/533326-m-pro-w-98-open.jpg",
       "image": "images/f9b289ad40bb2e5da98e.webp"
     },
@@ -61149,7 +65029,7 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/121986-home_default/533328-m-pro-w-85-open.jpg",
       "image": "images/69e016815c2021c21b8c.webp"
     },
@@ -61170,9 +65050,30 @@ window.SKI_DATA = {
         }
       ],
       "last_seen": "2026-12-17",
-      "status": "observed",
+      "status": "not_seen",
       "image_url": "https://www.botteroski.com/74691-home_default/547921-team-comp-flat-senza-attacchi.jpg",
       "image": "images/de6c6bac0643032302dc.jpg"
+    },
+    {
+      "id": "387bfcd86b193fb94e01",
+      "store": "Bottero Ski",
+      "kind": "Scarponi",
+      "segment": "Alpino",
+      "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci/226-allround-top-level/472775-scarponi-sci-head-formula-105-w-lv-gw.html",
+      "name": "Scarponi sci Head Formula 105 W LV GW",
+      "brand": "HEAD",
+      "brand_source": "scheda",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "price": 459.0,
+          "list_price": 580.0
+        }
+      ],
+      "last_seen": "2026-12-18",
+      "status": "observed",
+      "image_url": "https://www.botteroski.com/52986-home_default/472775-scarponi-sci-head-formula-105-w-lv-gw.jpg",
+      "image": "images/387bfcd86b193fb94e01.jpg"
     },
     {
       "id": "94d047c317ee3a94da1c",
@@ -76390,34 +80291,32 @@ window.SKI_DATA = {
       "image": "images/e5335e0c33170937ae66.png"
     }
   ],
-  "last_run": "2026-12-17",
+  "last_run": "2026-12-18",
   "reports": [
     {
       "store": "Bottero Ski",
       "kind": "Sci",
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/s/243/sci",
-      "found": 296,
-      "expected": 318,
-      "seen": 317,
-      "excluded": 21,
-      "pages": 10,
+      "found": 287,
+      "expected": 304,
+      "seen": 304,
+      "excluded": 17,
+      "pages": 9,
       "unpriced": 0,
-      "status": "partial",
-      "warnings": [
-        "Schede con prezzo candidato 317/318; possibili schede non estratte"
-      ]
+      "status": "ok",
+      "warnings": []
     },
     {
       "store": "Bottero Ski",
       "kind": "Scarponi",
       "segment": "Alpino",
       "url": "https://www.botteroski.com/it/163-sci/196-scarponi-sci",
-      "found": 392,
-      "expected": 404,
-      "seen": 404,
-      "excluded": 12,
-      "pages": 12,
+      "found": 359,
+      "expected": 360,
+      "seen": 360,
+      "excluded": 1,
+      "pages": 11,
       "unpriced": 0,
       "status": "ok",
       "warnings": []
@@ -76427,9 +80326,9 @@ window.SKI_DATA = {
       "kind": "Sci",
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-alpinismo/465-sci-alpinismo",
-      "found": 93,
-      "expected": 95,
-      "seen": 95,
+      "found": 81,
+      "expected": 83,
+      "seen": 83,
       "excluded": 2,
       "pages": 3,
       "unpriced": 0,
@@ -76441,9 +80340,9 @@ window.SKI_DATA = {
       "kind": "Scarponi",
       "segment": "Alpinismo",
       "url": "https://www.botteroski.com/it/444-alpinismo/377-scarponi-sci-alpinismo",
-      "found": 65,
-      "expected": 65,
-      "seen": 65,
+      "found": 63,
+      "expected": 63,
+      "seen": 63,
       "excluded": 0,
       "pages": 2,
       "unpriced": 0,
@@ -76477,135 +80376,6 @@ window.SKI_DATA = {
       "seen": 9,
       "excluded": 1,
       "pages": 1,
-      "unpriced": 0,
-      "status": "ok",
-      "warnings": []
-    },
-    {
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino / Race-carve-sl-gs",
-      "url": "https://www.botteroski.com/it/163-sci/387-Race-carve-sl-gs",
-      "found": 99,
-      "expected": 100,
-      "seen": 100,
-      "excluded": 1,
-      "pages": 3,
-      "unpriced": 0,
-      "status": "ok",
-      "warnings": []
-    },
-    {
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino / All-mountain",
-      "url": "https://www.botteroski.com/it/163-sci/543-All-mountain",
-      "found": 48,
-      "expected": 49,
-      "seen": 49,
-      "excluded": 1,
-      "pages": 2,
-      "unpriced": 0,
-      "status": "ok",
-      "warnings": []
-    },
-    {
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino / Allround",
-      "url": "https://www.botteroski.com/it/163-sci/155-Allround",
-      "found": 72,
-      "expected": 73,
-      "seen": 73,
-      "excluded": 1,
-      "pages": 3,
-      "unpriced": 0,
-      "status": "ok",
-      "warnings": []
-    },
-    {
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino / Freeride-freestyle",
-      "url": "https://www.botteroski.com/it/163-sci/158-Freeride-freestyle",
-      "found": 45,
-      "expected": 45,
-      "seen": 45,
-      "excluded": 0,
-      "pages": 2,
-      "unpriced": 0,
-      "status": "ok",
-      "warnings": []
-    },
-    {
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino / Coppa-del-mondo",
-      "url": "https://www.botteroski.com/it/163-sci/391-Coppa-del-mondo",
-      "found": 31,
-      "expected": 32,
-      "seen": 32,
-      "excluded": 1,
-      "pages": 1,
-      "unpriced": 0,
-      "status": "ok",
-      "warnings": []
-    },
-    {
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino / easy-carving",
-      "url": "https://www.botteroski.com/it/163-sci/153-easy-carving",
-      "found": 9,
-      "expected": 9,
-      "seen": 9,
-      "excluded": 0,
-      "pages": 1,
-      "unpriced": 0,
-      "status": "ok",
-      "warnings": []
-    },
-    {
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino / telemark",
-      "url": "https://www.botteroski.com/it/163-sci/693-telemark",
-      "found": 0,
-      "expected": null,
-      "seen": 0,
-      "excluded": 0,
-      "pages": 1,
-      "unpriced": 0,
-      "status": "partial",
-      "warnings": [
-        "Totale dichiarato non rilevato",
-        "Nessun articolo idoneo estratto"
-      ]
-    },
-    {
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino / donna",
-      "url": "https://www.botteroski.com/it/163-sci/160-donna",
-      "found": 26,
-      "expected": 28,
-      "seen": 28,
-      "excluded": 2,
-      "pages": 1,
-      "unpriced": 0,
-      "status": "ok",
-      "warnings": []
-    },
-    {
-      "store": "Bottero Ski",
-      "kind": "Sci",
-      "segment": "Alpino / Sci-junior",
-      "url": "https://www.botteroski.com/it/163-sci/435-Sci-junior",
-      "found": 79,
-      "expected": 84,
-      "seen": 84,
-      "excluded": 5,
-      "pages": 3,
       "unpriced": 0,
       "status": "ok",
       "warnings": []
